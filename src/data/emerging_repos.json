@@ -1,82 +1,82 @@
 [
   {
-    "name": "sol1560/Captae",
-    "url": "https://github.com/sol1560/Captae",
-    "stars": 331,
-    "forks": 35,
-    "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
-    "language": "Rust",
-    "tag": "Local AI",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "Hebbian-Robotics/hflow",
-    "url": "https://github.com/Hebbian-Robotics/hflow",
-    "stars": 313,
-    "forks": 173,
-    "description": "SDK for robotics teams to verify the quality of their data used for AI model training.",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "bigfish1913/pi-rust",
-    "url": "https://github.com/bigfish1913/pi-rust",
-    "stars": 312,
-    "forks": 58,
-    "description": "Rust-native, library-first coding-agent runtime and terminal CLI inspired by Pi, with composable LLM providers, tools, sessions, and plugin ...",
-    "language": "Rust",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "LofiSu/LofiBot",
-    "url": "https://github.com/LofiSu/LofiBot",
-    "stars": 158,
+    "name": "introfini/ZotSeek",
+    "url": "https://github.com/introfini/ZotSeek",
+    "stars": 245,
     "forks": 19,
-    "description": "A local-first TypeScript AI agent that turns messages and scheduled events into tasks, with a Router and background Workers.",
+    "description": "AI semantic search for Zotero, with a built-in MCP server for AI agents (Claude Code, Codex). Find papers by meaning. 100% local and private...",
     "language": "TypeScript",
     "tag": "Local AI",
     "pushed_at": "2026-11-28"
   },
   {
-    "name": "RZfive/WorldBase",
-    "url": "https://github.com/RZfive/WorldBase",
-    "stars": 143,
-    "forks": 16,
-    "description": "Local-first AI agent platform: generate, run & manage full web apps from natural language. Desktop / Mobile / CLI, one Rust core.",
-    "language": "Rust",
-    "tag": "Local AI",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "Tzohar/PassLLM",
-    "url": "https://github.com/Tzohar/PassLLM",
-    "stars": 134,
-    "forks": 25,
-    "description": "World's most accurate password guessing AI tool. A PyTorch implementation of PassLLM (USENIX 2025) that leverages PII and LoRA fine-tuning t...",
+    "name": "preloop/preloop",
+    "url": "https://github.com/preloop/preloop",
+    "stars": 97,
+    "forks": 24,
+    "description": "The open-source AI agent control plane and software factory: govern every tool and model call.",
     "language": "Python",
     "tag": "Indie Tool",
     "pushed_at": "2026-11-28"
   },
   {
-    "name": "jmrplens/gitlab-mcp-server",
-    "url": "https://github.com/jmrplens/gitlab-mcp-server",
-    "stars": 57,
-    "forks": 12,
-    "description": "Open source GitLab MCP server for AI assistants: 2-tool dynamic find/execute over 850+ GitLab actions (1,000+ Enterprise), stdio/HTTP/OAuth,...",
+    "name": "kemiljk/skills",
+    "url": "https://github.com/kemiljk/skills",
+    "stars": 76,
+    "forks": 3,
+    "description": "Personal agent skills for design engineering, fluid UI, modern CSS/HTML, and AI judgement",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-11-28"
+  },
+  {
+    "name": "Blinks44/hearth",
+    "url": "https://github.com/Blinks44/hearth",
+    "stars": 46,
+    "forks": 0,
+    "description": "One calm home for your local dev environment: runtimes, PATH, projects, Docker, Kubernetes, databases, and AI agents with a plan and diff be...",
     "language": "Go",
+    "tag": "Local AI",
+    "pushed_at": "2026-11-28"
+  },
+  {
+    "name": "HIDORAKAI002/ai-workspace-archive",
+    "url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
+    "stars": 39,
+    "forks": 12,
+    "description": "A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP servers, 2,200+ IDE rules (Cursor/Cline), and 30+ system...",
+    "language": "Python",
     "tag": "Indie Tool",
     "pushed_at": "2026-11-28"
   },
   {
-    "name": "seira-bot/seira",
-    "url": "https://github.com/seira-bot/seira",
-    "stars": 54,
-    "forks": 10,
-    "description": "Your own team of AI agents in one chat app. Run Claude Code, Codex, Gemini, Cursor, Copilot, and 25+ more engines as bots, with approvals. L...",
+    "name": "bjcoombs/ai-native-toolkit",
+    "url": "https://github.com/bjcoombs/ai-native-toolkit",
+    "stars": 37,
+    "forks": 5,
+    "description": "Claude Code plugin & Agent Skills for AI-native development: codebase readiness scoring (/assess), Six Thinking Hats deliberation (/huddle),...",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-28"
+  },
+  {
+    "name": "aws-samples/sample-citadel",
+    "url": "https://github.com/aws-samples/sample-citadel",
+    "stars": 30,
+    "forks": 8,
+    "description": "A multi-agent platform for transforming enterprises into AI-ready organizations — built on Amazon Bedrock AgentCore, powered by AWS.",
     "language": "TypeScript",
     "tag": "Experimental Agent",
+    "pushed_at": "2026-11-28"
+  },
+  {
+    "name": "PyModel/pythinker-code",
+    "url": "https://github.com/PyModel/pythinker-code",
+    "stars": 29,
+    "forks": 9,
+    "description": "Next-generation AI coding agent for your terminal — reads code, edits files, runs tools, and integrates with editors via ACP.",
+    "language": "TypeScript",
+    "tag": "Indie Tool",
     "pushed_at": "2026-11-28"
   }
 ]
