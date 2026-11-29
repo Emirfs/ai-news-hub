@@ -1,1 +1,82 @@
-[]
+[
+  {
+    "name": "Sagargupta16/awesome-mcp-servers",
+    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "stars": 226,
+    "forks": 318,
+    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "prime-radiant-inc/evener",
+    "url": "https://github.com/prime-radiant-inc/evener",
+    "stars": 215,
+    "forks": 26,
+    "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-...",
+    "language": "Go",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "lefttosolve2/open-math-agents",
+    "url": "https://github.com/lefttosolve2/open-math-agents",
+    "stars": 175,
+    "forks": 2585,
+    "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+    "language": "Lean",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "mstar-project/mstar",
+    "url": "https://github.com/mstar-project/mstar",
+    "stars": 117,
+    "forks": 51,
+    "description": "A high-performance, universal serving framework for any-to-any models. ",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "Yanshi-Robotics/nerv",
+    "url": "https://github.com/Yanshi-Robotics/nerv",
+    "stars": 100,
+    "forks": 0,
+    "description": "NERV — a nervous system for robots: a language-model brain, a robot body and a world, coupled by one platform",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "preloop/preloop",
+    "url": "https://github.com/preloop/preloop",
+    "stars": 97,
+    "forks": 24,
+    "description": "The open-source AI agent control plane and software factory: govern every tool and model call.",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "tensorpass/aiconnect",
+    "url": "https://github.com/tensorpass/aiconnect",
+    "stars": 50,
+    "forks": 0,
+    "description": "AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visi...",
+    "language": "TypeScript",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "for-real-labs/brickbuilder-ai",
+    "url": "https://github.com/for-real-labs/brickbuilder-ai",
+    "stars": 36,
+    "forks": 9,
+    "description": "LEGO Design Agent",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-11-29"
+  }
+]
