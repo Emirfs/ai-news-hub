@@ -1,82 +1,82 @@
 [
   {
-    "name": "introfini/ZotSeek",
-    "url": "https://github.com/introfini/ZotSeek",
-    "stars": 245,
-    "forks": 19,
-    "description": "AI semantic search for Zotero, with a built-in MCP server for AI agents (Claude Code, Codex). Find papers by meaning. 100% local and private...",
-    "language": "TypeScript",
-    "tag": "Local AI",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "preloop/preloop",
-    "url": "https://github.com/preloop/preloop",
-    "stars": 97,
-    "forks": 24,
-    "description": "The open-source AI agent control plane and software factory: govern every tool and model call.",
-    "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "kemiljk/skills",
-    "url": "https://github.com/kemiljk/skills",
-    "stars": 76,
-    "forks": 3,
-    "description": "Personal agent skills for design engineering, fluid UI, modern CSS/HTML, and AI judgement",
+    "name": "mindroom-ai/mindroom",
+    "url": "https://github.com/mindroom-ai/mindroom",
+    "stars": 411,
+    "forks": 34,
+    "description": "AI agents that know you and your work, in a chat app anyone can use. Open source, any model, self-host or hosted.",
     "language": "Python",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-11-28"
+    "pushed_at": "2026-11-29"
   },
   {
-    "name": "Blinks44/hearth",
-    "url": "https://github.com/Blinks44/hearth",
-    "stars": 46,
-    "forks": 0,
-    "description": "One calm home for your local dev environment: runtimes, PATH, projects, Docker, Kubernetes, databases, and AI agents with a plan and diff be...",
+    "name": "bigfish1913/pi-rust",
+    "url": "https://github.com/bigfish1913/pi-rust",
+    "stars": 317,
+    "forks": 58,
+    "description": "Rust-native, library-first coding-agent runtime and terminal CLI inspired by Pi, with composable LLM providers, tools, sessions, and plugin ...",
+    "language": "Rust",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+    "url": "https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills",
+    "stars": 277,
+    "forks": 27,
+    "description": "100+ curated Seedance 2.5 prompts with real video previews, plus an installable Agent Skill that optimizes prompts, creates storyboards, and...",
+    "language": "TypeScript",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "btsouth/toolport",
+    "url": "https://github.com/btsouth/toolport",
+    "stars": 247,
+    "forks": 67,
+    "description": "One setup for every coding agent. Check agent configs, plaintext secrets, drift, skills, and token usage with npx @toolport/cli, plus a loca...",
+    "language": "Rust",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "prime-radiant-inc/evener",
+    "url": "https://github.com/prime-radiant-inc/evener",
+    "stars": 212,
+    "forks": 25,
+    "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-...",
     "language": "Go",
-    "tag": "Local AI",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "HIDORAKAI002/ai-workspace-archive",
-    "url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
-    "stars": 39,
-    "forks": 12,
-    "description": "A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP servers, 2,200+ IDE rules (Cursor/Cline), and 30+ system...",
-    "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-11-28"
+    "pushed_at": "2026-11-29"
   },
   {
-    "name": "bjcoombs/ai-native-toolkit",
-    "url": "https://github.com/bjcoombs/ai-native-toolkit",
-    "stars": 37,
-    "forks": 5,
-    "description": "Claude Code plugin & Agent Skills for AI-native development: codebase readiness scoring (/assess), Six Thinking Hats deliberation (/huddle),...",
+    "name": "lucianma05-create/Awesome-Social-AI",
+    "url": "https://github.com/lucianma05-create/Awesome-Social-AI",
+    "stars": 71,
+    "forks": 10,
+    "description": "A curated collection of research on socially intelligent conversational agents.",
     "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-28"
-  },
-  {
-    "name": "aws-samples/sample-citadel",
-    "url": "https://github.com/aws-samples/sample-citadel",
-    "stars": 30,
-    "forks": 8,
-    "description": "A multi-agent platform for transforming enterprises into AI-ready organizations — built on Amazon Bedrock AgentCore, powered by AWS.",
-    "language": "TypeScript",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-11-28"
+    "pushed_at": "2026-11-29"
   },
   {
-    "name": "PyModel/pythinker-code",
-    "url": "https://github.com/PyModel/pythinker-code",
-    "stars": 29,
-    "forks": 9,
-    "description": "Next-generation AI coding agent for your terminal — reads code, edits files, runs tools, and integrates with editors via ACP.",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-28"
+    "name": "jiangjin1999/awesome-multimodal-agentic-coding",
+    "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
+    "stars": 69,
+    "forks": 4,
+    "description": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical world...",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-11-29"
+  },
+  {
+    "name": "NickMonrad/kernel-ai-assistant",
+    "url": "https://github.com/NickMonrad/kernel-ai-assistant",
+    "stars": 39,
+    "forks": 5,
+    "description": "Jandal AI — Local-first Android AI assistant with on-device LLM inference, semantic memory, and extensible skill framework",
+    "language": "Kotlin",
+    "tag": "Local AI",
+    "pushed_at": "2026-11-29"
   }
 ]
