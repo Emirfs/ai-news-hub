@@ -1,33 +1,43 @@
 [
   {
+    "name": "skyelan1999/aide",
+    "url": "https://github.com/skyelan1999/aide",
+    "stars": 378,
+    "forks": 3,
+    "description": "Self-hosted AI workspace for developers and engineers. Bring your own models, work with local or SSH projects, and automate coding and proje...",
+    "language": "Go",
+    "tag": "Local AI",
+    "pushed_at": "2026-11-30"
+  },
+  {
+    "name": "jdrhyne/agent-skills",
+    "url": "https://github.com/jdrhyne/agent-skills",
+    "stars": 239,
+    "forks": 30,
+    "description": "A collection of AI agent skills for Clawdbot, Claude Code, Codex",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-11-30"
+  },
+  {
     "name": "Sagargupta16/awesome-mcp-servers",
     "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-    "stars": 226,
-    "forks": 318,
+    "stars": 230,
+    "forks": 321,
     "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-11-29"
+    "pushed_at": "2026-11-30"
   },
   {
-    "name": "prime-radiant-inc/evener",
-    "url": "https://github.com/prime-radiant-inc/evener",
-    "stars": 215,
-    "forks": 26,
-    "description": "A coding agent: give it a prompt and it reads, writes, runs commands, and searches code in a loop until the work is done, using native tool-...",
+    "name": "leapmux/leapmux",
+    "url": "https://github.com/leapmux/leapmux",
+    "stars": 124,
+    "forks": 10,
+    "description": "AI Coding Agent Multiplexer",
     "language": "Go",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-29"
-  },
-  {
-    "name": "lefttosolve2/open-math-agents",
-    "url": "https://github.com/lefttosolve2/open-math-agents",
-    "stars": 175,
-    "forks": 2585,
-    "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-    "language": "Lean",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-11-29"
+    "pushed_at": "2026-11-30"
   },
   {
     "name": "mstar-project/mstar",
@@ -37,46 +47,36 @@
     "description": "A high-performance, universal serving framework for any-to-any models. ",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-11-29"
+    "pushed_at": "2026-11-30"
   },
   {
-    "name": "Yanshi-Robotics/nerv",
-    "url": "https://github.com/Yanshi-Robotics/nerv",
-    "stars": 100,
-    "forks": 0,
-    "description": "NERV — a nervous system for robots: a language-model brain, a robot body and a world, coupled by one platform",
+    "name": "MaxMiksa/Gravity",
+    "url": "https://github.com/MaxMiksa/Gravity",
+    "stars": 109,
+    "forks": 6,
+    "description": "A powerful local AI agent studio.",
+    "language": "TypeScript",
+    "tag": "Local AI",
+    "pushed_at": "2026-11-30"
+  },
+  {
+    "name": "Bike4Mind/bike4mind",
+    "url": "https://github.com/Bike4Mind/bike4mind",
+    "stars": 97,
+    "forks": 16,
+    "description": "The open-core AI workbench — notebooks, agents, RAG, voice, and images across any model: OpenAI, Anthropic, Google, xAI, or local via Ollama...",
+    "language": "TypeScript",
+    "tag": "Local AI",
+    "pushed_at": "2026-11-30"
+  },
+  {
+    "name": "jiangjin1999/awesome-multimodal-agentic-coding",
+    "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
+    "stars": 69,
+    "forks": 4,
+    "description": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical world...",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-11-29"
-  },
-  {
-    "name": "preloop/preloop",
-    "url": "https://github.com/preloop/preloop",
-    "stars": 97,
-    "forks": 24,
-    "description": "The open-source AI agent control plane and software factory: govern every tool and model call.",
-    "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-29"
-  },
-  {
-    "name": "tensorpass/aiconnect",
-    "url": "https://github.com/tensorpass/aiconnect",
-    "stars": 50,
-    "forks": 0,
-    "description": "AI Connect is the open source SDK of TensorPass for websites. Add an AI chat, a search bar that answers or an AI mode that runs on each visi...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-11-29"
-  },
-  {
-    "name": "for-real-labs/brickbuilder-ai",
-    "url": "https://github.com/for-real-labs/brickbuilder-ai",
-    "stars": 36,
-    "forks": 9,
-    "description": "LEGO Design Agent",
-    "language": "Python",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-11-29"
+    "pushed_at": "2026-11-30"
   }
 ]

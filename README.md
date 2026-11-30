@@ -8,7 +8,7 @@
 
 > **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
 > Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Index generated:** `2026-11-29 23:39 UTC` | **Source-linked stories:** `374`
+> **Index generated:** `2026-11-30 02:13 UTC` | **Source-linked stories:** `374`
 
 **Publication Outlets:**
 - 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
@@ -20,11 +20,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 312.9k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 288.7k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 313.0k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 288.8k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
 | [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.0k` | Autonomous Agents | `Python` | The agent that grows with you |
 | [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.0k` | Developer Tools | `TypeScript` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 212.9k` | Autonomous Agents | `TypeScript` | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ... |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 213.0k` | Autonomous Agents | `TypeScript` | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ... |
 
 ### 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -32,11 +32,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | `★ 226` | `2026-11-29` | Indie Tool | `Python` | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resour... |
-| [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener) | `★ 215` | `2026-11-29` | Indie Tool | `Go` | A coding agent: give it a prompt and it reads, writes, runs commands, and searches co... |
-| [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | `★ 175` | `2026-11-29` | Experimental Agent | `Lean` | Collaborative registry of open mathematical problems and AI-solved problems for multi... |
-| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 117` | `2026-11-29` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
-| [Yanshi-Robotics/nerv](https://github.com/Yanshi-Robotics/nerv) | `★ 100` | `2026-11-29` | Embodied AI | `Python` | NERV — a nervous system for robots: a language-model brain, a robot body and a world,... |
+| [skyelan1999/aide](https://github.com/skyelan1999/aide) | `★ 378` | `2026-11-30` | Local AI | `Go` | Self-hosted AI workspace for developers and engineers. Bring your own models, work wi... |
+| [jdrhyne/agent-skills](https://github.com/jdrhyne/agent-skills) | `★ 239` | `2026-11-30` | Experimental Agent | `Python` | A collection of AI agent skills for Clawdbot, Claude Code, Codex |
+| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | `★ 230` | `2026-11-30` | Indie Tool | `Python` | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resour... |
+| [leapmux/leapmux](https://github.com/leapmux/leapmux) | `★ 124` | `2026-11-30` | Experimental Agent | `Go` | AI Coding Agent Multiplexer |
+| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 117` | `2026-11-30` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
 
 ### 📰 Source-linked AI stories (direct Markdown)
 
@@ -423,7 +423,7 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 > **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
 > Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Dizin oluşturma:** `2026-11-29 23:39 UTC` | **Yayımlanan haber:** `374`
+> **Dizin oluşturma:** `2026-11-30 02:13 UTC` | **Yayımlanan haber:** `374`
 
 **Yayın Kanalları:**
 - 🌐 [Canlı Web Sitesi (Beyaz Mod & Gece Modu)](https://emirfs.github.io/ai-news-hub/)
