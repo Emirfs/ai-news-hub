@@ -8,7 +8,7 @@
 
 > **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
 > Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Index generated:** `2026-11-30 02:13 UTC` | **Source-linked stories:** `374`
+> **Index generated:** `2026-11-30 11:51 UTC` | **Source-linked stories:** `374`
 
 **Publication Outlets:**
 - 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
@@ -20,11 +20,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 313.0k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 288.8k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.0k` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.0k` | Developer Tools | `TypeScript` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 213.0k` | Autonomous Agents | `TypeScript` | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 313.3k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 289.1k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.1k` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.1k` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 213.4k` | Autonomous Agents | `TypeScript` | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ... |
 
 ### 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -32,11 +32,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [skyelan1999/aide](https://github.com/skyelan1999/aide) | `★ 378` | `2026-11-30` | Local AI | `Go` | Self-hosted AI workspace for developers and engineers. Bring your own models, work wi... |
-| [jdrhyne/agent-skills](https://github.com/jdrhyne/agent-skills) | `★ 239` | `2026-11-30` | Experimental Agent | `Python` | A collection of AI agent skills for Clawdbot, Claude Code, Codex |
-| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | `★ 230` | `2026-11-30` | Indie Tool | `Python` | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resour... |
-| [leapmux/leapmux](https://github.com/leapmux/leapmux) | `★ 124` | `2026-11-30` | Experimental Agent | `Go` | AI Coding Agent Multiplexer |
-| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 117` | `2026-11-30` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
+| [perfectgf/lora-dataset-studio](https://github.com/perfectgf/lora-dataset-studio) | `★ 408` | `2026-11-30` | Local AI | `Python` | Free local AI studio for images and video: create and edit images, make video clips, ... |
+| [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | `★ 217` | `2026-11-30` | Experimental Agent | `Lean` | Collaborative registry of open mathematical problems and AI-solved problems for multi... |
+| [chonghanqin/Awesome-Agentic-Robots](https://github.com/chonghanqin/Awesome-Agentic-Robots) | `★ 215` | `2026-11-30` | Embodied AI | `Python` | The offcial repo of "Towards Agentic Robots: Model, Data, Environment, and Harness" |
+| [ysunyang4/webagent](https://github.com/ysunyang4/webagent) | `★ 199` | `2026-11-30` | Local AI | `JavaScript` | Browser extension that connects web AI assistants (ChatGPT, Google AI Studio, Gemini,... |
+| [atrislabs/atris](https://github.com/atrislabs/atris) | `★ 71` | `2026-11-30` | Indie Tool | `JavaScript` | The operating system for agent teams: shared memory, workspaces, and tools that run e... |
 
 ### 📰 Source-linked AI stories (direct Markdown)
 
@@ -423,7 +423,7 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 > **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
 > Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Dizin oluşturma:** `2026-11-30 02:13 UTC` | **Yayımlanan haber:** `374`
+> **Dizin oluşturma:** `2026-11-30 11:51 UTC` | **Yayımlanan haber:** `374`
 
 **Yayın Kanalları:**
 - 🌐 [Canlı Web Sitesi (Beyaz Mod & Gece Modu)](https://emirfs.github.io/ai-news-hub/)
