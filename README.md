@@ -8,7 +8,7 @@
 
 > **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
 > Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Index generated:** `2026-12-01 02:23 UTC` | **Source-linked stories:** `376`
+> **Index generated:** `2026-12-01 19:57 UTC` | **Source-linked stories:** `378`
 
 **Publication Outlets:**
 - 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
@@ -20,11 +20,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 313.7k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 289.3k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.3k` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.3k` | Developer Tools | `TypeScript` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 213.8k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 314.4k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 289.7k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.5k` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.4k` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 214.4k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
 
 ### 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -32,16 +32,18 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [NVIDIA/NeMo-Relay](https://github.com/NVIDIA/NeMo-Relay) | `★ 268` | `2026-12-01` | Indie Tool | `Rust` | Multi-language agent runtime and library for execution scope management, lifecycle ev... |
-| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | `★ 243` | `2026-12-01` | Indie Tool | `Python` | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resour... |
-| [Last-emo-boy/rikune](https://github.com/Last-emo-boy/rikune) | `★ 240` | `2026-12-01` | Experimental Agent | `Python` | Verified Reverse-Engineering Core Engine for AI Agents & Analysts — slice, decompile,... |
-| [gazebosim/gz-sensors](https://github.com/gazebosim/gz-sensors) | `★ 178` | `2026-12-01` | Embodied AI | `C++` | Provides numerous sensor models designed to generate realistic data from simulation e... |
-| [kemiljk/skills](https://github.com/kemiljk/skills) | `★ 76` | `2026-12-01` | Experimental Agent | `Python` | Personal agent skills for design engineering, fluid UI, modern CSS/HTML, and AI judge... |
+| [agentclientprotocol/registry](https://github.com/agentclientprotocol/registry) | `★ 482` | `2026-12-01` | Experimental Agent | `Python` | Registry of agents implementing the Agent Client Protocol (ACP) |
+| [ncoevoet/facet](https://github.com/ncoevoet/facet) | `★ 417` | `2026-12-01` | Local AI | `Python` | Local AI photo scoring, culling, and gallery — score, organise, and explore your libr... |
+| [computesdk/computesdk](https://github.com/computesdk/computesdk) | `★ 304` | `2026-12-01` | Experimental Agent | `TypeScript` | A free and open-source toolkit for running other people's code in your applications. |
+| [DemonGatanjieu/Anomalous_Model_Browser](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) | `★ 253` | `2026-12-01` | Local AI | `JavaScript` | Zero-custom-nodes local companion for ComfyUI: visual model & workflow asset manager,... |
+| [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener) | `★ 219` | `2026-12-01` | Indie Tool | `Go` | A coding agent: give it a prompt and it reads, writes, runs commands, and searches co... |
 
 ### 📰 Source-linked AI stories (direct Markdown)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
+| `2026-12-01` | Robotics & Hardware | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](src/content/news/2026-12-01-nvidia-and-aws-bring-vera-rubin.md) | Amazon EC2 P | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-nvidia-and-aws-bring-vera-rubin/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) |
 | `2026-11-30` | LLMs & Foundation Models | [People must remain in control of the future](src/content/news/2026-12-01-people-must-remain-in-control-of.md) | OpenAI proposes | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-people-must-remain-in-control-of/) | [OpenAI News](https://openai.com/index/people-must-remain-in-control-of-the-future) |
 | `2026-11-30` | LLMs & Foundation Models | [Netomi unlocks the agentic web for the enterprise](src/content/news/2026-12-01-netomi-unlocks-the-agentic-web-for.md) | Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as ... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-netomi-unlocks-the-agentic-web-for/) | [OpenAI News](https://openai.com/business/customer-stories/netomi-2026) |
 | `2026-11-27` | AI Research | [What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning](src/content/news/2026-11-27-what-who-and-when-structured-harm.md) | The growing use of large language models (LLMs) for mental health support raises important safety concerns. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-11-27-what-who-and-when-structured-harm/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33263) |
@@ -425,7 +427,7 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 > **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
 > Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Dizin oluşturma:** `2026-12-01 02:23 UTC` | **Yayımlanan haber:** `376`
+> **Dizin oluşturma:** `2026-12-01 19:57 UTC` | **Yayımlanan haber:** `378`
 
 **Yayın Kanalları:**
 - 🌐 [Canlı Web Sitesi (Beyaz Mod & Gece Modu)](https://emirfs.github.io/ai-news-hub/)
@@ -435,6 +437,8 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
+| `2026-12-01` | Robotics & Hardware | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](src/content/news/2026-12-01-nvidia-and-aws-bring-vera-rubin.md) | Amazon EC2 P | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-nvidia-and-aws-bring-vera-rubin/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) |
 | `2026-11-30` | LLMs & Foundation Models | [People must remain in control of the future](src/content/news/2026-12-01-people-must-remain-in-control-of.md) | OpenAI proposes | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-people-must-remain-in-control-of/) | [OpenAI News](https://openai.com/index/people-must-remain-in-control-of-the-future) |
 | `2026-11-30` | LLMs & Foundation Models | [Netomi unlocks the agentic web for the enterprise](src/content/news/2026-12-01-netomi-unlocks-the-agentic-web-for.md) | Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-netomi-unlocks-the-agentic-web-for/) | [OpenAI News](https://openai.com/business/customer-stories/netomi-2026) |
 | `2026-11-27` | AI Research | [What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning](src/content/news/2026-11-27-what-who-and-when-structured-harm.md) | The growing use of large language models (LLMs) for mental health support raises important safety concerns. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-11-27-what-who-and-when-structured-harm/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33263) |
