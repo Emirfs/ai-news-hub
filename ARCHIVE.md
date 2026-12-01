@@ -8,7 +8,7 @@
 
 > **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
 > Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Index generated:** `2026-11-30 11:51 UTC` | **Source-linked stories:** `374`
+> **Index generated:** `2026-12-01 02:23 UTC` | **Source-linked stories:** `376`
 
 **Publication Outlets:**
 - 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
@@ -20,11 +20,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 313.3k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 289.1k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.1k` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.1k` | Developer Tools | `TypeScript` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 213.4k` | Autonomous Agents | `TypeScript` | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data ... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 313.7k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 289.3k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.3k` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.3k` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 213.8k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
 
 ### 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -32,16 +32,18 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [perfectgf/lora-dataset-studio](https://github.com/perfectgf/lora-dataset-studio) | `★ 408` | `2026-11-30` | Local AI | `Python` | Free local AI studio for images and video: create and edit images, make video clips, ... |
-| [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | `★ 217` | `2026-11-30` | Experimental Agent | `Lean` | Collaborative registry of open mathematical problems and AI-solved problems for multi... |
-| [chonghanqin/Awesome-Agentic-Robots](https://github.com/chonghanqin/Awesome-Agentic-Robots) | `★ 215` | `2026-11-30` | Embodied AI | `Python` | The offcial repo of "Towards Agentic Robots: Model, Data, Environment, and Harness" |
-| [ysunyang4/webagent](https://github.com/ysunyang4/webagent) | `★ 199` | `2026-11-30` | Local AI | `JavaScript` | Browser extension that connects web AI assistants (ChatGPT, Google AI Studio, Gemini,... |
-| [atrislabs/atris](https://github.com/atrislabs/atris) | `★ 71` | `2026-11-30` | Indie Tool | `JavaScript` | The operating system for agent teams: shared memory, workspaces, and tools that run e... |
+| [NVIDIA/NeMo-Relay](https://github.com/NVIDIA/NeMo-Relay) | `★ 268` | `2026-12-01` | Indie Tool | `Rust` | Multi-language agent runtime and library for execution scope management, lifecycle ev... |
+| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | `★ 243` | `2026-12-01` | Indie Tool | `Python` | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resour... |
+| [Last-emo-boy/rikune](https://github.com/Last-emo-boy/rikune) | `★ 240` | `2026-12-01` | Experimental Agent | `Python` | Verified Reverse-Engineering Core Engine for AI Agents & Analysts — slice, decompile,... |
+| [gazebosim/gz-sensors](https://github.com/gazebosim/gz-sensors) | `★ 178` | `2026-12-01` | Embodied AI | `C++` | Provides numerous sensor models designed to generate realistic data from simulation e... |
+| [kemiljk/skills](https://github.com/kemiljk/skills) | `★ 76` | `2026-12-01` | Experimental Agent | `Python` | Personal agent skills for design engineering, fluid UI, modern CSS/HTML, and AI judge... |
 
 ### 📰 Source-linked AI stories (direct Markdown)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-11-30` | LLMs & Foundation Models | [People must remain in control of the future](src/content/news/2026-12-01-people-must-remain-in-control-of.md) | OpenAI proposes | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-people-must-remain-in-control-of/) | [OpenAI News](https://openai.com/index/people-must-remain-in-control-of-the-future) |
+| `2026-11-30` | LLMs & Foundation Models | [Netomi unlocks the agentic web for the enterprise](src/content/news/2026-12-01-netomi-unlocks-the-agentic-web-for.md) | Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as ... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-netomi-unlocks-the-agentic-web-for/) | [OpenAI News](https://openai.com/business/customer-stories/netomi-2026) |
 | `2026-11-27` | AI Research | [What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning](src/content/news/2026-11-27-what-who-and-when-structured-harm.md) | The growing use of large language models (LLMs) for mental health support raises important safety concerns. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-11-27-what-who-and-when-structured-harm/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33263) |
 | `2026-11-27` | AI Research | [General-Purpose Decision Models for AI Configuration Tuning](src/content/news/2026-11-27-general-purpose-decision-models-for-ai-configuration.md) | AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-11-27-general-purpose-decision-models-for-ai-configuration/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33190) |
 | `2026-11-27` | AI Research | [Context Scaling: A New Frontier of AI Scaling](src/content/news/2026-11-27-context-scaling-a-new-frontier-of.md) | Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on ... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-11-27-context-scaling-a-new-frontier-of/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33160) |
@@ -423,7 +425,7 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 > **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
 > Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Dizin oluşturma:** `2026-11-30 11:51 UTC` | **Yayımlanan haber:** `374`
+> **Dizin oluşturma:** `2026-12-01 02:23 UTC` | **Yayımlanan haber:** `376`
 
 **Yayın Kanalları:**
 - 🌐 [Canlı Web Sitesi (Beyaz Mod & Gece Modu)](https://emirfs.github.io/ai-news-hub/)
@@ -433,6 +435,8 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-11-30` | LLMs & Foundation Models | [People must remain in control of the future](src/content/news/2026-12-01-people-must-remain-in-control-of.md) | OpenAI proposes | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-people-must-remain-in-control-of/) | [OpenAI News](https://openai.com/index/people-must-remain-in-control-of-the-future) |
+| `2026-11-30` | LLMs & Foundation Models | [Netomi unlocks the agentic web for the enterprise](src/content/news/2026-12-01-netomi-unlocks-the-agentic-web-for.md) | Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-netomi-unlocks-the-agentic-web-for/) | [OpenAI News](https://openai.com/business/customer-stories/netomi-2026) |
 | `2026-11-27` | AI Research | [What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning](src/content/news/2026-11-27-what-who-and-when-structured-harm.md) | The growing use of large language models (LLMs) for mental health support raises important safety concerns. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-11-27-what-who-and-when-structured-harm/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33263) |
 | `2026-11-27` | AI Research | [General-Purpose Decision Models for AI Configuration Tuning](src/content/news/2026-11-27-general-purpose-decision-models-for-ai-configuration.md) | AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-11-27-general-purpose-decision-models-for-ai-configuration/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33190) |
 | `2026-11-27` | AI Research | [Context Scaling: A New Frontier of AI Scaling](src/content/news/2026-11-27-context-scaling-a-new-frontier-of.md) | Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-11-27-context-scaling-a-new-frontier-of/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.33160) |

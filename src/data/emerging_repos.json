@@ -1,82 +1,82 @@
 [
   {
-    "name": "perfectgf/lora-dataset-studio",
-    "url": "https://github.com/perfectgf/lora-dataset-studio",
-    "stars": 408,
-    "forks": 47,
-    "description": "Free local AI studio for images and video: create and edit images, make video clips, upscale, remove backgrounds, build datasets and train L...",
-    "language": "Python",
-    "tag": "Local AI",
-    "pushed_at": "2026-11-30"
-  },
-  {
-    "name": "lefttosolve2/open-math-agents",
-    "url": "https://github.com/lefttosolve2/open-math-agents",
-    "stars": 217,
-    "forks": 3159,
-    "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-    "language": "Lean",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-11-30"
-  },
-  {
-    "name": "chonghanqin/Awesome-Agentic-Robots",
-    "url": "https://github.com/chonghanqin/Awesome-Agentic-Robots",
-    "stars": 215,
-    "forks": 7,
-    "description": "The offcial repo of \"Towards Agentic Robots: Model, Data, Environment, and Harness\"",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-11-30"
-  },
-  {
-    "name": "ysunyang4/webagent",
-    "url": "https://github.com/ysunyang4/webagent",
-    "stars": 199,
-    "forks": 48,
-    "description": "Browser extension that connects web AI assistants (ChatGPT, Google AI Studio, Gemini, DeepSeek, Kimi, Qwen) to the local Nexus execution lay...",
-    "language": "JavaScript",
-    "tag": "Local AI",
-    "pushed_at": "2026-11-30"
-  },
-  {
-    "name": "atrislabs/atris",
-    "url": "https://github.com/atrislabs/atris",
-    "stars": 71,
-    "forks": 3,
-    "description": "The operating system for agent teams: shared memory, workspaces, and tools that run entire operations across code, research, and business.",
-    "language": "JavaScript",
+    "name": "NVIDIA/NeMo-Relay",
+    "url": "https://github.com/NVIDIA/NeMo-Relay",
+    "stars": 268,
+    "forks": 124,
+    "description": "Multi-language agent runtime and library for execution scope management, lifecycle events, and middleware on tool and LLM calls.",
+    "language": "Rust",
     "tag": "Indie Tool",
-    "pushed_at": "2026-11-30"
+    "pushed_at": "2026-12-01"
   },
   {
-    "name": "ilkruglov/developing-ai-agents-skill",
-    "url": "https://github.com/ilkruglov/developing-ai-agents-skill",
-    "stars": 54,
-    "forks": 7,
-    "description": "Инженерный skill для проектирования, реализации, отладки и оценки AI-агентов в Codex и Claude Code по книге Bojie Li.",
+    "name": "Sagargupta16/awesome-mcp-servers",
+    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "stars": 243,
+    "forks": 332,
+    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-01"
+  },
+  {
+    "name": "Last-emo-boy/rikune",
+    "url": "https://github.com/Last-emo-boy/rikune",
+    "stars": 240,
+    "forks": 35,
+    "description": "Verified Reverse-Engineering Core Engine for AI Agents & Analysts — slice, decompile, micro-emulate, solve, and prove.",
     "language": "Python",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-11-30"
+    "pushed_at": "2026-12-01"
   },
   {
-    "name": "ParamThakkar123/simulusion",
-    "url": "https://github.com/ParamThakkar123/simulusion",
-    "stars": 47,
-    "forks": 9,
-    "description": "A modular PyTorch library designed for learning, training, and deploying world models across various environments.",
+    "name": "gazebosim/gz-sensors",
+    "url": "https://github.com/gazebosim/gz-sensors",
+    "stars": 178,
+    "forks": 114,
+    "description": "Provides numerous sensor models designed to generate realistic data from simulation environments.",
+    "language": "C++",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-01"
+  },
+  {
+    "name": "kemiljk/skills",
+    "url": "https://github.com/kemiljk/skills",
+    "stars": 76,
+    "forks": 3,
+    "description": "Personal agent skills for design engineering, fluid UI, modern CSS/HTML, and AI judgement",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-01"
+  },
+  {
+    "name": "jiangjin1999/awesome-multimodal-agentic-coding",
+    "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
+    "stars": 70,
+    "forks": 4,
+    "description": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical world...",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-11-30"
+    "pushed_at": "2026-12-01"
   },
   {
-    "name": "tokensafe-dev/tokensafe",
-    "url": "https://github.com/tokensafe-dev/tokensafe",
-    "stars": 47,
-    "forks": 3,
-    "description": "Your AI agent is smart enough to code all day. Now it actually can. Local runtime firewall & zero-loss context optimizer for AI coding agent...",
+    "name": "Tomclanc/GestureSignv2",
+    "url": "https://github.com/Tomclanc/GestureSignv2",
+    "stars": 69,
+    "forks": 7,
+    "description": "Windows 11 gesture automation for touchpad, touchscreen and mouse. WinUI 3, TipTap, edge gestures, local intent learning and experimental AI...",
+    "language": "C#",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-01"
+  },
+  {
+    "name": "Etamus/NeveAI",
+    "url": "https://github.com/Etamus/NeveAI",
+    "stars": 66,
+    "forks": 2,
+    "description": "NeveAI é uma plataforma de IA local privacy-first, desenvolvida para oferecer uma experiência de alta performance na execução de LLMs, reduz...",
     "language": "Python",
     "tag": "Local AI",
-    "pushed_at": "2026-11-30"
+    "pushed_at": "2026-12-01"
   }
 ]
