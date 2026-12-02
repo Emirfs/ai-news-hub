@@ -8,7 +8,7 @@
 
 > **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
 > Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Index generated:** `2026-12-01 19:57 UTC` | **Source-linked stories:** `378`
+> **Index generated:** `2026-12-02 16:13 UTC` | **Source-linked stories:** `380`
 
 **Publication Outlets:**
 - 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
@@ -20,11 +20,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 314.4k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 289.7k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.5k` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.4k` | Developer Tools | `TypeScript` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 214.4k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 315.1k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 290.1k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.7k` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.6k` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 215.1k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
 
 ### 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -32,16 +32,18 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [agentclientprotocol/registry](https://github.com/agentclientprotocol/registry) | `★ 482` | `2026-12-01` | Experimental Agent | `Python` | Registry of agents implementing the Agent Client Protocol (ACP) |
-| [ncoevoet/facet](https://github.com/ncoevoet/facet) | `★ 417` | `2026-12-01` | Local AI | `Python` | Local AI photo scoring, culling, and gallery — score, organise, and explore your libr... |
-| [computesdk/computesdk](https://github.com/computesdk/computesdk) | `★ 304` | `2026-12-01` | Experimental Agent | `TypeScript` | A free and open-source toolkit for running other people's code in your applications. |
-| [DemonGatanjieu/Anomalous_Model_Browser](https://github.com/DemonGatanjieu/Anomalous_Model_Browser) | `★ 253` | `2026-12-01` | Local AI | `JavaScript` | Zero-custom-nodes local companion for ComfyUI: visual model & workflow asset manager,... |
-| [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener) | `★ 219` | `2026-12-01` | Indie Tool | `Go` | A coding agent: give it a prompt and it reads, writes, runs commands, and searches co... |
+| [lobu-ai/lobu](https://github.com/lobu-ai/lobu) | `★ 240` | `2026-12-02` | Indie Tool | `TypeScript` | Open source. Your tools, memory and Automations live in Lobu, so ChatGPT, Claude, Sla... |
+| [alexgreensh/repo-forensics](https://github.com/alexgreensh/repo-forensics) | `★ 214` | `2026-12-02` | Experimental Agent | `Python` | Offline security scanner for AI-agent repos, skills, plugins, and MCP servers. |
+| [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) | `★ 188` | `2026-12-02` | Indie Tool | `TypeScript` | Your private, on-device personal AI assistant for macOS, Windows and Linux. Chat, cre... |
+| [mingti-org/phyai](https://github.com/mingti-org/phyai) | `★ 161` | `2026-12-02` | Embodied AI | `Python` | PhyAI is a high-performance framework for running Physical AI models (VLA, WAM, and b... |
+| [Lelu-ai/lelu](https://github.com/Lelu-ai/lelu) | `★ 89` | `2026-12-02` | Experimental Agent | `TypeScript` | Open source authorization engine for AI agents. Confidence-aware gating · Human-in-th... |
 
 ### 📰 Source-linked AI stories (direct Markdown)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-02` | Robotics & Hardware | [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](src/content/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback.md) | The last few technology waves were digital. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian) |
+| `2026-12-02` | LLMs & Foundation Models | [Bringing dots to more people in ChatGPT](src/content/news/2026-12-02-bringing-dots-to-more-people-in.md) | Dots are now available with ChatGPT Plus worldwide. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-02-bringing-dots-to-more-people-in/) | [OpenAI News](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
 | `2026-12-01` | Robotics & Hardware | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](src/content/news/2026-12-01-nvidia-and-aws-bring-vera-rubin.md) | Amazon EC2 P | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-nvidia-and-aws-bring-vera-rubin/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) |
 | `2026-11-30` | LLMs & Foundation Models | [People must remain in control of the future](src/content/news/2026-12-01-people-must-remain-in-control-of.md) | OpenAI proposes | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-people-must-remain-in-control-of/) | [OpenAI News](https://openai.com/index/people-must-remain-in-control-of-the-future) |
@@ -427,7 +429,7 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 > **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
 > Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Dizin oluşturma:** `2026-12-01 19:57 UTC` | **Yayımlanan haber:** `378`
+> **Dizin oluşturma:** `2026-12-02 16:13 UTC` | **Yayımlanan haber:** `380`
 
 **Yayın Kanalları:**
 - 🌐 [Canlı Web Sitesi (Beyaz Mod & Gece Modu)](https://emirfs.github.io/ai-news-hub/)
@@ -437,6 +439,8 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-02` | Robotics & Hardware | [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](src/content/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback.md) | The last few technology waves were digital. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian) |
+| `2026-12-02` | LLMs & Foundation Models | [Bringing dots to more people in ChatGPT](src/content/news/2026-12-02-bringing-dots-to-more-people-in.md) | Dots are now available with ChatGPT Plus worldwide. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-02-bringing-dots-to-more-people-in/) | [OpenAI News](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
 | `2026-12-01` | Robotics & Hardware | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](src/content/news/2026-12-01-nvidia-and-aws-bring-vera-rubin.md) | Amazon EC2 P | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-nvidia-and-aws-bring-vera-rubin/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) |
 | `2026-11-30` | LLMs & Foundation Models | [People must remain in control of the future](src/content/news/2026-12-01-people-must-remain-in-control-of.md) | OpenAI proposes | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-people-must-remain-in-control-of/) | [OpenAI News](https://openai.com/index/people-must-remain-in-control-of-the-future) |
