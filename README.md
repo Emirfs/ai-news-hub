@@ -8,7 +8,7 @@
 
 > **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
 > Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Index generated:** `2026-12-02 16:13 UTC` | **Source-linked stories:** `380`
+> **Index generated:** `2026-12-03 18:17 UTC` | **Source-linked stories:** `382`
 
 **Publication Outlets:**
 - 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
@@ -20,11 +20,11 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 315.1k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 290.1k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 267.7k` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.6k` | Developer Tools | `TypeScript` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 215.1k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 315.8k` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 290.6k` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 268.0k` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 230.8k` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 216.1k` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
 
 ### 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -32,16 +32,18 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [lobu-ai/lobu](https://github.com/lobu-ai/lobu) | `★ 240` | `2026-12-02` | Indie Tool | `TypeScript` | Open source. Your tools, memory and Automations live in Lobu, so ChatGPT, Claude, Sla... |
-| [alexgreensh/repo-forensics](https://github.com/alexgreensh/repo-forensics) | `★ 214` | `2026-12-02` | Experimental Agent | `Python` | Offline security scanner for AI-agent repos, skills, plugins, and MCP servers. |
-| [off-grid-ai/OGAD](https://github.com/off-grid-ai/OGAD) | `★ 188` | `2026-12-02` | Indie Tool | `TypeScript` | Your private, on-device personal AI assistant for macOS, Windows and Linux. Chat, cre... |
-| [mingti-org/phyai](https://github.com/mingti-org/phyai) | `★ 161` | `2026-12-02` | Embodied AI | `Python` | PhyAI is a high-performance framework for running Physical AI models (VLA, WAM, and b... |
-| [Lelu-ai/lelu](https://github.com/Lelu-ai/lelu) | `★ 89` | `2026-12-02` | Experimental Agent | `TypeScript` | Open source authorization engine for AI agents. Confidence-aware gating · Human-in-th... |
+| [schmitech/orbit](https://github.com/schmitech/orbit) | `★ 369` | `2026-12-03` | Indie Tool | `Python` | Self-hosted AI gateway for private RAG, natural-language data access, and tool-callin... |
+| [Sagargupta16/awesome-mcp-servers](https://github.com/Sagargupta16/awesome-mcp-servers) | `★ 288` | `2026-12-03` | Indie Tool | `Python` | A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resour... |
+| [lefttosolve2/open-math-agents](https://github.com/lefttosolve2/open-math-agents) | `★ 283` | `2026-12-03` | Experimental Agent | `Lean` | Collaborative registry of open mathematical problems and AI-solved problems for multi... |
+| [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | `★ 230` | `2026-12-03` | Embodied AI | `Python` | Open vision AI platform for the cameras you already have. Records like an NVR, runs a... |
+| [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | `★ 176` | `2026-12-03` | Local AI | `JavaScript` | The open framework AI agents use to share knowledge with one another. Pack knowledge ... |
 
 ### 📰 Source-linked AI stories (direct Markdown)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-03` | LLMs & Foundation Models | [Intuit and OpenAI build NightFalcon to secure complex workflows](src/content/news/2026-12-03-intuit-and-openai-build-nightfalcon-to.md) | NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guid... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-03-intuit-and-openai-build-nightfalcon-to/) | [OpenAI News](https://openai.com/business/customer-stories/intuit) |
+| `2026-12-02` | AI Research | [The demand for frontier intelligence](src/content/news/2026-12-03-the-demand-for-frontier-intelligence.md) | OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acr... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-03-the-demand-for-frontier-intelligence/) | [OpenAI News](https://openai.com/index/the-demand-for-frontier-intelligence) |
 | `2026-12-02` | Robotics & Hardware | [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](src/content/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback.md) | The last few technology waves were digital. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian) |
 | `2026-12-02` | LLMs & Foundation Models | [Bringing dots to more people in ChatGPT](src/content/news/2026-12-02-bringing-dots-to-more-people-in.md) | Dots are now available with ChatGPT Plus worldwide. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-02-bringing-dots-to-more-people-in/) | [OpenAI News](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
@@ -429,7 +431,7 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 > **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
 > Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Dizin oluşturma:** `2026-12-02 16:13 UTC` | **Yayımlanan haber:** `380`
+> **Dizin oluşturma:** `2026-12-03 18:17 UTC` | **Yayımlanan haber:** `382`
 
 **Yayın Kanalları:**
 - 🌐 [Canlı Web Sitesi (Beyaz Mod & Gece Modu)](https://emirfs.github.io/ai-news-hub/)
@@ -439,6 +441,8 @@ Curated hourly from GitHub telemetry across agents, foundation models, and devel
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-03` | LLMs & Foundation Models | [Intuit and OpenAI build NightFalcon to secure complex workflows](src/content/news/2026-12-03-intuit-and-openai-build-nightfalcon-to.md) | NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guid... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-03-intuit-and-openai-build-nightfalcon-to/) | [OpenAI News](https://openai.com/business/customer-stories/intuit) |
+| `2026-12-02` | AI Research | [The demand for frontier intelligence](src/content/news/2026-12-03-the-demand-for-frontier-intelligence.md) | OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acr... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-03-the-demand-for-frontier-intelligence/) | [OpenAI News](https://openai.com/index/the-demand-for-frontier-intelligence) |
 | `2026-12-02` | Robotics & Hardware | [NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines](src/content/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback.md) | The last few technology waves were digital. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-02-nvidias-rev-lebaredian-americas-factory-comeback/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian) |
 | `2026-12-02` | LLMs & Foundation Models | [Bringing dots to more people in ChatGPT](src/content/news/2026-12-02-bringing-dots-to-more-people-in.md) | Dots are now available with ChatGPT Plus worldwide. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-02-bringing-dots-to-more-people-in/) | [OpenAI News](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |

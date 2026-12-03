@@ -1,82 +1,82 @@
 [
   {
-    "name": "lobu-ai/lobu",
-    "url": "https://github.com/lobu-ai/lobu",
-    "stars": 240,
-    "forks": 32,
-    "description": "Open source. Your tools, memory and Automations live in Lobu, so ChatGPT, Claude, Slack or any model can use them. Self-host or use Lobu Clo...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-02"
-  },
-  {
-    "name": "alexgreensh/repo-forensics",
-    "url": "https://github.com/alexgreensh/repo-forensics",
-    "stars": 214,
-    "forks": 31,
-    "description": "Offline security scanner for AI-agent repos, skills, plugins, and MCP servers.",
+    "name": "schmitech/orbit",
+    "url": "https://github.com/schmitech/orbit",
+    "stars": 369,
+    "forks": 64,
+    "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
     "language": "Python",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-02"
-  },
-  {
-    "name": "off-grid-ai/OGAD",
-    "url": "https://github.com/off-grid-ai/OGAD",
-    "stars": 188,
-    "forks": 32,
-    "description": "Your private, on-device personal AI assistant for macOS, Windows and Linux. Chat, create, search files, and connect tools with local models....",
-    "language": "TypeScript",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-02"
+    "pushed_at": "2026-12-03"
   },
   {
-    "name": "mingti-org/phyai",
-    "url": "https://github.com/mingti-org/phyai",
-    "stars": 161,
-    "forks": 42,
-    "description": "PhyAI is a high-performance framework for running Physical AI models (VLA, WAM, and beyond), supporting both cloud-based serving and on-devi...",
+    "name": "Sagargupta16/awesome-mcp-servers",
+    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
+    "stars": 288,
+    "forks": 376,
+    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-03"
+  },
+  {
+    "name": "lefttosolve2/open-math-agents",
+    "url": "https://github.com/lefttosolve2/open-math-agents",
+    "stars": 283,
+    "forks": 4395,
+    "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
+    "language": "Lean",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-03"
+  },
+  {
+    "name": "open-nvr/open-nvr",
+    "url": "https://github.com/open-nvr/open-nvr",
+    "stars": 230,
+    "forks": 48,
+    "description": "Open vision AI platform for the cameras you already have. Records like an NVR, runs any AI model through one open contract, and ships apps: ...",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-02"
+    "pushed_at": "2026-12-03"
   },
   {
-    "name": "Lelu-ai/lelu",
-    "url": "https://github.com/Lelu-ai/lelu",
-    "stars": 89,
-    "forks": 23,
-    "description": "Open source authorization engine for AI agents. Confidence-aware gating · Human-in-the-loop review · Policy-as-code · Full audit trail",
-    "language": "TypeScript",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-02"
-  },
-  {
-    "name": "apoapostolov/hermes-agent-awesome-plugins",
-    "url": "https://github.com/apoapostolov/hermes-agent-awesome-plugins",
-    "stars": 62,
-    "forks": 5,
-    "description": "An installable Hermes Agent plugin pack for AI power users: unified provider quotas, stalled-tool control, reasoning and iteration budgets, ...",
+    "name": "HiveForensics-AI/knolo-core",
+    "url": "https://github.com/HiveForensics-AI/knolo-core",
+    "stars": 176,
+    "forks": 55,
+    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by ...",
     "language": "JavaScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-02"
-  },
-  {
-    "name": "logicplanes/kaeso",
-    "url": "https://github.com/logicplanes/kaeso",
-    "stars": 62,
-    "forks": 3,
-    "description": "Kaeso - open-source self-hosted AI gateway in Rust (MIT). One API for OpenAI, Anthropic, Gemini, and local models with hard budgets, fallbac...",
-    "language": "Rust",
     "tag": "Local AI",
-    "pushed_at": "2026-12-02"
+    "pushed_at": "2026-12-03"
   },
   {
-    "name": "omacom/omarchy-local-ai",
-    "url": "https://github.com/omacom/omarchy-local-ai",
-    "stars": 57,
-    "forks": 26,
-    "description": "Local model catalog for Omarchy agent use",
+    "name": "basetenlabs/baseten-switch",
+    "url": "https://github.com/basetenlabs/baseten-switch",
+    "stars": 103,
+    "forks": 9,
+    "description": "Local macOS app and gateway for routing AI coding harnesses through Baseten",
+    "language": "Go",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-03"
+  },
+  {
+    "name": "Adyansh04/grove-g1",
+    "url": "https://github.com/Adyansh04/grove-g1",
+    "stars": 99,
+    "forks": 11,
+    "description": "ROS 2 Jazzy autonomy stack for the Unitree G1 humanoid, developed in simulation first on unitree_mujoco: a learned walking policy in ros2_co...",
+    "language": "C++",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-03"
+  },
+  {
+    "name": "QWED-AI/qwed-verification",
+    "url": "https://github.com/QWED-AI/qwed-verification",
+    "stars": 81,
+    "forks": 17,
+    "description": "Open-source AI verification infrastructure for deterministic verification of LLM outputs, tool calls, code, schemas, and agent state before ...",
     "language": "Python",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-02"
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-03"
   }
 ]
