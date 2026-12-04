@@ -25,7 +25,10 @@ import { getPath } from '../utils/url';
       <section class="p-6 rounded bg-[var(--bg-card)] border border-[var(--border-subtle)] font-mono text-xs text-[var(--text-body)] overflow-x-auto">
         <p class="font-bold text-[var(--accent-editorial)] uppercase mb-3">// Autonomous Pipeline Flow</p>
         <pre class="bg-transparent p-0 text-[var(--text-body)] font-mono">
-[Anthropic, OpenAI, arXiv, Hugging Face, NVIDIA feeds]
+[24 Official Primary Feeds: OpenAI, Anthropic, DeepMind, Google Research,
+ Apple ML, Microsoft Research, Meta AI, AWS ML, NVIDIA, Hugging Face,
+ Qwen, Ollama, Together AI, PyTorch, GitHub, Cloudflare, MIT, Stanford,
+ Berkeley BAIR, arXiv (cs.AI, cs.LG, cs.CL, cs.RO)]
                │
 [Reddit, Hugging Face papers, optional X links]
                │
@@ -33,10 +36,10 @@ import { getPath } from '../utils/url';
 [Require a dated official source page]
                │
                ▼
-[Deduplicate by original source URL]
+[Deduplicate by original source URL & headline similarity]
                │
                ▼
-[Publish attributed excerpt or extractive summary]
+[Publish attributed excerpt, takeaways & tags]
                │
                ▼
 [GitHub commit → Astro build → GitHub Pages]

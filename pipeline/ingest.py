@@ -16,16 +16,36 @@ from pipeline.social_discovery import discover_primary_candidates, fetch_page_ex
 
 HISTORY_FILE = Path(__file__).parent / "history.json"
 FEEDS = [
+    # Frontier Model Labs
     {"name": "Anthropic Newsroom", "type": "anthropic_html", "url": "https://www.anthropic.com/news", "category": "LLMs & Foundation Models", "score": 60},
     {"name": "OpenAI News", "type": "rss", "url": "https://openai.com/news/rss.xml", "category": "LLMs & Foundation Models", "score": 58},
-    {"name": "Google DeepMind", "type": "rss", "url": "https://deepmind.google/blog/rss.xml", "category": "LLMs & Foundation Models", "score": 56},
+    {"name": "Google DeepMind", "type": "rss", "url": "https://blog.google/technology/google-deepmind/rss/", "category": "LLMs & Foundation Models", "score": 56},
     {"name": "Google AI Blog", "type": "rss", "url": "https://blog.google/technology/ai/rss/", "category": "LLMs & Foundation Models", "score": 52},
-    {"name": "Microsoft Research", "type": "rss", "url": "https://www.microsoft.com/en-us/research/feed/", "category": "AI Research", "score": 48},
+    # Open Source & Developer Ecosystems
+    {"name": "Hugging Face Blog", "type": "atom", "url": "https://huggingface.co/blog/feed.xml", "category": "Open Source AI", "score": 52},
+    {"name": "Qwen Blog", "type": "rss", "url": "https://qwenlm.github.io/blog/index.xml", "category": "Open Source AI", "score": 52},
+    {"name": "Ollama Blog", "type": "rss", "url": "https://ollama.com/blog/rss.xml", "category": "Open Source AI", "score": 48},
+    {"name": "Together AI", "type": "rss", "url": "https://www.together.ai/blog/rss.xml", "category": "Open Source AI", "score": 48},
+    {"name": "PyTorch Blog", "type": "rss", "url": "https://pytorch.org/blog/feed/", "category": "Open Source AI", "score": 48},
     {"name": "Meta Engineering AI", "type": "rss", "url": "https://engineering.fb.com/category/ml-applications/feed/", "category": "Open Source AI", "score": 48},
-    {"name": "Hugging Face Blog", "type": "atom", "url": "https://huggingface.co/blog/feed.xml", "category": "Open Source AI", "score": 50},
-    {"name": "NVIDIA AI Blog", "type": "rss", "url": "https://blogs.nvidia.com/feed/", "category": "Robotics & Hardware", "score": 46},
-    {"name": "arXiv (cs.AI)", "type": "rss", "url": "https://export.arxiv.org/rss/cs.AI", "category": "AI Research", "score": 40},
-    {"name": "arXiv (cs.LG)", "type": "rss", "url": "https://export.arxiv.org/rss/cs.LG", "category": "AI Research", "score": 40},
+    # Research Labs & Universities
+    {"name": "Google Research", "type": "rss", "url": "https://research.google/blog/rss/", "category": "AI Research", "score": 50},
+    {"name": "Apple ML Research", "type": "rss", "url": "https://machinelearning.apple.com/rss.xml", "category": "AI Research", "score": 50},
+    {"name": "Microsoft Research", "type": "rss", "url": "https://www.microsoft.com/en-us/research/feed/", "category": "AI Research", "score": 48},
+    {"name": "BAIR (Berkeley AI)", "type": "rss", "url": "https://bair.berkeley.edu/blog/feed.xml", "category": "AI Research", "score": 46},
+    {"name": "MIT AI News", "type": "rss", "url": "https://news.mit.edu/topic/mitartificial-intelligence2-rss.xml", "category": "AI Research", "score": 44},
+    {"name": "Stanford SAIL", "type": "rss", "url": "https://ai.stanford.edu/blog/feed.xml", "category": "AI Research", "score": 46},
+    # Cloud & Industry Infrastructure
+    {"name": "AWS Machine Learning", "type": "rss", "url": "https://aws.amazon.com/blogs/machine-learning/feed/", "category": "Industry & Startups", "score": 46},
+    {"name": "GitHub AI & ML", "type": "rss", "url": "https://github.blog/ai-and-ml/feed/", "category": "Industry & Startups", "score": 46},
+    {"name": "Cloudflare AI", "type": "rss", "url": "https://blog.cloudflare.com/tag/ai/rss/", "category": "Industry & Startups", "score": 44},
+    # Hardware & Robotics
+    {"name": "NVIDIA AI Blog", "type": "rss", "url": "https://blogs.nvidia.com/feed/", "category": "Robotics & Hardware", "score": 48},
+    # Academic Preprints (arXiv)
+    {"name": "arXiv (cs.AI)", "type": "rss", "url": "https://rss.arxiv.org/rss/cs.AI", "category": "AI Research", "score": 40},
+    {"name": "arXiv (cs.LG)", "type": "rss", "url": "https://rss.arxiv.org/rss/cs.LG", "category": "AI Research", "score": 40},
+    {"name": "arXiv (cs.CL)", "type": "rss", "url": "https://rss.arxiv.org/rss/cs.CL", "category": "LLMs & Foundation Models", "score": 40},
+    {"name": "arXiv (cs.RO)", "type": "rss", "url": "https://rss.arxiv.org/rss/cs.RO", "category": "Robotics & Hardware", "score": 40},
 ]
 RELEVANCE_PATTERNS = [
     r"\b(ai|artificial intelligence)\b",
@@ -33,8 +53,8 @@ RELEVANCE_PATTERNS = [
     r"\b(deep learning|machine learning)\b",
     r"\b(neural network|transformers?|reasoning|benchmarks?)\b",
     r"\b(gpus?|chip|silicon|accelerator|robotics|embodied ai|humanoid)\b",
-    r"\b(open source|weights|checkpoint|autonomous agent|agents|agentic)\b",
-    r"\b(gemini|openai|chatgpt|claude|anthropic|deepmind|deepseek|mistral|llama|groq|gpt[-\s]?\d+|opus\s+\d+(?:\.\d+)?)\b",
+    r"\b(open source|weights|checkpoint|autonomous agent|agents|agentic|mcp)\b",
+    r"\b(gemini|openai|chatgpt|claude|anthropic|deepmind|deepseek|mistral|llama|qwen|ollama|pytorch|vllm|bedrock|sagemaker|copilot|mlx|groq|gpt[-\s]?\d+|opus\s+\d+(?:\.\d+)?)\b",
 ]
 COMPILED_PATTERNS = [re.compile(p, re.IGNORECASE) for p in RELEVANCE_PATTERNS]
 RUMOR_RE = re.compile(r"\b(rumou?rs?|leaks?|leaked|speculation|unreleased|unconfirmed|reportedly|allegedly|expected)\b", re.I)
@@ -300,7 +320,7 @@ def collect_candidate_news(max_items: int = 5) -> list[dict]:
             existing_titles.append(pub["title"])
 
     sources: list[dict] = []
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=10) as pool:
         feed_futures = [pool.submit(fetch_feed_data, feed) for feed in FEEDS]
         discovery_future = pool.submit(discover_primary_candidates)
         for fut in as_completed(feed_futures):
@@ -343,7 +363,7 @@ def collect_candidate_news(max_items: int = 5) -> list[dict]:
     # Check reachability & enrich short excerpts in parallel for top candidates
     probe_pool = deduped[: max(max_items * 4, 12)]
     live_flags: dict[str, bool] = {}
-    with ThreadPoolExecutor(max_workers=6) as pool:
+    with ThreadPoolExecutor(max_workers=10) as pool:
         futs = {pool.submit(verify_live_url, item["url"]): item["url"] for item in probe_pool}
         for fut in as_completed(futs):
             live_flags[futs[fut]] = bool(fut.result())

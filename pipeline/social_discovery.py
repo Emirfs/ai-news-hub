@@ -20,15 +20,29 @@ OFFICIAL_HOSTS = {
     "huggingface.co",
     "arxiv.org",
     "export.arxiv.org",
+    "rss.arxiv.org",
     "blogs.nvidia.com",
     "deepmind.google",
     "blog.google",
+    "research.google",
+    "machinelearning.apple.com",
     "ai.meta.com",
     "engineering.fb.com",
     "mistral.ai",
     "www.microsoft.com",
     "deepseek.com",
     "api-docs.deepseek.com",
+    "qwenlm.github.io",
+    "ollama.com",
+    "www.together.ai",
+    "together.ai",
+    "pytorch.org",
+    "aws.amazon.com",
+    "github.blog",
+    "blog.cloudflare.com",
+    "bair.berkeley.edu",
+    "news.mit.edu",
+    "ai.stanford.edu",
 }
 REDDIT_FEEDS = [
     "https://www.reddit.com/r/MachineLearning/new/.rss",
@@ -52,6 +66,12 @@ def is_official(url):
         return parsed.path.startswith("/abs/")
     if parsed.hostname == "www.microsoft.com":
         return parsed.path.startswith("/en-us/research/")
+    if parsed.hostname == "aws.amazon.com":
+        return parsed.path.startswith("/blogs/")
+    if parsed.hostname == "qwenlm.github.io":
+        return parsed.path.startswith("/blog/")
+    if parsed.hostname == "ollama.com":
+        return parsed.path.startswith("/blog/")
     return True
 
 

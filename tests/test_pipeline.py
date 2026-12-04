@@ -5,7 +5,7 @@ from io import StringIO
 from unittest.mock import patch
 
 from pipeline.generator import create_slug, format_markdown_file, generate_article_from_item, infer_tags
-from pipeline.ingest import _AnthropicNewsParser, clean_url, is_similar_title, parse_publication_date, source_excerpt
+from pipeline.ingest import FEEDS, _AnthropicNewsParser, clean_url, is_similar_title, parse_publication_date, source_excerpt
 from pipeline.news_mcp import dispatch
 from pipeline.repos import compute_star_delta
 from pipeline.social_discovery import Metadata, is_official
@@ -62,8 +62,23 @@ class TestSocialDiscovery(unittest.TestCase):
         self.assertTrue(is_official("https://arxiv.org/abs/2611.01234"))
         self.assertFalse(is_official("https://arxiv.org/pdf/2611.01234"))
         self.assertTrue(is_official("https://deepmind.google/blog/post"))
+        self.assertTrue(is_official("https://research.google/blog/new-paper"))
+        self.assertTrue(is_official("https://machinelearning.apple.com/research/test"))
+        self.assertTrue(is_official("https://qwenlm.github.io/blog/qwen3/"))
+        self.assertTrue(is_official("https://ollama.com/blog/new-models"))
+        self.assertTrue(is_official("https://aws.amazon.com/blogs/machine-learning/bedrock-update/"))
+        self.assertFalse(is_official("https://aws.amazon.com/pricing/"))
+        self.assertTrue(is_official("https://bair.berkeley.edu/blog/2026/01/01/test/"))
+        self.assertTrue(is_official("https://pytorch.org/blog/pytorch-release/"))
         self.assertFalse(is_official("http://openai.com/news/insecure"))
         self.assertFalse(is_official("https://example.com/blog/ai"))
+
+    def test_all_configured_feeds_use_official_hosts(self):
+        self.assertGreaterEqual(len(FEEDS), 20)
+        for feed in FEEDS:
+            self.assertTrue(feed["url"].startswith("https://"), feed["name"])
+            if "arxiv.org" not in feed["url"]:
+                self.assertTrue(is_official(feed["url"]), f"Feed URL not allowlisted: {feed['name']} -> {feed['url']}")
 
     def test_metadata_best_excerpt_falls_back_to_paragraphs(self):
         html = """
