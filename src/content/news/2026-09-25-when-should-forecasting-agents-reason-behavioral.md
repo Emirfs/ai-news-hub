@@ -3,13 +3,16 @@ title: "When Should Forecasting Agents Reason? Behavioral Stress Tests for Relia
 description: "Forecasting agents increasingly combine language-model reasoning, retrieval, ensembling, and calibration, but it remains unclear when each behavior should be trusted."
 pubDate: 2026-09-25
 category: "AI Research"
-tags: []
+tags: ["Agents", "Reasoning"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.28475"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Forecasting agents increasingly combine language-model reasoning, retrieval, ensembling, and calibration, but it remains unclear when each behavior should be trusted."
+  - "We study this question on ForecastBench-style binary forecasting tasks, treating the choice to retrieve, reason, defer to a market prior, or use a historical analog as an observable agent behavior rather than a hidden implementation detail."
+  - "Our central finding is that mechanism choice is source-dependent: structured analogs dominate for some data-generating processes, while market/crowd-style and conservative baselines are better for others."
 ---
 
 ### Source-attributed summary

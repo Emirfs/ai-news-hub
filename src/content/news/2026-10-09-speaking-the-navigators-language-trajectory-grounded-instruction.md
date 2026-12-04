@@ -3,13 +3,16 @@ title: "Speaking the Navigator's Language: Trajectory-Grounded Instruction Trans
 description: "Aerial vision-and-language navigation (VLN) agents are typically trained on detail-rich, trajectory-aligned commands, whereas users issue short, intent-driven instructions; on a frozen OpenFly navigator, this \\emph{instruction gap} drops success rate (SR) from $31.03\\%$ to $11.33\\%$."
 pubDate: 2026-10-09
 category: "AI Research"
-tags: []
+tags: ["Agents", "Multimodal"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.10635"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Aerial vision-and-language navigation (VLN) agents are typically trained on detail-rich, trajectory-aligned commands, whereas users issue short, intent-driven instructions; on a frozen OpenFly navigator, this \\emph{instruction gap} drops success rate (SR) from $31.03\\%$ to $11.33\\%$."
+  - "To scale translator training, we prompt a language model with human-written style examples to convert original commands into paired, intent-centered Weak commands, which yield $15.27\\%$ SR."
+  - "We introduce the \\textbf{Trajectory-Grounded Instruction Translator (TGIT)}, a front-end that keeps the navigator frozen and translates Weak inputs into agent-executable commands by learning from its trajectory outcomes."
 ---
 
 ### Source-attributed summary

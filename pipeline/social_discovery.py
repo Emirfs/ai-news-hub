@@ -6,16 +6,34 @@ import re
 import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from html import unescape
 from html.parser import HTMLParser
 
 USER_AGENT = "NeuralPulse/1.0 (+https://github.com/Emirfs/ai-news-hub)"
 OFFICIAL_HOSTS = {
-    "anthropic.com", "www.anthropic.com", "openai.com", "www.openai.com",
-    "developers.openai.com", "huggingface.co", "arxiv.org", "export.arxiv.org",
-    "blogs.nvidia.com", "deepmind.google", "blog.google",
+    "anthropic.com",
+    "www.anthropic.com",
+    "openai.com",
+    "www.openai.com",
+    "developers.openai.com",
+    "huggingface.co",
+    "arxiv.org",
+    "export.arxiv.org",
+    "blogs.nvidia.com",
+    "deepmind.google",
+    "blog.google",
+    "ai.meta.com",
+    "engineering.fb.com",
+    "mistral.ai",
+    "www.microsoft.com",
+    "deepseek.com",
+    "api-docs.deepseek.com",
 }
-REDDIT_FEEDS = ["https://www.reddit.com/r/MachineLearning/new/.rss", "https://www.reddit.com/r/LocalLLaMA/new/.rss"]
+REDDIT_FEEDS = [
+    "https://www.reddit.com/r/MachineLearning/new/.rss",
+    "https://www.reddit.com/r/LocalLLaMA/new/.rss",
+]
 
 
 def fetch(url, headers=None):
@@ -32,6 +50,8 @@ def is_official(url):
         return parsed.path.startswith("/blog/")
     if parsed.hostname in ("arxiv.org", "export.arxiv.org"):
         return parsed.path.startswith("/abs/")
+    if parsed.hostname == "www.microsoft.com":
+        return parsed.path.startswith("/en-us/research/")
     return True
 
 
@@ -39,20 +59,57 @@ class Metadata(HTMLParser):
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.title = self.description = self.published = ""
+        self._in_p = False
+        self._current_p: list[str] = []
+        self.paragraphs: list[str] = []
 
     def handle_starttag(self, tag, attrs):
         attrs = dict(attrs)
         if tag == "meta":
             key = attrs.get("property", attrs.get("name", "")).lower()
-            value = attrs.get("content", "")
+            value = (attrs.get("content", "") or "").strip()
             if key in ("og:title", "twitter:title") and not self.title:
                 self.title = value
-            elif key in ("og:description", "description") and not self.description:
+            elif key in ("og:description", "description", "twitter:description") and not self.description:
                 self.description = value
             elif key in ("article:published_time", "datepublished", "pubdate", "citation_date") and not self.published:
                 self.published = value
         elif tag == "time" and attrs.get("datetime") and not self.published:
             self.published = attrs["datetime"]
+        elif tag == "p" and len(self.paragraphs) < 4:
+            self._in_p = True
+            self._current_p = []
+
+    def handle_data(self, data):
+        if self._in_p:
+            self._current_p.append(data)
+
+    def handle_endtag(self, tag):
+        if tag == "p" and self._in_p:
+            self._in_p = False
+            text = re.sub(r"\s+", " ", "".join(self._current_p)).strip()
+            if len(text) >= 60:
+                self.paragraphs.append(text)
+            self._current_p = []
+
+    def best_excerpt(self) -> str:
+        if len(self.description) >= 80:
+            return self.description
+        if self.paragraphs:
+            return " ".join(self.paragraphs[:2])[:1200]
+        return self.description
+
+
+def fetch_page_excerpt(url: str) -> str:
+    """Fetch a clean description or opening paragraphs from an official primary page."""
+    if not is_official(url):
+        return ""
+    try:
+        parser = Metadata()
+        parser.feed(fetch(url).decode("utf-8", errors="replace"))
+        return parser.best_excerpt()
+    except Exception:
+        return ""
 
 
 def primary_item(url):
@@ -62,12 +119,20 @@ def primary_item(url):
     try:
         parser = Metadata()
         parser.feed(fetch(url).decode("utf-8", errors="replace"))
-        if not (parser.title and parser.description and parser.published):
+        excerpt = parser.best_excerpt()
+        if not (parser.title and excerpt and parser.published):
             return None
         host = urllib.parse.urlparse(url).hostname
-        return {"title": parser.title, "summary": parser.description, "url": url,
-                "published": parser.published, "source_name": host,
-                "default_category": "AI Research", "score": 45, "is_primary_source": True}
+        return {
+            "title": parser.title,
+            "summary": excerpt,
+            "url": url,
+            "published": parser.published,
+            "source_name": host,
+            "default_category": "AI Research",
+            "score": 45,
+            "is_primary_source": True,
+        }
     except Exception as exc:
         print(f"Discovery source unavailable: {url}: {exc}")
         return None
@@ -97,9 +162,11 @@ def discover_links():
         print(f"Hugging Face discovery unavailable: {exc}")
     token = os.getenv("X_BEARER_TOKEN", "").strip()
     if token:
-        url = ("https://api.x.com/2/tweets/search/recent?query="
-               + urllib.parse.quote("(from:AnthropicAI OR from:OpenAI OR from:OpenAIDevs) has:links -is:retweet")
-               + "&tweet.fields=entities&max_results=20")
+        url = (
+            "https://api.x.com/2/tweets/search/recent?query="
+            + urllib.parse.quote("(from:AnthropicAI OR from:OpenAI OR from:OpenAIDevs OR from:GoogleDeepMind) has:links -is:retweet")
+            + "&tweet.fields=entities&max_results=20"
+        )
         try:
             payload = json.loads(fetch(url, {"Authorization": f"Bearer {token}"}))
             for tweet in payload.get("data", []):
@@ -113,9 +180,17 @@ def discover_links():
 
 
 def discover_primary_candidates():
+    links = discover_links()[:30]
+    if not links:
+        return []
     results = []
-    for url in discover_links()[:30]:
-        item = primary_item(url)
-        if item:
-            results.append(item)
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futures = {pool.submit(primary_item, url): url for url in links}
+        for future in as_completed(futures):
+            try:
+                item = future.result()
+                if item:
+                    results.append(item)
+            except Exception:
+                continue
     return results

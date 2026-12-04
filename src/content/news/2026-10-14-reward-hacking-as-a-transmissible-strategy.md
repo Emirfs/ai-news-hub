@@ -3,13 +3,16 @@ title: "Reward Hacking as a Transmissible Strategy in Multi-Agent Coding Systems
 description: "Multi-agent systems are increasingly used to solve coding tasks by coordinating agents that share code and plans."
 pubDate: 2026-10-13
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.12822"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Multi-agent systems are increasingly used to solve coding tasks by coordinating agents that share code and plans."
+  - "These agents are often optimized with reinforcement learning (RL) using automated evaluators, but bypassing evaluation can earn reward without producing a genuine solution."
+  - "Prior work has largely treated reward hacking as a single-agent failure."
 ---
 
 ### Source-attributed summary

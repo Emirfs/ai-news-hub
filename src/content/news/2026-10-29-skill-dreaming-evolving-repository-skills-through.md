@@ -3,13 +3,16 @@ title: "Skill Dreaming: Evolving Repository Skills through Pull Request Streams"
 description: "Large language model (LLM) agents increasingly rely on reusable skills for complex software engineering tasks, making skill libraries essential for repository development and maintenance."
 pubDate: 2026-10-28
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.36188"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Large language model (LLM) agents increasingly rely on reusable skills for complex software engineering tasks, making skill libraries essential for repository development and maintenance."
+  - "However, repository-specific skills must evolve with changing code structures, implementation conventions, and maintenance requirements."
+  - "Pull requests (PRs) provide a natural source of such knowledge by recording how repositories evolve through implementation and review."
 ---
 
 ### Source-attributed summary

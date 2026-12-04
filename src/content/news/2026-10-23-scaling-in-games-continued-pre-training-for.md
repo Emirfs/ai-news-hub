@@ -3,13 +3,16 @@ title: "Scaling in Games: Continued Pre-Training For Embodied Agents In Diverse 
 description: "Scaling data, diversity and model capacity has improved embodied learning in physical environments, where diverse experiences remain grounded in shared physical laws."
 pubDate: 2026-10-23
 category: "AI Research"
-tags: []
+tags: ["Agents", "Robotics"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.28698"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Scaling data, diversity and model capacity has improved embodied learning in physical environments, where diverse experiences remain grounded in shared physical laws."
+  - "Whether these gains extend to virtual worlds with different visual styles, dynamics, controls, and objectives remains unclear."
+  - "We investigate this question through a controlled study of continued pre-training (CPT) across three axes: data volume, diversity, and model size."
 ---
 
 ### Source-attributed summary

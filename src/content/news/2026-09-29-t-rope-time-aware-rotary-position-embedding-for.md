@@ -3,13 +3,16 @@ title: "T-RoPE: Time-Aware Rotary Position Embedding for Sequential Recommendati
 description: "Large-scale recommenders increasingly adopt the sequential generative recipe behind large language models, bringing the Transformer into recommendation along with design choices made for text, including Rotary Position Embedding (RoPE)."
 pubDate: 2026-09-29
 category: "AI Research"
-tags: []
+tags: ["Reasoning", "AI Safety"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.30576"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Large-scale recommenders increasingly adopt the sequential generative recipe behind large language models, bringing the Transformer into recommendation along with design choices made for text, including Rotary Position Embedding (RoPE)."
+  - "In language models, RoPE encodes token indices for relative position reasoning, but in recommendation, an interaction index records only event order, saying nothing about elapsed time, behavioral cycles across scales, or calendar phase."
+  - "We revisit this choice and propose T-RoPE, a time-aware RoPE for sequential generative recommendation that replaces index-only rotation with timestamp-based angles, learnable temporal coefficients, multiscale frequency banks, shifted query alignment, and non-stationary key rotation."
 ---
 
 ### Source-attributed summary

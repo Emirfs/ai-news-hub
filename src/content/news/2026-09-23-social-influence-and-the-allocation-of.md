@@ -3,13 +3,16 @@ title: "Social Influence and the Allocation of Scientific Attention in AI Popula
 description: "AI systems are becoming participants in the evaluation and use of scientific research."
 pubDate: 2026-09-23
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.22408"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "AI systems are becoming participants in the evaluation and use of scientific research."
+  - "They encounter citation counts, download statistics and lists of popular articles developed around human readers, but the collective consequences of these signals for artificial readers remain uncertain."
+  - "This paper adapts the Music Lab design to a market for academic attention."
 ---
 
 ### Source-attributed summary

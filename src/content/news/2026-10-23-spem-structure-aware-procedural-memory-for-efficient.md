@@ -3,13 +3,16 @@ title: "SPEM: Structure-Aware Procedural Memory for Efficient Skill Use in LLM A
 description: "LLM-based agents increasingly rely on reusable skills."
 pubDate: 2026-10-22
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.26995"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "LLM-based agents increasingly rely on reusable skills."
+  - "However, scaling skill libraries makes efficient and accurate skill use difficult."
+  - "Full skill loading incurs high token and runtime overhead."
 ---
 
 ### Source-attributed summary

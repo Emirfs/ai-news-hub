@@ -3,13 +3,16 @@ title: "AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Task
 description: "Agents pair reasoning models with harnesses that organize model calls, execute tools, load skill instructions, and retain history in memory."
 pubDate: 2026-10-16
 category: "AI Research"
-tags: []
+tags: ["Agents", "Reasoning", "Open Source"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.20675"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Agents pair reasoning models with harnesses that organize model calls, execute tools, load skill instructions, and retain history in memory."
+  - "Understanding agent performance requires linking execution conditions to outcomes, behavior, and resource use."
+  - "We introduce AlphaDiana, a measurement system with modular interfaces for datasets, agents, environments, and scorers."
 ---
 
 ### Source-attributed summary

@@ -3,13 +3,16 @@ title: "Navalia: Advancing Cowork Agents through Verifiable Task Synthesis and L
 description: "Large language model (LLM) agents are evolving from conversational assistants into Cowork Agents capable of autonomous planning, tool use, and complex task execution."
 pubDate: 2026-10-21
 category: "AI Research"
-tags: []
+tags: ["Agents", "Reasoning"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.26887"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Large language model (LLM) agents are evolving from conversational assistants into Cowork Agents capable of autonomous planning, tool use, and complex task execution."
+  - "Financial analysis requires these agents to integrate cross-document evidence and perform multistep numerical reasoning, but expert task authoring is costly, while direct LLM synthesis struggles to produce challenging tasks with reliable answers."
+  - "We introduce Navalia, a framework for Cowork Agents that combines verifiable task synthesis with long-horizon post-training."
 ---
 
 ### Source-attributed summary

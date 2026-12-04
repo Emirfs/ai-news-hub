@@ -3,13 +3,16 @@ title: "IRON-Meme: A Benchmark for Structured Understanding of Identities and Ro
 description: "As polarization grows on social media, understanding how political memes shape online narratives has become increasingly important."
 pubDate: 2026-10-27
 category: "AI Research"
-tags: []
+tags: ["Benchmarks", "AI for Science"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.33097"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "As polarization grows on social media, understanding how political memes shape online narratives has become increasingly important."
+  - "Previous research has relied on either qualitative frameworks that are hard to scale or computational methods that lack theoretical grounding."
+  - "Both approaches treat narrative categories in isolation and focus exclusively on moral portrayals of identity."
 ---
 
 ### Source-attributed summary

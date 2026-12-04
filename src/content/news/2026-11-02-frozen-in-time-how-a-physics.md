@@ -3,13 +3,16 @@ title: "Frozen in Time: How a Physics Foundation Model Forgets Under Sim-to-Real
 description: "Scientific foundation models (SciFMs) have achieved remarkable performance on a wide range of PDEs, including the ability to efficiently adapt to unseen data distributions with additional finetuning."
 pubDate: 2026-11-02
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.40857"
 sourceName: "arXiv (cs.LG)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Scientific foundation models (SciFMs) have achieved remarkable performance on a wide range of PDEs, including the ability to efficiently adapt to unseen data distributions with additional finetuning."
+  - "As with all neural architectures, finetuning such models comes with the risk of catastrophic forgetting, whereby adapting to new tasks degrades prior knowledge of the model."
+  - "We study catastrophic forgetting in Walrus-1.3B, a SciFM for continuum dynamics, over the course of a two-stage sim-to-real adaptation: first finetuning on simulated flow around a cylinder and then adapting to experimental data of the same system."
 ---
 
 ### Source-attributed summary

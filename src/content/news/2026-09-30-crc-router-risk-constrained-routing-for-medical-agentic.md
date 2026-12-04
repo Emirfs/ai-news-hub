@@ -3,13 +3,16 @@ title: "CRC-Router: Risk-Constrained Routing for Medical Agentic AI Systems"
 description: "Agentic AI systems are increasingly being explored in medical imaging to improve throughput and reduce clinician workload; however, safe deployment remains challenging because autonomous errors may propagate into downstream clinical decisions."
 pubDate: 2026-09-29
 category: "AI Research"
-tags: []
+tags: ["Agents", "AI for Science"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.30714"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Agentic AI systems are increasingly being explored in medical imaging to improve throughput and reduce clinician workload; however, safe deployment remains challenging because autonomous errors may propagate into downstream clinical decisions."
+  - "A central requirement is therefore not only strong predictive performance, but also a reliable routing mechanism that determines when the system should proceed autonomously and when a case should be escalated for further review."
+  - "To address this gap, we propose CRC-Router, a risk-constrained, uncertainty-aware routing module that is applicable to both conventional medical prediction models and agentic medical AI systems."
 ---
 
 ### Source-attributed summary

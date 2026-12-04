@@ -3,13 +3,16 @@ title: "CLEAT: Learning Value-Guided Clarification for Interactive Agents"
 description: "LLM agents can execute increasingly complex tasks, but effective assistance also requires aligning their actions with goals and constraints that users may leave unstated."
 pubDate: 2026-10-13
 category: "AI Research"
-tags: []
+tags: ["Agents", "AI Safety"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.12655"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "LLM agents can execute increasingly complex tasks, but effective assistance also requires aligning their actions with goals and constraints that users may leave unstated."
+  - "We study this problem as interactive intent alignment through clarification."
+  - "Yet clarification is useful only when the agent can turn the answer into better decisions."
 ---
 
 ### Source-attributed summary

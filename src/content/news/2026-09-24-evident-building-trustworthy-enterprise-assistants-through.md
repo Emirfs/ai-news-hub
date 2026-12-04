@@ -3,13 +3,16 @@ title: "EvidenT: Building Trustworthy Enterprise Assistants through Evidence Gro
 description: "Enterprise AI assistants must produce responses that are verifiable and traceable to source evidence."
 pubDate: 2026-09-23
 category: "AI Research"
-tags: []
+tags: ["AI Safety"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.22537"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Enterprise AI assistants must produce responses that are verifiable and traceable to source evidence."
+  - "However, retrieval augmented generation (RAG) over heterogeneous enterprise data can suffer from citation drift, unsupported content, and weak source traceability."
+  - "We present EvidenT (T = Trust + Transparency + Traceability), a lightweight pipeline that verifies extracted evidence against retrieved documents before answer generation, without model retraining."
 ---
 
 ### Source-attributed summary

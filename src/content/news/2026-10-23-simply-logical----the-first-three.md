@@ -1,21 +1,22 @@
 ---
 title: "Simply Logical -- The First Three Decades"
-description: "This paper"
+description: "Abstract page for arXiv paper 2610.28912: Simply Logical -- The First Three Decades"
 pubDate: 2026-10-23
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.28912"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Abstract page for arXiv paper 2610.28912: Simply Logical -- The First Three Decades"
 ---
 
 ### Source-attributed summary
 
 This summary uses the published excerpt from arXiv (cs.AI). It has not been independently fact-checked by Neural Pulse.
 
-This paper
+Abstract page for arXiv paper 2610.28912: Simply Logical -- The First Three Decades
 
 [Read the original source](https://arxiv.org/abs/2610.28912) for the full context.

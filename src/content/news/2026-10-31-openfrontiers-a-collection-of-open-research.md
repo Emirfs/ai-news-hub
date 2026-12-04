@@ -3,13 +3,16 @@ title: "OpenFrontiers: A Collection of Open Research Problems and a Benchmark fo
 description: "Large language models (LLMs) have shown increasing promise in research-level problem solving, yet a comprehensive collection of such problems is still missing, and evaluating them on research-level problems remains challenging."
 pubDate: 2026-10-31
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.37739"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Large language models (LLMs) have shown increasing promise in research-level problem solving, yet a comprehensive collection of such problems is still missing, and evaluating them on research-level problems remains challenging."
+  - "We introduce OpenFrontiers, a cross-disciplinary resource that combines a structured corpus of open research problems with a retrospective benchmark of recently resolved problems in mathematics."
+  - "The corpus records problem statements, context, progress, and other information for 12,151 problems."
 ---
 
 ### Source-attributed summary

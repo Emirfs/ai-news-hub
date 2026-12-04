@@ -3,13 +3,16 @@ title: "Amortized Localized Posterior Inference for Model Calibration with Appli
 description: "Model discrepancy may prevent a single calibration parameter from reproducing a physical response across the context domain."
 pubDate: 2026-10-31
 category: "AI Research"
-tags: []
+tags: ["Open Source", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.37731"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Model discrepancy may prevent a single calibration parameter from reproducing a physical response across the context domain."
+  - "In addition, uncertainties in observations and contexts affect calibration and must be accounted for and quantified."
+  - "We construct a family of localized posteriors by weighting observation likelihoods according to their proximity to a target context."
 ---
 
 ### Source-attributed summary

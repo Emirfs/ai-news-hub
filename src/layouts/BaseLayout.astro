@@ -15,11 +15,15 @@ interface Props {
 const {
   title = 'Neural Pulse | Source-linked AI news',
   description = 'Dated AI news summaries linked to original sources. Claims are not independently verified.',
-  image = '/og-image.png',
+  image = '/og-image.svg',
   articleDate,
 } = Astro.props;
 
-const canonicalURL = new URL(Astro.url.pathname, Astro.site || 'https://emirfs.github.io/ai-news-hub/');
+const siteBase = Astro.site || new URL('https://emirfs.github.io/ai-news-hub/');
+const canonicalURL = new URL(Astro.url.pathname, siteBase);
+const resolvedImage = image.startsWith('http://') || image.startsWith('https://')
+  ? image
+  : new URL(getPath(image), siteBase).href;
 const rssUrl = getPath('/rss.xml');
 ---
 
@@ -33,7 +37,9 @@ const rssUrl = getPath('/rss.xml');
 
     <!-- Theme & Language Initialization -->
     <script is:inline>
-      const theme = localStorage.getItem('theme') || 'light';
+      const storedTheme = localStorage.getItem('theme');
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const theme = storedTheme || (prefersDark ? 'dark' : 'light');
       if (theme === 'dark') {
         document.documentElement.classList.add('dark');
         document.documentElement.setAttribute('data-theme', 'dark');
@@ -56,7 +62,7 @@ const rssUrl = getPath('/rss.xml');
     <meta property="og:url" content={canonicalURL} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:image" content={image} />
+    <meta property="og:image" content={resolvedImage} />
     {articleDate && <meta property="article:published_time" content={articleDate} />}
 
     <!-- Twitter -->
@@ -64,7 +70,7 @@ const rssUrl = getPath('/rss.xml');
     <meta property="twitter:url" content={canonicalURL} />
     <meta property="twitter:title" content={title} />
     <meta property="twitter:description" content={description} />
-    <meta property="twitter:image" content={image} />
+    <meta property="twitter:image" content={resolvedImage} />
   </head>
   <body class="selection:bg-neutral-800 selection:text-white flex flex-col min-h-screen">
     <Header />
@@ -73,5 +79,40 @@ const rssUrl = getPath('/rss.xml');
     </main>
     <Footer />
     <FullPageTranslator />
+    <!-- Global Bookmark Handler for Non-Index Archive Pages -->
+    <script is:inline>
+      if (!document.getElementById('wire-list')) {
+        const key = 'np_bookmarks';
+        const loadSaved = () => {
+          try {
+            return new Set(JSON.parse(localStorage.getItem(key) || '[]'));
+          } catch {
+            return new Set();
+          }
+        };
+        const saved = loadSaved();
+        document.querySelectorAll('.bookmark-btn').forEach((btn) => {
+          const slug = btn.getAttribute('data-bookmark-slug');
+          if (!slug) return;
+          const sync = () => {
+            const on = saved.has(slug);
+            btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+            const icon = btn.querySelector('.bookmark-icon');
+            if (icon) icon.textContent = on ? '★' : '☆';
+            btn.classList.toggle('border-[var(--accent-editorial)]', on);
+            btn.classList.toggle('text-[var(--accent-editorial)]', on);
+          };
+          sync();
+          btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            if (saved.has(slug)) saved.delete(slug);
+            else saved.add(slug);
+            localStorage.setItem(key, JSON.stringify(Array.from(saved)));
+            sync();
+          });
+        });
+      }
+    </script>
   </body>
 </html>

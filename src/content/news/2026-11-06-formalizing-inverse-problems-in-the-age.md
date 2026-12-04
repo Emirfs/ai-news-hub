@@ -3,13 +3,16 @@ title: "Formalizing inverse problems in the age of AI: possibilities, pitfalls, 
 description: "Proof assistants such as Lean check mathematical proofs down to the axioms, and AI agents have recently made writing such proofs cheap."
 pubDate: 2026-11-06
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.06962"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Proof assistants such as Lean check mathematical proofs down to the axioms, and AI agents have recently made writing such proofs cheap."
+  - "We describe AutoIP, a Lean library in which classical linear regularization theory, together with the functional analysis it rests on, has been autoformalized by AI agents."
+  - "A machine-checked proof certifies only the formal statement it proves, so the remaining human task is to confirm that each formal statement says what was intended."
 ---
 
 ### Source-attributed summary

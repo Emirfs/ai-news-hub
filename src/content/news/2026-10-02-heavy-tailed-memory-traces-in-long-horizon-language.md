@@ -3,13 +3,16 @@ title: "Heavy-Tailed Memory Traces in Long-Horizon Language Agents"
 description: "Long-horizon language agents increasingly rely on external memory as a frozen world model, yet current memory systems are usually judged only by task success or token cost."
 pubDate: 2026-10-02
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.00010"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Long-horizon language agents increasingly rely on external memory as a frozen world model, yet current memory systems are usually judged only by task success or token cost."
+  - "We argue that the missing object is the shape of memory use: under finite context and repeated retrieval, agent memory can concentrate on a small core while leaving rare states in a long tail where prediction errors accumulate."
+  - "We study this effect through a conservative tail audit and find that concentration is reproducible but policy-dependent."
 ---
 
 ### Source-attributed summary

@@ -3,13 +3,16 @@ title: "The Price of Thought: Does Test-Time Reasoning Pay in LLM Trading?"
 description: "While inference-time reasoning in large language models (LLMs) promises better decision making, its higher computational cost may not yield better economic outcomes."
 pubDate: 2026-09-29
 category: "AI Research"
-tags: []
+tags: ["Reasoning", "Google DeepMind", "DeepSeek", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.30705"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "While inference-time reasoning in large language models (LLMs) promises better decision making, its higher computational cost may not yield better economic outcomes."
+  - "Yet reasoning controls are rarely evaluated as economic interventions, where changes in model outputs must translate into better portfolios after trading costs."
+  - "We conduct a controlled study of representative LLMs from the DeepSeek, GPT, and Gemini families."
 ---
 
 ### Source-attributed summary

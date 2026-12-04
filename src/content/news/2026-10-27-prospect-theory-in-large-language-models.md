@@ -3,13 +3,16 @@ title: "Prospect Theory in Large Language Models: A Meta-Analysis of Loss Aversi
 description: "Prospect theory splits risky choice into three parts: loss aversion, measured by the relative weight of losses to gains, $\\lambda$ (e.g., $\\lambda = 2$ implies that losses weigh twice as much as gains), diminishing sensitivity to the size of outcomes (i.e., the curvature and linearity of the value…"
 pubDate: 2026-10-27
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.33103"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Prospect theory splits risky choice into three parts: loss aversion, measured by the relative weight of losses to gains, $\\lambda$ (e.g., $\\lambda = 2$ implies that losses weigh twice as much as gains), diminishing sensitivity to the size of outcomes (i.e., the curvature and linearity of the value function), and the nonlinear weighting of probabilities."
+  - "I examined whether Large Language Models (LLMs) display the same properties as people by meta-analyzing 102 fitted estimates from 11 studies covering 32 language models."
+  - "The three components emerge differently."
 ---
 
 ### Source-attributed summary

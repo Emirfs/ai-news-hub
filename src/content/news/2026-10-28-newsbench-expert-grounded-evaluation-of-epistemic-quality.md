@@ -3,13 +3,16 @@ title: "NewsBench: Expert-Grounded Evaluation of Epistemic Quality in AI News Re
 description: "As frontier AI systems increasingly serve as sources of political and current-events information, evaluating the epistemic quality of their responses is now especially consequential."
 pubDate: 2026-10-27
 category: "AI Research"
-tags: []
+tags: ["Benchmarks", "AI Safety"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.33240"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "As frontier AI systems increasingly serve as sources of political and current-events information, evaluating the epistemic quality of their responses is now especially consequential."
+  - "Existing evaluations often focus narrowly on ideological alignment, rely on measures not validated for this setting, or depend on reference labels derived from public opinion or non-expert annotation, potentially producing misleading or miscalibrated results."
+  - "To address these limitations, we introduce NewsBench, an expert-grounded benchmark that reframes evaluation around editorial standards developed by senior practitioners in journalism, policy, and intelligence analysis."
 ---
 
 ### Source-attributed summary

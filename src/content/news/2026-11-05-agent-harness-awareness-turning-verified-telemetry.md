@@ -3,13 +3,16 @@ title: "Agent Harness Awareness: Turning Verified Telemetry into Operational Con
 description: "Tool descriptions tell an agent what an action can do, but they do not necessarily reveal whether that action is healthy or suitable at the moment of use."
 pubDate: 2026-11-05
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks", "Anthropic", "OpenAI", "Google DeepMind"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.05391"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Tool descriptions tell an agent what an action can do, but they do not necessarily reveal whether that action is healthy or suitable at the moment of use."
+  - "Execution harnesses often possess this information through monitors, traces, and recent failures while the model choosing the next action does not."
+  - "We call this gap operational blindness."
 ---
 
 ### Source-attributed summary

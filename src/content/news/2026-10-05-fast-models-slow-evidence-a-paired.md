@@ -3,13 +3,16 @@ title: "Fast Models, Slow Evidence: A Paired and Self-Audited Evaluation of Syst
 description: "Agent harnesses make many small, typed decisions per task: which model to call, which tool to use, whether retrieved text is relevant, whether an input carries an injection."
 pubDate: 2026-10-05
 category: "AI Research"
-tags: []
+tags: ["Agents", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.02267"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Agent harnesses make many small, typed decisions per task: which model to call, which tool to use, whether retrieved text is relevant, whether an input carries an injection."
+  - "System-1 decision models answer such questions in a single forward pass with class probabilities, promising large cost and latency savings over LLM calls."
+  - "We present a paired evaluation of an open-weight (Laya) and a hosted (Jev) System-1 model on 11 agent decision points built from 18 public sources: 7,283 base cases plus 6,640 robustness variants, with byte-identical inputs, paired tests, and cross-hardware and cross-day reproducibility checks."
 ---
 
 ### Source-attributed summary

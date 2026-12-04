@@ -1,7 +1,7 @@
 ---
 import { getCollection, render } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { getPath } from '../../utils/url';
+import { getPath, slugifyTerm } from '../../utils/url';
 
 export async function getStaticPaths() {
   const newsEntries = (await getCollection('news')).filter((entry) => entry.data.sourcePolicy === 'primary');
@@ -13,12 +13,23 @@ export async function getStaticPaths() {
 
 const { entry } = Astro.props;
 const { Content } = await render(entry);
+const currentSlug = entry.id.replace(/\.md$/, '');
+const currentTags = new Set((entry.data.tags || []).map((t: string) => t.toLowerCase()));
 
 const allNews = (await getCollection('news')).filter((item) => item.data.sourcePolicy === 'primary');
 const relatedArticles = allNews
   .filter((item) => item.id !== entry.id)
-  .sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime())
-  .slice(0, 3);
+  .map((item) => {
+    let score = 0;
+    if (item.data.category === entry.data.category) score += 3;
+    if (item.data.sourceName && item.data.sourceName === entry.data.sourceName) score += 1;
+    const sharedTags = (item.data.tags || []).filter((t: string) => currentTags.has(t.toLowerCase())).length;
+    score += sharedTags * 2;
+    return { item, score };
+  })
+  .sort((a, b) => b.score - a.score || b.item.data.pubDate.getTime() - a.item.data.pubDate.getTime())
+  .slice(0, 3)
+  .map((x) => x.item);
 
 const formattedDate = new Intl.DateTimeFormat('en-US', {
   weekday: 'long',
@@ -27,11 +38,11 @@ const formattedDate = new Intl.DateTimeFormat('en-US', {
   day: 'numeric',
 }).format(entry.data.pubDate);
 
-// Word count & reading time estimate
 const wordCount = (entry.body || '').split(/\s+/).length + entry.data.description.split(/\s+/).length;
 const readingTimeMin = Math.max(1, Math.ceil(wordCount / 200));
 
 const articleTitle = `${entry.data.title} | Neural Pulse`;
+const sourceArchiveUrl = entry.data.sourceName ? getPath(`/sources/${slugifyTerm(entry.data.sourceName)}/`) : '';
 
 const languages = [
   { code: 'en', flag: '🇬🇧', name: 'English' },
@@ -78,48 +89,54 @@ const defaultData = {
     <nav class="flex items-center justify-between text-xs font-mono text-[var(--text-muted)] mb-6 border-b border-[var(--border-subtle)] pb-3">
       <a href={getPath('/')} class="hover:text-[var(--accent-editorial)] transition-colors inline-flex items-center gap-1.5 font-medium">
         <span>←</span>
-        <span id="ui-back-link">Back to Dispatches</span>
+        <span id="ui-back-link" data-i18n="backToDispatches">Back to Dispatches</span>
       </a>
-      <a href={getPath(`/categories/${encodeURIComponent(entry.data.category)}/`)} class="text-[var(--text-muted)] hover:text-[var(--text-headline)] transition-colors">
+      <a href={getPath(`/categories/${encodeURIComponent(entry.data.category)}/`)} class="text-[var(--text-muted)] hover:text-[var(--text-headline)] transition-colors" data-category={entry.data.category}>
         {entry.data.category}
       </a>
     </nav>
 
-    {Object.keys(articleTranslations).length > 0 && <div class="mb-8 p-3.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono shadow-xs">
-      <div class="flex items-center gap-2 text-[var(--text-muted)]">
-        <span class="text-base">🌐</span>
-        <span class="font-bold text-[var(--text-headline)]" id="ui-lang-label">Select Reading Language:</span>
+    {Object.keys(articleTranslations).length > 0 && (
+      <div class="mb-8 p-3.5 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs font-mono shadow-xs">
+        <div class="flex items-center gap-2 text-[var(--text-muted)]">
+          <span class="text-base">🌐</span>
+          <span class="font-bold text-[var(--text-headline)]" id="ui-lang-label" data-i18n="selectLanguage">Select Reading Language:</span>
+        </div>
+        <div class="flex flex-wrap items-center gap-1.5">
+          {languages.filter((l) => l.code === 'en' || articleTranslations[l.code]).map((l) => (
+            <button
+              type="button"
+              data-lang-code={l.code}
+              class={`article-lang-btn px-2.5 py-1 rounded border transition-colors cursor-pointer flex items-center gap-1.5 text-xs font-semibold ${
+                l.code === 'en'
+                  ? 'bg-[var(--accent-editorial)] text-white border-[var(--accent-editorial)] active-lang'
+                  : 'border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-headline)] hover:border-[var(--accent-editorial)]'
+              }`}
+            >
+              <span>{l.flag}</span>
+              <span>{l.name}</span>
+            </button>
+          ))}
+        </div>
       </div>
-      <div class="flex flex-wrap items-center gap-1.5">
-        {languages.filter((l) => l.code === 'en' || articleTranslations[l.code]).map((l) => (
-          <button
-            type="button"
-            data-lang-code={l.code}
-            class={`article-lang-btn px-2.5 py-1 rounded border transition-colors cursor-pointer flex items-center gap-1.5 text-xs font-semibold ${
-              l.code === 'en'
-                ? 'bg-[var(--accent-editorial)] text-white border-[var(--accent-editorial)] active-lang'
-                : 'border-[var(--border-subtle)] bg-[var(--bg-card)] text-[var(--text-headline)] hover:border-[var(--accent-editorial)]'
-            }`}
-          >
-            <span>{l.flag}</span>
-            <span>{l.name}</span>
-          </button>
-        ))}
-      </div>
-    </div>}
+    )}
 
     <!-- Article Header -->
     <header class="mb-8 space-y-4">
       <div class="flex flex-wrap items-center gap-3 text-xs font-mono">
-        <span class="px-2.5 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] text-[11px] font-bold uppercase tracking-wider">
+        <a
+          href={getPath(`/categories/${encodeURIComponent(entry.data.category)}/`)}
+          class="px-2.5 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] hover:border-[var(--accent-editorial)] text-[11px] font-bold uppercase tracking-wider transition-colors"
+          data-category={entry.data.category}
+        >
           {entry.data.category}
-        </span>
-        <time datetime={entry.data.pubDate.toISOString()} class="text-[var(--text-muted)]">
+        </a>
+        <time datetime={entry.data.pubDate.toISOString()} data-date={entry.data.pubDate.toISOString()} data-date-style="long" class="text-[var(--text-muted)]">
           {formattedDate}
         </time>
         <span class="text-[var(--border-strong)]">•</span>
         <span class="text-[var(--text-muted)]" id="ui-reading-time">
-          {readingTimeMin} min read
+          {readingTimeMin} <span data-i18n="minRead">min read</span>
         </span>
       </div>
 
@@ -136,14 +153,18 @@ const defaultData = {
       <!-- Byline -->
       <div class="pt-3 border-t border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3 text-xs font-mono text-[var(--text-muted)]">
         <div>
-          <span id="ui-byline-label">Source-attributed; not independently verified. Reporter:</span>
+          <span id="ui-byline-label" data-i18n="reportedBy">Source-attributed; not independently verified. Reporter:</span>{' '}
           <strong class="text-[var(--text-headline)]">{entry.data.author}</strong>
         </div>
-        <div>
-          Neural Pulse Desk
-        </div>
-        <div class="flex items-center gap-2">
-          <!-- Share Actions -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button
+            id="article-bookmark-btn"
+            type="button"
+            class="px-2 py-0.5 rounded border border-[var(--border-subtle)] hover:border-[var(--accent-editorial)] hover:text-[var(--accent-editorial)] transition-colors cursor-pointer"
+            title="Save for later"
+          >
+            ☆ Save
+          </button>
           <button
             id="copy-link-btn"
             type="button"
@@ -170,10 +191,18 @@ const defaultData = {
       <aside class="my-8 p-4 sm:p-5 rounded-lg bg-[var(--bg-surface)] border-2 border-[var(--accent-editorial)] shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="space-y-1">
           <div class="flex items-center gap-2 text-xs font-mono font-bold uppercase tracking-wider text-[var(--accent-editorial)]">
-            <span>📰</span> <span id="ui-source-badge">Reported source</span>
+            <span>📰</span> <span id="ui-source-badge" data-i18n="sourceDocument">Reported source</span>
           </div>
           <p class="text-xs sm:text-sm text-[var(--text-body)]">
-            Source attribution: <strong class="text-[var(--text-headline)]">{entry.data.sourceName || 'Original source'}</strong>. This citation does not indicate independent verification.
+            Source attribution:{' '}
+            {sourceArchiveUrl ? (
+              <a href={sourceArchiveUrl} class="font-bold text-[var(--text-headline)] hover:text-[var(--accent-editorial)] underline underline-offset-2">
+                {entry.data.sourceName}
+              </a>
+            ) : (
+              <strong class="text-[var(--text-headline)]">Original source</strong>
+            )}
+            . This citation does not indicate independent verification.
           </p>
         </div>
         <a
@@ -182,7 +211,7 @@ const defaultData = {
           rel="noopener noreferrer"
           class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded bg-[var(--accent-editorial)] text-white font-mono text-xs font-bold hover:opacity-90 transition-opacity shrink-0 shadow-xs"
         >
-          <span id="ui-open-source-btn">Open Original Source</span>
+          <span id="ui-open-source-btn" data-i18n="openOriginalSource">Open Original Source</span>
           <span class="text-sm">↗</span>
         </a>
       </aside>
@@ -192,7 +221,7 @@ const defaultData = {
     {entry.data.keyTakeaways && entry.data.keyTakeaways.length > 0 && (
       <section class="my-10 p-6 rounded-r-lg bg-[var(--bg-card)] border-l-4 border-[var(--accent-editorial)] border-y border-r border-[var(--border-subtle)]">
         <div class="flex items-center gap-2 text-xs font-mono font-bold text-[var(--accent-editorial)] uppercase tracking-wider mb-3.5">
-          <span>⚡</span> <span id="ui-takeaways-heading">Executive Summary & Core Signals</span>
+          <span>⚡</span> <span id="ui-takeaways-heading" data-i18n="coreSignals">Executive Summary & Core Signals</span>
         </div>
         <ul id="takeaways-list" class="space-y-3 text-base text-[var(--text-body)]">
           {entry.data.keyTakeaways.map((point: string) => (
@@ -205,7 +234,7 @@ const defaultData = {
       </section>
     )}
 
-    <!-- Main Markdown Body (Deep Analysis) -->
+    <!-- Main Markdown Body -->
     <div class="article-prose mt-10">
       <Content />
     </div>
@@ -213,10 +242,10 @@ const defaultData = {
     <!-- PROMINENT ORIGINAL SOURCE REDIRECTION (BOTTOM) -->
     {entry.data.sourceUrl && (
       <section class="mt-14 p-6 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-strong)] text-center space-y-3 shadow-xs">
-        <h4 class="text-lg font-bold font-newspaper text-[var(--text-headline)]" id="ui-bottom-prompt">
+        <h4 class="text-lg font-bold font-newspaper text-[var(--text-headline)]" id="ui-bottom-prompt" data-i18n="verifyResearchTitle">
           Read the cited source
         </h4>
-        <p class="text-xs sm:text-sm text-[var(--text-muted)] max-w-lg mx-auto">
+        <p class="text-xs sm:text-sm text-[var(--text-muted)] max-w-lg mx-auto" data-i18n="verifyResearchSub">
           This article summarizes its cited source. Its claims have not been independently verified.
         </p>
         <div class="pt-2">
@@ -232,23 +261,26 @@ const defaultData = {
       </section>
     )}
 
-    <!-- Tags -->
+    <!-- Clickable Tags -->
     {entry.data.tags && entry.data.tags.length > 0 && (
       <footer class="mt-12 pt-6 border-t border-[var(--border-subtle)] flex flex-wrap items-center gap-2">
-        <span class="text-xs font-mono text-[var(--text-muted)] mr-2">Filed under:</span>
+        <span class="text-xs font-mono text-[var(--text-muted)] mr-2" data-i18n="filedUnder">Filed under:</span>
         {entry.data.tags.map((tag: string) => (
-          <span class="px-2.5 py-1 rounded bg-[var(--bg-card)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-muted)]">
+          <a
+            href={getPath(`/tags/${slugifyTerm(tag)}/`)}
+            class="px-2.5 py-1 rounded bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--accent-editorial)] text-xs font-mono text-[var(--text-muted)] hover:text-[var(--accent-editorial)] transition-colors"
+          >
             #{tag}
-          </span>
+          </a>
         ))}
       </footer>
     )}
 
-    <!-- Continue Reading -->
+    <!-- Related Stories (scored by category, tags, and source) -->
     {relatedArticles.length > 0 && (
       <section class="mt-16 pt-10 border-t border-[var(--border-subtle)]">
         <h3 class="text-sm font-mono font-bold uppercase tracking-wider text-[var(--text-muted)] mb-6 flex items-center gap-2">
-          <span>◆</span> Continue Reading Frontier News
+          <span>◆</span> <span data-i18n="continueReading">Related Frontier News</span>
         </h3>
         <div class="space-y-4">
           {relatedArticles.map((item) => (
@@ -256,8 +288,12 @@ const defaultData = {
               href={getPath(`/news/${item.id.replace(/\.md$/, '')}/`)}
               class="p-4 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--border-strong)] transition-colors block group"
             >
-              <div class="text-xs font-mono text-[var(--text-muted)] mb-1">
-                {new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(item.data.pubDate)} • {item.data.category}
+              <div class="text-xs font-mono text-[var(--text-muted)] mb-1 flex items-center gap-1.5">
+                <time datetime={item.data.pubDate.toISOString()} data-date={item.data.pubDate.toISOString()} data-date-style="medium">
+                  {new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(item.data.pubDate)}
+                </time>
+                <span>•</span>
+                <span data-category={item.data.category}>{item.data.category}</span>
               </div>
               <h4 class="text-base font-bold text-[var(--text-headline)] group-hover:text-[var(--accent-editorial)] transition-colors font-newspaper">
                 {item.data.title}
@@ -270,115 +306,57 @@ const defaultData = {
   </article>
 </BaseLayout>
 
-<script define:vars={{ articleTranslations, defaultData }}>
-  const UI_TEXT = {
-    en: {
-      backLink: 'Back to Dispatches',
-      langLabel: 'Select Reading Language:',
-      takeawaysHeading: 'Reported summary and takeaways',
-      sourceBadge: 'Reported source',
-      openSourceBtn: 'Open cited source',
-      bottomPrompt: 'Read the cited source'
-    },
-    tr: {
-      backLink: 'Haber Akışına Dön',
-      langLabel: 'Okuma Dilini Seçin:',
-      readingTimeSuffix: 'dakika detaylı okuma',
-      takeawaysHeading: 'Yönetici Özeti ve Temel Sinyaller',
-      sourceBadge: 'Atıf yapılan kaynak',
-      openSourceBtn: 'Atıf yapılan kaynağı aç',
-      bottomPrompt: 'Atıf yapılan kaynağı inceleyin'
-    },
-    es: {
-      backLink: 'Volver a los Despachos',
-      langLabel: 'Seleccionar Idioma de Lectura:',
-      readingTimeSuffix: 'minutos de lectura profunda',
-      takeawaysHeading: 'Resumen y puntos destacados atribuidos',
-      sourceBadge: 'Fuente citada',
-      openSourceBtn: 'Abrir fuente citada',
-      bottomPrompt: 'Leer la fuente citada'
-    },
-    zh: {
-      backLink: '返回快讯列表',
-      langLabel: '选择阅读语言：',
-      readingTimeSuffix: '分钟深度阅读',
-      takeawaysHeading: '核心要点与技术摘要',
-      sourceBadge: '引用来源',
-      openSourceBtn: '打开引用来源',
-      bottomPrompt: '阅读引用来源'
-    },
-    it: {
-      backLink: 'Torna alle Notizie',
-      langLabel: 'Seleziona Lingua di Lettura:',
-      readingTimeSuffix: 'minuti di lettura approfondita',
-      takeawaysHeading: 'Riepilogo e punti attribuiti',
-      sourceBadge: 'Fonte citata',
-      openSourceBtn: 'Apri la fonte citata',
-      bottomPrompt: 'Leggi la fonte citata'
-    },
-    de: {
-      backLink: 'Zurück zur Übersicht',
-      langLabel: 'Lesesprache Auswählen:',
-      readingTimeSuffix: 'Minuten Tiefenanalyse',
-      takeawaysHeading: 'Zugeordnete Zusammenfassung und Hinweise',
-      sourceBadge: 'Zitierte Quelle',
-      openSourceBtn: 'Zitierte Quelle öffnen',
-      bottomPrompt: 'Zitierte Quelle lesen'
-    }
-  };
+<script define:vars={{ articleTranslations, defaultData, currentSlug }}>
+  // Mark article as read in localStorage
+  try {
+    const readKey = 'np_read_articles';
+    const readList = JSON.parse(localStorage.getItem(readKey) || '[]');
+    const readSet = new Set(Array.isArray(readList) ? readList : []);
+    readSet.add(currentSlug);
+    localStorage.setItem(readKey, JSON.stringify(Array.from(readSet)));
+  } catch {
+    // Ignore storage errors
+  }
 
-  const SECTION_TITLES = {
-    tr: {
-      'Executive Overview & Strategic Significance': 'Yönetici Özeti ve Stratejik Önem',
-      'Architectural Breakdown & How It Operates': 'Mimari ve Çalışma Mekanizması',
-      'Key Benchmarks, Metrics & Performance Data': 'Performans Testleri ve Benchmark Verileri',
-      'Practical Developer & Industry Applications': 'Geliştirici ve Sektörel Uygulama Senaryoları',
-      'Ecosystem Outlook & Limitations': 'Ekosistem Görünümü ve Mevcut Sınırlar'
-    },
-    es: {
-      'Executive Overview & Strategic Significance': 'Resumen Ejecutivo y Significado Estratégico',
-      'Architectural Breakdown & How It Operates': 'Desglose Arquitectónico y Funcionamiento',
-      'Key Benchmarks, Metrics & Performance Data': 'Puntos de Referencia y Datos de Rendimiento',
-      'Practical Developer & Industry Applications': 'Aplicaciones Prácticas para Desarrolladores',
-      'Ecosystem Outlook & Limitations': 'Perspectiva del Ecosistema y Limitaciones'
-    },
-    zh: {
-      'Executive Overview & Strategic Significance': '执行概述与战略意义',
-      'Architectural Breakdown & How It Operates': '架构解析与运行机制',
-      'Key Benchmarks, Metrics & Performance Data': '关键基准评测与性能数据',
-      'Practical Developer & Industry Applications': '开发者实战与行业落地应用',
-      'Ecosystem Outlook & Limitations': '生态展望与现阶段局限性'
-    },
-    it: {
-      'Executive Overview & Strategic Significance': 'Panoramica Esecutiva e Significato Strategico',
-      'Architectural Breakdown & How It Operates': 'Analisi Architetturale e Funzionamento',
-      'Key Benchmarks, Metrics & Performance Data': 'Benchmark Chiave e Dati sulle Prestazioni',
-      'Practical Developer & Industry Applications': 'Applicazioni Pratiche per Sviluppatori',
-      'Ecosystem Outlook & Limitations': 'Prospettive dell\'Ecosistema e Limitazioni'
-    },
-    de: {
-      'Executive Overview & Strategic Significance': 'Zusammenfassung & Strategische Bedeutung',
-      'Architectural Breakdown & How It Operates': 'Architekturübersicht & Funktionsweise',
-      'Key Benchmarks, Metrics & Performance Data': 'Wichtige Benchmarks & Leistungsdaten',
-      'Practical Developer & Industry Applications': 'Praktische Entwickler- & Industrieanwendungen',
-      'Ecosystem Outlook & Limitations': 'Ökosystem-Ausblick & Grenzen'
+  // Article Bookmark Toggle
+  const bookmarkBtn = document.getElementById('article-bookmark-btn');
+  function syncArticleBookmark() {
+    if (!bookmarkBtn) return;
+    try {
+      const saved = new Set(JSON.parse(localStorage.getItem('np_bookmarks') || '[]'));
+      const isSaved = saved.has(currentSlug);
+      bookmarkBtn.textContent = isSaved ? '★ Saved' : '☆ Save';
+      bookmarkBtn.classList.toggle('border-[var(--accent-editorial)]', isSaved);
+      bookmarkBtn.classList.toggle('text-[var(--accent-editorial)]', isSaved);
+    } catch {
+      // Ignore storage errors
     }
-  };
-
-  function applyLanguage(lang) {
-    // 1. Update active button style
-    document.querySelectorAll('.article-lang-btn').forEach(btn => {
-      const isSelected = btn.getAttribute('data-lang-code') === lang;
-      if (isSelected) {
-        btn.classList.add('bg-[var(--accent-editorial)]', 'text-white', 'border-[var(--accent-editorial)]');
-        btn.classList.remove('bg-[var(--bg-card)]', 'text-[var(--text-headline)]');
-      } else {
-        btn.classList.remove('bg-[var(--accent-editorial)]', 'text-white', 'border-[var(--accent-editorial)]');
-        btn.classList.add('bg-[var(--bg-card)]', 'text-[var(--text-headline)]');
+  }
+  syncArticleBookmark();
+  if (bookmarkBtn) {
+    bookmarkBtn.addEventListener('click', () => {
+      try {
+        const saved = new Set(JSON.parse(localStorage.getItem('np_bookmarks') || '[]'));
+        if (saved.has(currentSlug)) saved.delete(currentSlug);
+        else saved.add(currentSlug);
+        localStorage.setItem('np_bookmarks', JSON.stringify(Array.from(saved)));
+        syncArticleBookmark();
+      } catch {
+        // Ignore storage errors
       }
     });
+  }
 
-    // 2. Update Article Title & Description
+  function applyLanguage(lang) {
+    document.querySelectorAll('.article-lang-btn').forEach((btn) => {
+      const isSelected = btn.getAttribute('data-lang-code') === lang;
+      btn.classList.toggle('bg-[var(--accent-editorial)]', isSelected);
+      btn.classList.toggle('text-white', isSelected);
+      btn.classList.toggle('border-[var(--accent-editorial)]', isSelected);
+      btn.classList.toggle('bg-[var(--bg-card)]', !isSelected);
+      btn.classList.toggle('text-[var(--text-headline)]', !isSelected);
+    });
+
     const titleEl = document.getElementById('article-title');
     const descEl = document.getElementById('article-desc');
     const takeawaysUl = document.getElementById('takeaways-list');
@@ -399,29 +377,10 @@ const defaultData = {
     if (takeawaysUl && currentTakeaways.length > 0) {
       const items = takeawaysUl.querySelectorAll('.takeaway-text');
       items.forEach((item, idx) => {
-        if (currentTakeaways[idx]) {
-          item.textContent = currentTakeaways[idx];
-        }
+        if (currentTakeaways[idx]) item.textContent = currentTakeaways[idx];
       });
     }
 
-    // 3. Update UI Labels
-    const ui = UI_TEXT[lang] || UI_TEXT.en;
-    const backLink = document.getElementById('ui-back-link');
-    const langLabel = document.getElementById('ui-lang-label');
-    const takeawaysHeading = document.getElementById('ui-takeaways-heading');
-    const sourceBadge = document.getElementById('ui-source-badge');
-    const openSourceBtn = document.getElementById('ui-open-source-btn');
-    const bottomPrompt = document.getElementById('ui-bottom-prompt');
-
-    if (backLink) backLink.textContent = ui.backLink;
-    if (langLabel) langLabel.textContent = ui.langLabel;
-    if (takeawaysHeading) takeawaysHeading.textContent = ui.takeawaysHeading;
-    if (sourceBadge) sourceBadge.textContent = ui.sourceBadge;
-    if (openSourceBtn) openSourceBtn.textContent = ui.openSourceBtn;
-    if (bottomPrompt) bottomPrompt.textContent = ui.bottomPrompt;
-
-    // 4. Update FULL Article Body (all paragraphs, sections, lists)
     const proseEl = document.querySelector('.article-prose');
     if (proseEl) {
       if (!proseEl.hasAttribute('data-orig-html')) {
@@ -437,22 +396,23 @@ const defaultData = {
     localStorage.setItem('site_lang', lang);
   }
 
-  // Also listen for language change events dispatched from header
   window.addEventListener('pageLanguageChanged', (e) => {
     if (e.detail && e.detail.lang) {
       applyLanguage(e.detail.lang);
     }
   });
 
-  // Hook up button clicks
-  document.querySelectorAll('.article-lang-btn').forEach(btn => {
+  document.querySelectorAll('.article-lang-btn').forEach((btn) => {
     btn.addEventListener('click', () => {
       const lang = btn.getAttribute('data-lang-code');
-      applyLanguage(lang);
+      if (window.setSiteLanguage) {
+        window.setSiteLanguage(lang);
+      } else {
+        applyLanguage(lang);
+      }
     });
   });
 
-  // Restore saved language if set
   const savedLang = localStorage.getItem('site_lang');
   if (savedLang && ['en', 'tr', 'es', 'zh', 'it', 'de'].includes(savedLang)) {
     applyLanguage(savedLang);
@@ -476,7 +436,9 @@ const defaultData = {
         await navigator.clipboard.writeText(window.location.href);
         const originalText = copyBtn.textContent;
         copyBtn.textContent = '✓ Copied!';
-        setTimeout(() => { copyBtn.textContent = originalText; }, 2000);
+        setTimeout(() => {
+          copyBtn.textContent = originalText;
+        }, 2000);
       } catch (err) {
         console.error('Failed to copy link', err);
       }

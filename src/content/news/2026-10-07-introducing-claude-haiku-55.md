@@ -3,13 +3,15 @@ title: "Introducing Claude Haiku 5.5"
 description: "Our fastest, cheapest, and most capable small model yet."
 pubDate: 2026-10-07
 category: "LLMs & Foundation Models"
-tags: []
+tags: ["Anthropic"]
 author: "Neural Pulse AI"
 sourceUrl: "https://www.anthropic.com/claude-haiku-5-5"
 sourceName: "Anthropic Newsroom"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Our fastest, cheapest, and most capable small model yet."
+  - "It’s designed for high-volume, cost-sensitive work."
 ---
 
 ### Source-attributed summary

@@ -1,15 +1,18 @@
 ---
 title: "Agreement Overstates Evidence: Error Dependence in LLM Judge Consensus"
-description: "Researchers report correlated errors among LLM judges, so agreement between judges may overstate the evidence."
+description: "Consensus among LLM judges is often taken as strong evidence that a decision is correct."
 pubDate: 2026-09-23
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.22512"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Consensus among LLM judges is often taken as strong evidence that a decision is correct."
+  - "This assumes that judges make their errors independently."
+  - "In practice, LLM judges are often trained and evaluated in similar ways, so they can make the same mistakes."
 ---
 
 ### Source-attributed summary

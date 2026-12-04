@@ -3,13 +3,16 @@ title: "The AI Risk Observatory: What Can We Learn from AI Disclosures in Annual
 description: "Societal resilience research relies on access to useful and actionable data, which motivates our main research question: Can annual reports, processed at scale with LLMs, provide a useful signal about how companies disclose their response to AI?"
 pubDate: 2026-10-05
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.02281"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Societal resilience research relies on access to useful and actionable data, which motivates our main research question: Can annual reports, processed at scale with LLMs, provide a useful signal about how companies disclose their response to AI?"
+  - "We test this by applying a reproducible two-stage classification pipeline to 9,821 annual reports from 1,362 UK listed companies (2020-2025, with partial 2026 data)."
+  - "We first validate the method against 474 human-annotated passages, finding high recall and moderate label-level agreement."
 ---
 
 ### Source-attributed summary

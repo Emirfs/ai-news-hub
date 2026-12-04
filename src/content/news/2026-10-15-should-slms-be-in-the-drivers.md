@@ -3,13 +3,16 @@ title: "Should SLMs be in the Driver's Seat? A Study of Local Models as Interpre
 description: "The most accurate agents executing user-provided tasks are driven by large, cloud-hosted models, which solve them by reading the private data of the user."
 pubDate: 2026-10-15
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.14209"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "The most accurate agents executing user-provided tasks are driven by large, cloud-hosted models, which solve them by reading the private data of the user."
+  - "Agents powered by models small enough to run on edge devices keep that data local, but yield far worse results."
+  - "A third option is to have cloud models write a program that devices execute: the data stays local, but as the program is written before any data is seen, it fails whenever a step depends on interpreting content that appears only at run time."
 ---
 
 ### Source-attributed summary

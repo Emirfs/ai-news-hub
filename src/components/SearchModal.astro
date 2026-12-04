@@ -1,19 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
 import { getPath } from '../utils/url';
 
-const allNews = await getCollection('news');
-const searchIndex = allNews.map((item) => ({
-  id: item.id.replace(/\.md$/, ''),
-  title: item.data.title,
-  description: item.data.description,
-  category: item.data.category,
-  date: new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(item.data.pubDate),
-  url: getPath(`/news/${item.id.replace(/\.md$/, '')}/`),
-}));
+const searchIndexUrl = getPath('/search-index.json');
 ---
 
-<!-- Search Trigger Button (for inclusion in header or nav) -->
+<!-- Search Trigger Button -->
 <button
   id="search-trigger-btn"
   type="button"
@@ -23,18 +14,19 @@ const searchIndex = allNews.map((item) => ({
   <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
   </svg>
-  <span class="hidden sm:inline">Search Wire...</span>
+  <span class="hidden sm:inline" data-i18n="searchWire">Search Wire...</span>
   <kbd class="hidden md:inline-block px-1.5 py-0.2 rounded bg-[var(--bg-card)] border border-[var(--border-subtle)] text-[10px]">Ctrl K</kbd>
 </button>
 
 <!-- Search Modal Backdrop -->
 <div
   id="search-modal"
-  class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-start justify-center pt-16 sm:pt-24 px-4"
+  class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-start justify-center pt-12 sm:pt-24 px-4"
   role="dialog"
   aria-modal="true"
+  aria-labelledby="search-input"
 >
-  <div class="w-full max-w-xl rounded-xl bg-[var(--bg-surface)] border border-[var(--border-strong)] shadow-2xl overflow-hidden animate-in fade-in zoom-in-95 duration-100">
+  <div class="w-full max-w-xl rounded-xl bg-[var(--bg-surface)] border border-[var(--border-strong)] shadow-2xl overflow-hidden">
     <!-- Search Input Bar -->
     <div class="p-4 border-b border-[var(--border-subtle)] flex items-center gap-3">
       <svg class="w-4 h-4 text-[var(--accent-editorial)] shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -43,78 +35,188 @@ const searchIndex = allNews.map((item) => ({
       <input
         id="search-input"
         type="text"
-        placeholder="Search Claude, DeepSeek, OpenAI, models, robotics..."
+        placeholder="Search Claude, DeepSeek, OpenAI, tags, repos..."
+        data-i18n-placeholder="searchPlaceholder"
         class="w-full bg-transparent text-[var(--text-headline)] placeholder-[var(--text-muted)] text-sm font-sans focus:outline-none"
         autocomplete="off"
       />
-      <button id="search-close-btn" class="text-[var(--text-muted)] hover:text-[var(--text-headline)] font-mono text-xs px-1.5 py-0.5 rounded cursor-pointer">
+      <button id="search-close-btn" type="button" class="text-[var(--text-muted)] hover:text-[var(--text-headline)] font-mono text-xs px-1.5 py-0.5 rounded cursor-pointer border border-[var(--border-subtle)]">
         ESC
       </button>
     </div>
 
     <!-- Search Results Container -->
     <div id="search-results" class="max-h-96 overflow-y-auto divide-y divide-[var(--border-subtle)] p-2">
-      <div id="search-empty-state" class="py-8 text-center text-xs font-mono text-[var(--text-muted)]">
-        Type to search across all AI dispatches...
+      <div class="py-8 text-center text-xs font-mono text-[var(--text-muted)]">
+        Type to search across AI dispatches, tags, and open-source repos...
       </div>
+    </div>
+
+    <!-- Keyboard Hints Footer -->
+    <div class="px-4 py-2 border-t border-[var(--border-subtle)] bg-[var(--bg-card)] flex items-center justify-between text-[10px] font-mono text-[var(--text-muted)]">
+      <span>↑↓ Navigate • Enter Open • Esc Close</span>
+      <span id="search-count"></span>
     </div>
   </div>
 </div>
 
-<script define:vars={{ searchIndex }}>
+<script define:vars={{ searchIndexUrl }}>
   const triggerBtn = document.getElementById('search-trigger-btn');
   const modal = document.getElementById('search-modal');
   const closeBtn = document.getElementById('search-close-btn');
   const input = document.getElementById('search-input');
   const resultsContainer = document.getElementById('search-results');
+  const countEl = document.getElementById('search-count');
 
-  function openSearch() {
-    if (modal) {
-      modal.classList.remove('hidden');
-      if (input) {
-        input.value = '';
-        input.focus();
-        renderResults('');
-      }
+  let searchIndex = null;
+  let loadingPromise = null;
+  let activeIdx = -1;
+
+  function escapeHtml(str) {
+    return String(str || '')
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#39;');
+  }
+
+  function highlightMatch(text, query) {
+    const safe = escapeHtml(text);
+    if (!query) return safe;
+    const escapedQuery = query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const regex = new RegExp(`(${escapedQuery})`, 'gi');
+    return safe.replace(regex, '<mark class="bg-amber-300/40 dark:bg-amber-500/30 text-inherit rounded px-0.5">$1</mark>');
+  }
+
+  async function ensureIndex() {
+    if (searchIndex) return searchIndex;
+    if (!loadingPromise) {
+      loadingPromise = fetch(searchIndexUrl)
+        .then((res) => (res.ok ? res.json() : []))
+        .then((data) => {
+          searchIndex = Array.isArray(data) ? data : [];
+          return searchIndex;
+        })
+        .catch(() => {
+          searchIndex = [];
+          return [];
+        });
     }
+    return loadingPromise;
+  }
+
+  function formatItemDate(rawDate) {
+    if (!rawDate) return '';
+    const parsed = new Date(rawDate);
+    if (Number.isNaN(parsed.getTime())) return rawDate;
+    const lang = localStorage.getItem('site_lang') || 'en';
+    const locale = { en: 'en-US', tr: 'tr-TR', es: 'es-ES', zh: 'zh-CN', it: 'it-IT', de: 'de-DE' }[lang] || 'en-US';
+    try {
+      return new Intl.DateTimeFormat(locale, { month: 'short', day: 'numeric', year: 'numeric' }).format(parsed);
+    } catch {
+      return rawDate.slice(0, 10);
+    }
+  }
+
+  function updateActiveHighlight() {
+    if (!resultsContainer) return;
+    const links = resultsContainer.querySelectorAll('a.search-result-item');
+    links.forEach((link, idx) => {
+      if (idx === activeIdx) {
+        link.classList.add('bg-[var(--bg-card)]', 'ring-1', 'ring-[var(--accent-editorial)]');
+        link.scrollIntoView({ block: 'nearest' });
+      } else {
+        link.classList.remove('bg-[var(--bg-card)]', 'ring-1', 'ring-[var(--accent-editorial)]');
+      }
+    });
+  }
+
+  async function openSearch() {
+    if (!modal) return;
+    modal.classList.remove('hidden');
+    activeIdx = -1;
+    if (input) {
+      input.value = '';
+      input.focus();
+    }
+    if (!searchIndex && resultsContainer) {
+      resultsContainer.innerHTML = '<div class="py-8 text-center text-xs font-mono text-[var(--text-muted)]">Loading index...</div>';
+    }
+    await ensureIndex();
+    renderResults('');
   }
 
   function closeSearch() {
     if (modal) modal.classList.add('hidden');
+    activeIdx = -1;
   }
 
   function renderResults(query) {
     if (!resultsContainer) return;
     const q = query.trim().toLowerCase();
+    const lang = localStorage.getItem('site_lang') || 'en';
+    activeIdx = -1;
+
+    if (!searchIndex) {
+      return;
+    }
 
     if (!q) {
-      resultsContainer.innerHTML = '<div class="py-8 text-center text-xs font-mono text-[var(--text-muted)]">Type to search across all AI dispatches...</div>';
+      const recent = searchIndex.filter((item) => item.type === 'article').slice(0, 6);
+      if (countEl) countEl.textContent = `${searchIndex.length} indexed`;
+      resultsContainer.innerHTML =
+        '<div class="px-3 pt-2 pb-1 text-[10px] font-mono uppercase tracking-wider text-[var(--text-muted)]">Recent Dispatches</div>' +
+        recent.map((item) => renderItemHtml(item, '', lang)).join('');
       return;
     }
 
-    const matches = searchIndex.filter(item =>
-      item.title.toLowerCase().includes(q) ||
-      item.description.toLowerCase().includes(q) ||
-      item.category.toLowerCase().includes(q)
-    );
+    const terms = q.split(/\s+/).filter(Boolean);
+    const matches = searchIndex
+      .filter((item) => {
+        const locTitle = (item.localizedTitles && item.localizedTitles[lang]) || '';
+        const haystack = [
+          item.title,
+          locTitle,
+          item.description,
+          item.category,
+          item.sourceName,
+          ...(item.tags || []),
+        ]
+          .join(' ')
+          .toLowerCase();
+        return terms.every((t) => haystack.includes(t));
+      })
+      .slice(0, 25);
+
+    if (countEl) countEl.textContent = `${matches.length} result${matches.length === 1 ? '' : 's'}`;
 
     if (matches.length === 0) {
-      resultsContainer.innerHTML = `<div class="py-8 text-center text-xs font-mono text-[var(--text-muted)]">No dispatches found matching "${query}".</div>`;
+      resultsContainer.innerHTML = `<div class="py-8 text-center text-xs font-mono text-[var(--text-muted)]">No dispatches or repos found matching "${escapeHtml(query)}".</div>`;
       return;
     }
 
-    resultsContainer.innerHTML = matches.map(item => `
-      <a href="${item.url}" class="p-3 block rounded hover:bg-[var(--bg-card)] transition-colors group">
+    resultsContainer.innerHTML = matches.map((item) => renderItemHtml(item, query.trim(), lang)).join('');
+  }
+
+  function renderItemHtml(item, query, lang) {
+    const displayTitle = (lang !== 'en' && item.localizedTitles && item.localizedTitles[lang]) || item.title;
+    const isRepo = item.type === 'repo';
+    const targetAttr = isRepo ? ' target="_blank" rel="noopener noreferrer"' : '';
+    const typeBadge = isRepo ? 'REPO' : item.category;
+    const dateText = isRepo ? item.sourceName : formatItemDate(item.date);
+    return `
+      <a href="${escapeHtml(item.url)}"${targetAttr} class="search-result-item p-3 block rounded hover:bg-[var(--bg-card)] transition-colors group outline-none">
         <div class="flex items-center gap-2 text-[10px] font-mono text-[var(--text-muted)] mb-1">
-          <span class="px-1.5 py-0.2 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] uppercase font-semibold">${item.category}</span>
-          <span>•</span>
-          <span>${item.date}</span>
+          <span class="px-1.5 py-0.2 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] uppercase font-semibold">${escapeHtml(typeBadge)}</span>
+          ${item.sourceName && !isRepo ? `<span>•</span><span>${escapeHtml(item.sourceName)}</span>` : ''}
+          ${dateText ? `<span>•</span><span>${escapeHtml(dateText)}</span>` : ''}
         </div>
         <h4 class="text-sm font-bold text-[var(--text-headline)] group-hover:text-[var(--accent-editorial)] font-newspaper leading-snug">
-          ${item.title}
+          ${highlightMatch(displayTitle, query)}
         </h4>
       </a>
-    `).join('');
+    `;
   }
 
   if (triggerBtn) triggerBtn.addEventListener('click', openSearch);
@@ -128,15 +230,35 @@ const searchIndex = allNews.map((item) => ({
 
   if (input) {
     input.addEventListener('input', (e) => renderResults(e.target.value));
+    input.addEventListener('keydown', (e) => {
+      if (!resultsContainer) return;
+      const links = resultsContainer.querySelectorAll('a.search-result-item');
+      if (links.length === 0) return;
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        activeIdx = (activeIdx + 1) % links.length;
+        updateActiveHighlight();
+      } else if (e.key === 'ArrowUp') {
+        e.preventDefault();
+        activeIdx = activeIdx <= 0 ? links.length - 1 : activeIdx - 1;
+        updateActiveHighlight();
+      } else if (e.key === 'Enter' && activeIdx >= 0 && links[activeIdx]) {
+        e.preventDefault();
+        links[activeIdx].click();
+      }
+    });
   }
 
-  // Keyboard shortcut: Ctrl+K / Cmd+K and ESC
   window.addEventListener('keydown', (e) => {
-    if ((e.ctrlKey || e.metaKey) && e.key === 'k') {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();
-      openSearch();
+      if (modal && !modal.classList.contains('hidden')) {
+        closeSearch();
+      } else {
+        openSearch();
+      }
     }
-    if (e.key === 'Escape') {
+    if (e.key === 'Escape' && modal && !modal.classList.contains('hidden')) {
       closeSearch();
     }
   });

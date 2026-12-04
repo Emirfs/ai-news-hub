@@ -9,6 +9,7 @@ interface Repo {
   description: string;
   language: string;
   tag: string;
+  stars_delta?: number;
   pushed_at?: string;
 }
 
@@ -19,13 +20,13 @@ const submitUrl = "https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BPro
 <section class="my-14 border-b border-[var(--border-subtle)] pb-12">
   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
     <div>
-      <div class="flex items-center gap-2 text-xs font-mono font-bold text-amber-500 dark:text-amber-400 uppercase tracking-wider mb-1">
-        <span>🚀</span> Indie AI Launchpad & Hidden Gems
+      <div class="flex items-center gap-2 text-xs font-mono font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider mb-1">
+        <span>🚀</span> <span data-i18n="indieLaunchpadTag">Indie AI Launchpad & Hidden Gems</span>
       </div>
-      <h2 class="text-2xl font-bold font-newspaper text-[var(--text-headline)]">
+      <h2 class="text-2xl font-bold font-newspaper text-[var(--text-headline)]" data-i18n="indieLaunchpadTitle">
         Emerging & Actively Maintained Repositories
       </h2>
-      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1">
+      <p class="text-xs sm:text-sm text-[var(--text-muted)] mt-1" data-i18n="indieLaunchpadSub">
         Curated independent AI tools and experimental research under 500 stars with active commits.
       </p>
     </div>
@@ -38,7 +39,7 @@ const submitUrl = "https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BPro
         rel="noopener noreferrer"
         class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded border border-[var(--accent-editorial)] text-[var(--accent-editorial)] hover:bg-[var(--accent-editorial)] hover:text-white font-mono text-xs font-bold transition-all shadow-xs"
       >
-        <span>+ Submit Your Repo</span>
+        <span data-i18n="submitRepo">+ Submit Your Repo</span>
         <span class="text-sm">↗</span>
       </a>
     </div>
@@ -53,18 +54,25 @@ const submitUrl = "https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BPro
         class="p-4 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-amber-500/60 transition-all flex flex-col justify-between group"
       >
         <div>
-          <!-- Tag, Date & Stars -->
+          <!-- Tag, Delta & Stars -->
           <div class="flex items-center justify-between gap-2 mb-2 text-xs font-mono">
-            <span class="px-2 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] text-[10px] font-semibold">
+            <span class="px-2 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] text-[10px] font-semibold truncate">
               {repo.tag}
             </span>
-            <span class="text-amber-500 dark:text-amber-400 font-bold font-mono text-xs">
-              ★ {repo.stars}
-            </span>
+            <div class="flex items-center gap-1.5 shrink-0">
+              {typeof repo.stars_delta === 'number' && repo.stars_delta > 0 && (
+                <span class="px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 text-[10px] font-bold">
+                  +{repo.stars_delta}
+                </span>
+              )}
+              <span class="text-amber-600 dark:text-amber-400 font-bold font-mono text-xs">
+                ★ {repo.stars}
+              </span>
+            </div>
           </div>
 
           <!-- Repo Name -->
-          <h3 class="text-sm font-bold font-mono text-[var(--text-headline)] group-hover:text-amber-500 dark:group-hover:text-amber-400 transition-colors break-words mb-2">
+          <h3 class="text-sm font-bold font-mono text-[var(--text-headline)] group-hover:text-amber-600 dark:group-hover:text-amber-400 transition-colors break-words mb-2">
             {repo.name}
           </h3>
 
@@ -81,7 +89,7 @@ const submitUrl = "https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BPro
             <span>{repo.language}</span>
           </span>
           <span class="text-[10px] text-[var(--text-muted)]">
-            Updated {repo.pushed_at || 'Recent'}
+            {repo.pushed_at || 'Recent'}
           </span>
         </div>
       </a>

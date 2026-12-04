@@ -3,13 +3,16 @@ title: "Open-world AI: a Tale of Three Requirements"
 description: "The closed world asks AI for specialized competence and lets it manufacture the iid data its theory assumes: a fixed criterion licenses collecting examples until the task is covered."
 pubDate: 2026-10-16
 category: "AI Research"
-tags: []
+tags: ["Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.20782"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "The closed world asks AI for specialized competence and lets it manufacture the iid data its theory assumes: a fixed criterion licenses collecting examples until the task is covered."
+  - "The open world asks for versatility --- taking up tasks a machine was not built for, from few examples and with little prior from a human designer --- and offers data that is grouped, not shuffled."
+  - "Its tasks are not known in advance, so a machine must do inference-time learning (1st requirement)."
 ---
 
 ### Source-attributed summary

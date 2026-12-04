@@ -3,13 +3,16 @@ title: "CohortFlow: A Steerable Clinical Cohort Curation Agent with Localized Se
 description: "Language model agents for clinical cohort curation should accommodate evolving eligibility criteria without repeatedly processing unchanged requirements."
 pubDate: 2026-10-28
 category: "AI Research"
-tags: []
+tags: ["Agents", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.36100"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Language model agents for clinical cohort curation should accommodate evolving eligibility criteria without repeatedly processing unchanged requirements."
+  - "We introduce CohortFlow, a steerable agent that represents natural language corrections as localized updates to a structured cohort specification and reconciles them with a persistent execution graph."
+  - "Explicitly recorded semantic dependencies enable affected computations to be selectively invalidated while preserving valid prior results."
 ---
 
 ### Source-attributed summary

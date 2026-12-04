@@ -3,13 +3,16 @@ title: "ECHOES: Seeing Beyond the Current Image via Recursive History Compressio
 description: "Long-horizon GUI agents rely on visual history to maintain task states, but retaining historical screenshots increases visual-token usage and inference costs, while textual summaries can discard critical state information, undermining long-horizon reliability."
 pubDate: 2026-10-19
 category: "AI Research"
-tags: []
+tags: ["Agents", "Reasoning", "Benchmarks", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.22408"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Long-horizon GUI agents rely on visual history to maintain task states, but retaining historical screenshots increases visual-token usage and inference costs, while textual summaries can discard critical state information, undermining long-horizon reliability."
+  - "We propose ECHOES, which leverages training-time privileged information to guide textual history compression and strengthen long-horizon reasoning."
+  - "Specifically, ECHOES adopts a Compression-Think-Action (CTA) format to recursively update a textual history state and reason."
 ---
 
 ### Source-attributed summary

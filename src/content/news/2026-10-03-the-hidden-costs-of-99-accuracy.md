@@ -3,13 +3,16 @@ title: "The Hidden Costs of 99% Accuracy: A Trustworthiness Audit of the Telco C
 description: "Customer churn prediction on the IBM Telco Customer Churn benchmark (n = 7,043) routinely reports test accuracies above 95%, with the most cited published study reporting 99.01%."
 pubDate: 2026-10-03
 category: "AI Research"
-tags: []
+tags: ["Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.00118"
 sourceName: "arXiv (cs.LG)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Customer churn prediction on the IBM Telco Customer Churn benchmark (n = 7,043) routinely reports test accuracies above 95%, with the most cited published study reporting 99.01%."
+  - "We audit this benchmark for four trustworthiness failures invisible to the accuracy- and F1-centred reporting that dominates the literature."
+  - "First, pre-split SMOTE inflates churn-class F1 by 13.1 percentage points across ten classifiers and fifteen seeds (Wilcoxon p 0.95 pre-modelling diagnostic."
 ---
 
 ### Source-attributed summary

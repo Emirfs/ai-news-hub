@@ -3,13 +3,16 @@ title: "Beyond CLIP: Calibrated (Few-Shot) Defect Detection With System One Deci
 description: "Cameras and vision sensors are widely used for product and process inspection in manufacturing environments."
 pubDate: 2026-11-03
 category: "AI Research"
-tags: []
+tags: ["Agents", "Multimodal", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.41199"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Cameras and vision sensors are widely used for product and process inspection in manufacturing environments."
+  - "Traditionally, this process required thousands of images of both nominal and defective products to train such models."
+  - "Recent research shows that vision transformer (ViT) models, such as CLIP, can reduce this requirement to 50-100 images per nominal and defective class."
 ---
 
 ### Source-attributed summary

@@ -3,13 +3,16 @@ title: "Artificial Intelligence in Mechanical Engineering: Foundations, Opportun
 description: "Artificial intelligence (AI) is reshaping mechanical engineering (ME), from modeling, simulation, and optimization to diagnostics, design, and technical communication."
 pubDate: 2026-10-27
 category: "AI Research"
-tags: []
+tags: ["Agents", "Reasoning", "AI Safety"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.33105"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Artificial intelligence (AI) is reshaping mechanical engineering (ME), from modeling, simulation, and optimization to diagnostics, design, and technical communication."
+  - "Drawing on a round-table at the 28th ABCM International Congress on Mechanical Engineering (COBEM 2025), this article presents a structured perspective for the Brazilian and international ME communities."
+  - "Rather than an exhaustive survey, it examines how AI can enhance engineering practice without compromising scientific rigor."
 ---
 
 ### Source-attributed summary

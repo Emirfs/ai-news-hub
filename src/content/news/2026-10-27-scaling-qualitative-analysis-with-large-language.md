@@ -3,13 +3,16 @@ title: "Scaling Qualitative Analysis with Large Language Models: Development and
 description: "Current uses of large language models (LLMs) for qualitative coding often rely on ad hoc prompting with limited guidance for reliability and human oversight."
 pubDate: 2026-10-27
 category: "AI Research"
-tags: []
+tags: ["Reasoning", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.33205"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Current uses of large language models (LLMs) for qualitative coding often rely on ad hoc prompting with limited guidance for reliability and human oversight."
+  - "To address these limitations, we propose the Smart Coder Framework, a three-phase approach structuring human-LLM collaborative coding through Instruction, Prompt Strategy, and Reliability Check."
+  - "We evaluated the framework using 72 middle-school mathematics teacher interview transcripts and a human-consensus benchmark."
 ---
 
 ### Source-attributed summary

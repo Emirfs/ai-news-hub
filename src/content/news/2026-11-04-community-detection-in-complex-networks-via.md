@@ -3,13 +3,16 @@ title: "Community detection in complex networks via node similarity, graph repre
 description: "arXiv:2303.12212v3 Announce Type: replace-cross Abstract: Community detection is a significant challenge in analysing real graphs, including social, citation, biological, and many other networks."
 pubDate: 2026-11-04
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2303.12212"
 sourceName: "arXiv (cs.LG)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "arXiv:2303.12212v3 Announce Type: replace-cross Abstract: Community detection is a significant challenge in analysing real graphs, including social, citation, biological, and many other networks."
+  - "This article proposes three new, general, hierarchical frameworks to deal with this task."
+  - "The introduced approach supports various linkage-based clustering algorithms, vertex proximity matrices, and graph representation learning models."
 ---
 
 ### Source-attributed summary

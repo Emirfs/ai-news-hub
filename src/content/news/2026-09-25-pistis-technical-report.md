@@ -3,13 +3,16 @@ title: "Pistis Technical Report"
 description: "We introduce the Pistis model family, comprising 27B- and 9B-parameter multimodal large language models built on Qwen3.6 and Qwen3.5, respectively, and developed through a general and scalable post-training framework."
 pubDate: 2026-09-25
 category: "AI Research"
-tags: []
+tags: ["Agents", "Multimodal"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.28554"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "We introduce the Pistis model family, comprising 27B- and 9B-parameter multimodal large language models built on Qwen3.6 and Qwen3.5, respectively, and developed through a general and scalable post-training framework."
+  - "The framework first establishes a strong foundation through large-scale multimodal supervised fine-tuning (SFT)."
+  - "Building on this SFT foundation, we propose Interleaved Distillation and Reinforcement Learning (IDRL), a novel post-training paradigm that tightly integrates on-policy distillation and reinforcement learning within a single training loop."
 ---
 
 ### Source-attributed summary

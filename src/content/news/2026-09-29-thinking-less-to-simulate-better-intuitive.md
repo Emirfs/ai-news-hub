@@ -3,13 +3,16 @@ title: "Thinking Less to Simulate Better: Intuitive Prompting Improves LLM Agent
 description: "Platform policies are increasingly tested on artificial users, making agent fidelity important."
 pubDate: 2026-09-29
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.30563"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Platform policies are increasingly tested on artificial users, making agent fidelity important."
+  - "Yet convincing fake profiles could also manipulate perceived public opinion before elections."
+  - "Validation has concentrated on agreement with human behaviour and has paid little attention to whether an agent behaves in line with the profile it was given."
 ---
 
 ### Source-attributed summary

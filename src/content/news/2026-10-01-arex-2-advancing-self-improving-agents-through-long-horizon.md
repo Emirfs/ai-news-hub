@@ -3,13 +3,16 @@ title: "AREX-2: Advancing Self-Improving Agents through Long-Horizon Reflective 
 description: "We present AREX-2, an effort to advance the self-improving capability of LLM agents, which we define as the ability to iteratively refine a solution at test time."
 pubDate: 2026-10-01
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.38288"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "We present AREX-2, an effort to advance the self-improving capability of LLM agents, which we define as the ability to iteratively refine a solution at test time."
+  - "This ability rests on two complementary capabilities: reflection, which produces a solution better than the current one, and long-horizon execution, which keeps the iteration effective over many rounds."
+  - "We hypothesize that both capabilities are domain-agnostic, and can therefore be learned in scenarios that are well suited for supervision."
 ---
 
 ### Source-attributed summary

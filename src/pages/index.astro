@@ -9,7 +9,6 @@ import EmergingRepos from '../components/EmergingRepos.astro';
 import { getPath } from '../utils/url';
 
 const allNews = (await getCollection('news')).filter((item) => item.data.sourcePolicy === 'primary');
-
 const sortedNews = allNews.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime());
 
 const digests = sortedNews.filter((item) => item.data.isWeeklyDigest);
@@ -18,50 +17,45 @@ const leadStory = regularArticles[0];
 const trendingArticles = regularArticles.slice(1, 6);
 const wireArticles = sortedNews;
 
-const categories = Array.from(new Set(allNews.map((item) => item.data.category)));
+const categories = Array.from(new Set(allNews.map((item) => item.data.category))).sort();
+const sources = Array.from(
+  new Set(allNews.map((item) => item.data.sourceName).filter((s): s is string => Boolean(s)))
+).sort();
 
-// Build news translations map for client-side live homepage translation
-const newsTranslations: Record<string, any> = {};
-allNews.forEach((item) => {
-  const slug = item.id.replace(/\.md$/, '');
-  newsTranslations[slug] = {
-    en: {
-      title: item.data.title,
-      description: item.data.description,
-      keyTakeaways: item.data.keyTakeaways || [],
-    },
-    ...(item.data.translations || {}),
-  };
-});
+const INITIAL_PAGE_SIZE = 20;
+const newsApiUrl = getPath('/api/news.json');
 ---
 
 <BaseLayout>
   <!-- Newsroom Status Bar -->
   <section class="mb-10 py-2.5 px-4 rounded bg-[var(--bg-card)] border border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-4 text-xs font-mono text-[var(--text-muted)]">
-    <div class="flex items-center gap-5">
+    <div class="flex flex-wrap items-center gap-4">
       <div class="flex items-center gap-2">
         <span class="w-2 h-2 rounded-full bg-[var(--accent-editorial)]"></span>
-        <span class="text-[var(--text-muted)]" data-i18n="wireStatus">News desk:</span>
-        <span class="text-[var(--text-headline)] font-medium">Scheduled updates; publication dates vary.</span>
+        <span class="text-[var(--text-muted)]" data-i18n="wireStatus">News Desk:</span>
+        <span class="text-[var(--text-headline)] font-medium" data-i18n="hourlyActive">Scheduled updates; publication dates vary.</span>
       </div>
-      <div class="hidden sm:inline-block text-[var(--border-strong)]">|</div>
-      <div class="hidden sm:flex items-center gap-2">
+      <div class="hidden lg:inline-block text-[var(--border-strong)]">|</div>
+      <div class="hidden lg:flex items-center gap-2">
         <span data-i18n="monitoredProviders">Providers Monitored:</span>
-        <span class="text-[var(--text-headline)] font-medium">Anthropic, OpenAI, arXiv, Hugging Face, NVIDIA</span>
+        <span class="text-[var(--text-headline)] font-medium">Anthropic, OpenAI, DeepMind, arXiv, Hugging Face, NVIDIA</span>
       </div>
     </div>
-    <div>
-      <span>Latest indexed date:</span> <strong class="text-[var(--accent-editorial)] font-semibold">{sortedNews[0]?.data.pubDate.toISOString().slice(0, 10) ?? 'No stories yet'}</strong>
-      <span class="block sm:inline sm:ml-2 text-[var(--text-muted)] mt-1 sm:mt-0">Dated source-linked stories; claims are not independently verified.</span>
-      <a href="#news-wire" class="mt-2 block w-fit font-semibold text-[var(--accent-editorial)] underline underline-offset-4 hover:opacity-80">
-        Browse all {wireArticles.length} news stories ↓
+    <div class="flex flex-wrap items-center gap-3">
+      <span>
+        <span data-i18n="latestIndexedDate">Latest indexed date:</span>{' '}
+        <strong class="text-[var(--accent-editorial)] font-semibold">
+          {sortedNews[0]?.data.pubDate.toISOString().slice(0, 10) ?? 'No stories yet'}
+        </strong>
+      </span>
+      <a href="#news-wire" class="font-semibold text-[var(--accent-editorial)] underline underline-offset-4 hover:opacity-80" data-i18n="browseAllStories">
+        Browse all stories ↓
       </a>
     </div>
   </section>
 
   <!-- Front Page Editorial Grid (2/3 Lead Story + 1/3 Top 5 Trending Sidebar) -->
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 border-b border-[var(--border-subtle)] pb-12 mb-12">
-    <!-- Main Column: Lead Headline -->
     <div class="lg:col-span-8">
       {leadStory && (
         <LeadStory
@@ -76,22 +70,22 @@ allNews.forEach((item) => {
       )}
     </div>
 
-    <!-- Right Sidebar: Numbered Top 5 Trending Stories (like NYTimes & The Verge) -->
     <div class="lg:col-span-4 lg:border-l lg:border-[var(--border-subtle)] lg:pl-8">
       <TrendingSidebar articles={trendingArticles} />
     </div>
   </div>
+
   <!-- Open-Source Radar: Trending Major AI Repositories -->
-  <div id="trending-repos">
+  <div id="trending-repos" class="scroll-mt-28">
     <TrendingRepos />
   </div>
 
   <!-- Indie AI Launchpad: Emerging & Actively Maintained Repositories -->
-  <div id="indie-launchpad">
+  <div id="indie-launchpad" class="scroll-mt-28">
     <EmergingRepos />
   </div>
 
-  <!-- Weekly Digest Spotlight (if any digest exists) -->
+  <!-- Weekly Digest Spotlight -->
   {digests.length > 0 && (
     <section class="my-12 p-6 rounded-lg bg-[var(--bg-card)] border border-[var(--border-strong)]">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-4">
@@ -104,60 +98,100 @@ allNews.forEach((item) => {
         </a>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-        {digests.slice(0, 2).map((digest) => (
-          <a
-            href={getPath(`/news/${digest.id.replace(/\.md$/, '')}/`)}
-            class="p-4 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-editorial)] transition-colors block group"
-            data-news-id={digest.id.replace(/\.md$/, '')}
-          >
-            <div class="text-xs font-mono text-[var(--accent-editorial)] mb-1">
-              {new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(digest.data.pubDate)}
-            </div>
-            <h4 class="text-base font-bold text-[var(--text-headline)] group-hover:text-[var(--accent-editorial)] transition-colors line-clamp-2 font-newspaper" data-news-title>
-              {digest.data.title}
-            </h4>
-            <p class="text-xs text-[var(--text-muted)] line-clamp-2 mt-2 font-sans" data-news-desc>
-              {digest.data.description}
-            </p>
-          </a>
-        ))}
+        {digests.slice(0, 2).map((digest) => {
+          const digestSlug = digest.id.replace(/\.md$/, '');
+          return (
+            <a
+              href={getPath(`/news/${digestSlug}/`)}
+              class="p-4 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-editorial)] transition-colors block group"
+              data-news-id={digestSlug}
+            >
+              <time datetime={digest.data.pubDate.toISOString()} data-date={digest.data.pubDate.toISOString()} data-date-style="medium" class="text-xs font-mono text-[var(--accent-editorial)] mb-1 block">
+                {new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric' }).format(digest.data.pubDate)}
+              </time>
+              <h4 class="text-base font-bold text-[var(--text-headline)] group-hover:text-[var(--accent-editorial)] transition-colors line-clamp-2 font-newspaper" data-news-title>
+                {digest.data.title}
+              </h4>
+              <p class="text-xs text-[var(--text-muted)] line-clamp-2 mt-2 font-sans" data-news-desc>
+                {digest.data.description}
+              </p>
+            </a>
+          );
+        })}
       </div>
     </section>
   )}
 
-  <!-- Category Filter Tabs -->
-  <section id="news-wire" class="scroll-mt-32 mb-6 flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none border-b border-[var(--border-subtle)] pb-3">
-    <span class="text-xs font-mono uppercase text-[var(--text-muted)] font-semibold mr-1 shrink-0" data-i18n="filterWire">Filter Wire:</span>
-    <a
-      href={getPath('/')}
-      class="px-3 py-1 rounded text-xs font-mono font-medium bg-[var(--text-headline)] text-[var(--bg-primary)] transition-colors shrink-0"
-    >
-      <span data-i18n="allDispatches">All Dispatches</span> ({allNews.length})
-    </a>
-    {categories.map((cat) => (
-      <a
-        href={getPath(`/categories/${encodeURIComponent(cat)}/`)}
-        class="px-3 py-1 rounded text-xs font-mono font-medium bg-[var(--bg-card)] hover:bg-[var(--border-subtle)] text-[var(--text-body)] hover:text-[var(--text-headline)] border border-[var(--border-subtle)] transition-colors shrink-0"
-        data-category={cat}
+  <!-- Interactive Multi-Filter Wire Bar -->
+  <section id="news-wire" class="scroll-mt-28 mb-6 space-y-3 border-b border-[var(--border-subtle)] pb-4">
+    <div class="flex items-center gap-2 overflow-x-auto pb-1 scrollbar-none">
+      <span class="text-xs font-mono uppercase text-[var(--text-muted)] font-semibold mr-1 shrink-0" data-i18n="filterWire">Filter Wire:</span>
+      <button
+        type="button"
+        data-filter-cat=""
+        class="wire-cat-btn px-3 py-1 rounded text-xs font-mono font-medium bg-[var(--text-headline)] text-[var(--bg-primary)] transition-colors shrink-0 cursor-pointer"
       >
-        {cat}
-      </a>
-    ))}
+        <span data-i18n="allDispatches">All Dispatches</span> ({allNews.length})
+      </button>
+      {categories.map((cat) => (
+        <button
+          type="button"
+          data-filter-cat={cat}
+          class="wire-cat-btn px-3 py-1 rounded text-xs font-mono font-medium bg-[var(--bg-card)] hover:bg-[var(--border-subtle)] text-[var(--text-body)] hover:text-[var(--text-headline)] border border-[var(--border-subtle)] transition-colors shrink-0 cursor-pointer"
+        >
+          <span data-category={cat}>{cat}</span>
+        </button>
+      ))}
+    </div>
+
+    <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
+      <select
+        id="wire-source-filter"
+        aria-label="Filter by source"
+        class="px-2.5 py-1.5 rounded bg-[var(--bg-surface)] border border-[var(--border-strong)] text-[var(--text-headline)] focus:outline-none focus:border-[var(--accent-editorial)]"
+      >
+        <option value="" data-i18n="allSources">All Sources</option>
+        {sources.map((src) => (
+          <option value={src}>{src}</option>
+        ))}
+      </select>
+
+      <select
+        id="wire-date-filter"
+        aria-label="Filter by date range"
+        class="px-2.5 py-1.5 rounded bg-[var(--bg-surface)] border border-[var(--border-strong)] text-[var(--text-headline)] focus:outline-none focus:border-[var(--accent-editorial)]"
+      >
+        <option value="all" data-i18n="allTime">All Time</option>
+        <option value="7" data-i18n="last7Days">Last 7 Days</option>
+        <option value="30" data-i18n="last30Days">Last 30 Days</option>
+      </select>
+
+      <button
+        id="wire-saved-toggle"
+        type="button"
+        aria-pressed="false"
+        class="px-3 py-1.5 rounded border border-[var(--border-strong)] bg-[var(--bg-surface)] text-[var(--text-headline)] hover:border-[var(--accent-editorial)] transition-colors cursor-pointer inline-flex items-center gap-1.5"
+      >
+        <span>★</span>
+        <span data-i18n="savedOnly">Saved</span>
+        <span id="wire-saved-count" class="text-[var(--text-muted)]">(0)</span>
+      </button>
+    </div>
   </section>
 
   <!-- Chronological News Wire Feed -->
-  <section class="divide-y divide-[var(--border-subtle)]">
-    <div class="flex items-center justify-between pb-3">
+  <section>
+    <div class="flex items-center justify-between pb-3 border-b border-[var(--border-subtle)]">
       <h2 class="text-xl font-bold font-newspaper text-[var(--text-headline)] tracking-wide flex items-center gap-2">
         <span class="text-[var(--accent-editorial)]">⚡</span> <span data-i18n="wireStreamTitle">Continuous Wire Stream</span>
       </h2>
       <span class="text-xs font-mono text-[var(--text-muted)]">
-        {wireArticles.length} <span data-i18n="storiesIndexed">Stories Indexed</span>
+        <span id="wire-visible-count">{Math.min(INITIAL_PAGE_SIZE, wireArticles.length)}</span> / <span id="wire-matched-count">{wireArticles.length}</span> <span data-i18n="storiesIndexed">Stories Indexed</span>
       </span>
     </div>
 
-    <div class="space-y-1">
-      {wireArticles.map((article) => (
+    <div id="wire-list" class="space-y-1">
+      {wireArticles.map((article, idx) => (
         <NewsListItem
           title={article.data.title}
           description={article.data.description}
@@ -166,55 +200,290 @@ allNews.forEach((item) => {
           category={article.data.category}
           sourceName={article.data.sourceName}
           keyTakeaways={article.data.keyTakeaways}
+          tags={article.data.tags}
+          hidden={idx >= INITIAL_PAGE_SIZE}
         />
       ))}
     </div>
-  </section>
 
+    <div id="wire-empty-state" class="hidden py-12 text-center text-sm font-mono text-[var(--text-muted)]" data-i18n="savedEmpty">
+      No stories match the active filters.
+    </div>
+
+    {wireArticles.length > INITIAL_PAGE_SIZE && (
+      <div id="wire-load-more-wrap" class="mt-8 text-center">
+        <button
+          id="wire-load-more-btn"
+          type="button"
+          class="px-6 py-2.5 rounded border border-[var(--border-strong)] bg-[var(--bg-card)] hover:border-[var(--accent-editorial)] hover:text-[var(--accent-editorial)] text-xs font-mono font-bold text-[var(--text-headline)] uppercase tracking-wider transition-colors cursor-pointer"
+          data-i18n="loadMore"
+        >
+          Load More Stories
+        </button>
+      </div>
+    )}
+  </section>
 </BaseLayout>
 
-<script define:vars={{ newsTranslations }}>
-  function updateHomepageNews(lang) {
-    if (!lang) return;
+<script define:vars={{ newsApiUrl, INITIAL_PAGE_SIZE }}>
+  const BOOKMARKS_KEY = 'np_bookmarks';
+  const READ_KEY = 'np_read_articles';
 
-    document.querySelectorAll('[data-news-id]').forEach((el) => {
-      const id = el.getAttribute('data-news-id');
-      if (!id || !newsTranslations[id]) return;
+  const wireItems = Array.from(document.querySelectorAll('#wire-list > .wire-item'));
+  const catButtons = Array.from(document.querySelectorAll('.wire-cat-btn'));
+  const sourceSelect = document.getElementById('wire-source-filter');
+  const dateSelect = document.getElementById('wire-date-filter');
+  const savedToggle = document.getElementById('wire-saved-toggle');
+  const savedCountEl = document.getElementById('wire-saved-count');
+  const visibleCountEl = document.getElementById('wire-visible-count');
+  const matchedCountEl = document.getElementById('wire-matched-count');
+  const emptyStateEl = document.getElementById('wire-empty-state');
+  const loadMoreWrap = document.getElementById('wire-load-more-wrap');
+  const loadMoreBtn = document.getElementById('wire-load-more-btn');
 
-      const data = (lang !== 'en' && newsTranslations[id][lang])
-        ? newsTranslations[id][lang]
-        : newsTranslations[id].en;
+  let activeCategory = '';
+  let activeSource = '';
+  let activeDays = 'all';
+  let onlySaved = false;
+  let visibleLimit = INITIAL_PAGE_SIZE;
+  let translationsCache = null;
 
-      if (!data) return;
+  function loadSet(key) {
+    try {
+      const raw = JSON.parse(localStorage.getItem(key) || '[]');
+      return new Set(Array.isArray(raw) ? raw : []);
+    } catch {
+      return new Set();
+    }
+  }
 
-      const titleEl = el.querySelector('[data-news-title]');
-      const descEl = el.querySelector('[data-news-desc]');
-      const takeawayEl = el.querySelector('[data-news-takeaway]');
+  function saveSet(key, set) {
+    localStorage.setItem(key, JSON.stringify(Array.from(set)));
+  }
 
-      if (titleEl && data.title) {
-        titleEl.textContent = data.title;
+  const bookmarks = loadSet(BOOKMARKS_KEY);
+  const readArticles = loadSet(READ_KEY);
+
+  function syncBookmarkUI() {
+    if (savedCountEl) savedCountEl.textContent = `(${bookmarks.size})`;
+    document.querySelectorAll('.bookmark-btn').forEach((btn) => {
+      const slug = btn.getAttribute('data-bookmark-slug');
+      const isSaved = slug && bookmarks.has(slug);
+      btn.setAttribute('aria-pressed', isSaved ? 'true' : 'false');
+      const icon = btn.querySelector('.bookmark-icon');
+      const label = btn.querySelector('.bookmark-label');
+      if (icon) icon.textContent = isSaved ? '★' : '☆';
+      if (isSaved) {
+        btn.classList.add('border-[var(--accent-editorial)]', 'text-[var(--accent-editorial)]');
+        if (label) label.setAttribute('data-i18n', 'savedAction');
+      } else {
+        btn.classList.remove('border-[var(--accent-editorial)]', 'text-[var(--accent-editorial)]');
+        if (label) label.setAttribute('data-i18n', 'saveAction');
       }
-      if (descEl && data.description) {
-        descEl.textContent = data.description;
-      }
-      if (takeawayEl && data.keyTakeaways && data.keyTakeaways[0]) {
-        takeawayEl.textContent = data.keyTakeaways[0];
+      if (label) {
+        const lang = localStorage.getItem('site_lang') || 'en';
+        const dictText = {
+          en: isSaved ? 'Saved' : 'Save',
+          tr: isSaved ? 'Kaydedildi' : 'Kaydet',
+          es: isSaved ? 'Guardado' : 'Guardar',
+          zh: isSaved ? '已收藏' : '收藏',
+          it: isSaved ? 'Salvato' : 'Salva',
+          de: isSaved ? 'Gemerkt' : 'Merken',
+        };
+        label.textContent = dictText[lang] || dictText.en;
       }
     });
   }
 
-  // Listen for language change events dispatched from header
+  function syncReadUI() {
+    wireItems.forEach((el) => {
+      const slug = el.getAttribute('data-news-id');
+      if (slug && readArticles.has(slug)) {
+        el.classList.add('opacity-75');
+      }
+    });
+  }
+
+  function applyFilters() {
+    const now = Date.now();
+    const maxAgeMs = activeDays === 'all' ? Infinity : Number(activeDays) * 24 * 60 * 60 * 1000;
+
+    let matched = 0;
+    let shown = 0;
+
+    wireItems.forEach((el) => {
+      const cat = el.getAttribute('data-wire-category') || '';
+      const src = el.getAttribute('data-wire-source') || '';
+      const slug = el.getAttribute('data-news-id') || '';
+      const iso = el.getAttribute('data-wire-date') || '';
+      const ageMs = iso ? Math.max(0, now - new Date(iso).getTime()) : 0;
+
+      const matchesCat = !activeCategory || cat === activeCategory;
+      const matchesSrc = !activeSource || src === activeSource;
+      const matchesDate = ageMs <= maxAgeMs;
+      const matchesSaved = !onlySaved || bookmarks.has(slug);
+
+      if (matchesCat && matchesSrc && matchesDate && matchesSaved) {
+        matched += 1;
+        if (shown < visibleLimit) {
+          el.classList.remove('hidden');
+          shown += 1;
+        } else {
+          el.classList.add('hidden');
+        }
+      } else {
+        el.classList.add('hidden');
+      }
+    });
+
+    if (visibleCountEl) visibleCountEl.textContent = String(shown);
+    if (matchedCountEl) matchedCountEl.textContent = String(matched);
+    if (emptyStateEl) emptyStateEl.classList.toggle('hidden', matched > 0);
+    if (loadMoreWrap) loadMoreWrap.classList.toggle('hidden', shown >= matched);
+  }
+
+  catButtons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      activeCategory = btn.getAttribute('data-filter-cat') || '';
+      visibleLimit = INITIAL_PAGE_SIZE;
+      catButtons.forEach((b) => {
+        const isActive = (b.getAttribute('data-filter-cat') || '') === activeCategory;
+        b.classList.toggle('bg-[var(--text-headline)]', isActive);
+        b.classList.toggle('text-[var(--bg-primary)]', isActive);
+        b.classList.toggle('bg-[var(--bg-card)]', !isActive);
+        b.classList.toggle('text-[var(--text-body)]', !isActive);
+      });
+      applyFilters();
+    });
+  });
+
+  if (sourceSelect) {
+    sourceSelect.addEventListener('change', () => {
+      activeSource = sourceSelect.value;
+      visibleLimit = INITIAL_PAGE_SIZE;
+      applyFilters();
+    });
+  }
+
+  if (dateSelect) {
+    dateSelect.addEventListener('change', () => {
+      activeDays = dateSelect.value;
+      visibleLimit = INITIAL_PAGE_SIZE;
+      applyFilters();
+    });
+  }
+
+  if (savedToggle) {
+    savedToggle.addEventListener('click', () => {
+      onlySaved = !onlySaved;
+      visibleLimit = INITIAL_PAGE_SIZE;
+      savedToggle.setAttribute('aria-pressed', onlySaved ? 'true' : 'false');
+      savedToggle.classList.toggle('bg-[var(--accent-editorial)]', onlySaved);
+      savedToggle.classList.toggle('text-white', onlySaved);
+      savedToggle.classList.toggle('border-[var(--accent-editorial)]', onlySaved);
+      applyFilters();
+    });
+  }
+
+  if (loadMoreBtn) {
+    loadMoreBtn.addEventListener('click', () => {
+      visibleLimit += INITIAL_PAGE_SIZE;
+      applyFilters();
+    });
+  }
+
+  document.querySelectorAll('.bookmark-btn').forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const slug = btn.getAttribute('data-bookmark-slug');
+      if (!slug) return;
+      if (bookmarks.has(slug)) {
+        bookmarks.delete(slug);
+      } else {
+        bookmarks.add(slug);
+      }
+      saveSet(BOOKMARKS_KEY, bookmarks);
+      syncBookmarkUI();
+      if (onlySaved) applyFilters();
+    });
+  });
+
+  document.querySelectorAll('.wire-article-link').forEach((link) => {
+    link.addEventListener('click', () => {
+      const parent = link.closest('[data-news-id]');
+      const slug = parent?.getAttribute('data-news-id');
+      if (slug) {
+        readArticles.add(slug);
+        saveSet(READ_KEY, readArticles);
+      }
+    });
+  });
+
+  // Lazy-fetch article translations from /api/news.json only when non-English language is selected
+  async function loadTranslations() {
+    if (translationsCache) return translationsCache;
+    try {
+      const res = await fetch(newsApiUrl);
+      if (!res.ok) return {};
+      const payload = await res.json();
+      const map = {};
+      (payload.articles || []).forEach((item) => {
+        map[item.id] = {
+          en: {
+            title: item.title,
+            description: item.description,
+            keyTakeaways: item.keyTakeaways || [],
+          },
+          ...(item.translations || {}),
+        };
+      });
+      translationsCache = map;
+      return map;
+    } catch {
+      return {};
+    }
+  }
+
+  async function updateHomepageNews(lang) {
+    if (!lang) return;
+    if (lang === 'en' && !translationsCache) return;
+    const map = await loadTranslations();
+
+    document.querySelectorAll('[data-news-id]').forEach((el) => {
+      const id = el.getAttribute('data-news-id');
+      if (!id || !map[id]) return;
+
+      const data = lang !== 'en' && map[id][lang] ? map[id][lang] : map[id].en;
+      if (!data) return;
+
+      const titleEl = el.querySelector('[data-news-title]');
+      const descEl = el.querySelector('[data-news-desc]');
+      const takeawayEls = el.querySelectorAll('[data-news-takeaway]');
+
+      if (titleEl && data.title) titleEl.textContent = data.title;
+      if (descEl && data.description) descEl.textContent = data.description;
+      takeawayEls.forEach((tEl, idx) => {
+        if (data.keyTakeaways && data.keyTakeaways[idx]) {
+          tEl.textContent = data.keyTakeaways[idx];
+        }
+      });
+    });
+  }
+
   window.addEventListener('pageLanguageChanged', (e) => {
     if (e.detail && e.detail.lang) {
       updateHomepageNews(e.detail.lang);
+      syncBookmarkUI();
     }
   });
 
-  // Run on load if saved language is not English
-  document.addEventListener('DOMContentLoaded', () => {
-    const saved = localStorage.getItem('site_lang') || 'en';
-    if (saved && saved !== 'en') {
-      updateHomepageNews(saved);
-    }
-  });
+  syncBookmarkUI();
+  syncReadUI();
+  applyFilters();
+
+  const savedLang = localStorage.getItem('site_lang') || 'en';
+  if (savedLang && savedLang !== 'en') {
+    updateHomepageNews(savedLang);
+  }
 </script>

@@ -3,13 +3,16 @@ title: "RadOnc-Agent: An LLM-Orchestrated Framework for AI Workflows Across the 
 description: "Artificial intelligence has advanced individual radiotherapy tasks, yet these capabilities remain separated across clinical stages, software environments and data modalities."
 pubDate: 2026-10-07
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.06923"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Artificial intelligence has advanced individual radiotherapy tasks, yet these capabilities remain separated across clinical stages, software environments and data modalities."
+  - "This fragmentation contrasts with the longitudinal radiotherapy workflow from treatment decision-making through follow-up."
+  - "Here we present RadOnc-Agent, an agentic artificial-intelligence framework that formalizes radiotherapy into four clinical phases and provides 26 callable functions through a conversational interface."
 ---
 
 ### Source-attributed summary

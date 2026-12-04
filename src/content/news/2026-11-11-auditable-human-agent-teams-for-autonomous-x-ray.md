@@ -3,13 +3,16 @@ title: "Auditable Human-Agent Teams for Autonomous X-ray Experimentation"
 description: "Closed-loop autonomous experimentation can accelerate scientific discovery, but implementation effort limits accessibility."
 pubDate: 2026-11-11
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.12933"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Closed-loop autonomous experimentation can accelerate scientific discovery, but implementation effort limits accessibility."
+  - "Agentic systems may lower this barrier, although sustained operation on physical instruments remains largely unexplored."
+  - "Here, using coding-agent infrastructure grounded in validated scientific methods, we demonstrate autonomous synchrotron X-ray experiments on nanoparticle superlattices under evolving, human-defined objectives."
 ---
 
 ### Source-attributed summary

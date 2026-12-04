@@ -3,13 +3,16 @@ title: "PAANI : On Device Visual Evidence Fusion and Explainable Guidance for Ri
 description: "Mobile river monitoring robots must interpret obstacles and water boundaries that geographic waypoints alone cannot describe."
 pubDate: 2026-09-23
 category: "AI Research"
-tags: []
+tags: ["Robotics"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.22353"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Mobile river monitoring robots must interpret obstacles and water boundaries that geographic waypoints alone cannot describe."
+  - "On resource constrained platforms, converting imperfect visual predictions into timely and inspectable guidance is a distinct challenge."
+  - "An object label or steering command does not explain which evidence supports a decision or when that evidence is unreliable."
 ---
 
 ### Source-attributed summary

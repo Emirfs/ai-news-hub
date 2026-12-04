@@ -3,13 +3,16 @@ title: "Driving Epidemic Models with AI Agents: the Epydemix Agent Framework"
 description: "Artificial Intelligence agents based on large language models provide convenient natural language interfaces to scientific software, but reliability is not automatic."
 pubDate: 2026-09-25
 category: "AI Research"
-tags: []
+tags: ["Agents", "Open Source"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.28692"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Artificial Intelligence agents based on large language models provide convenient natural language interfaces to scientific software, but reliability is not automatic."
+  - "Here we introduce the Epydemix Agent Framework, an additive layer over Epydemix, an open-source Python library for stochastic compartmental epidemic modeling."
+  - "The framework extends the library with four capabilities to facilitate interaction with an AI agent: discovery of available models and parameters, preventive validation of a declarative scenario specification, execution through tested library code, and inspectability of results."
 ---
 
 ### Source-attributed summary

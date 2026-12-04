@@ -2,37 +2,34 @@
 import { getPath } from '../utils/url';
 import LanguageSelector from './LanguageSelector.astro';
 import SearchModal from './SearchModal.astro';
+
 const navItems = [
   { key: 'latestNews', name: 'Latest News', href: '/' },
-  { key: 'trendingRepos', name: 'Trending Repos', href: '#trending-repos' },
-  { key: 'emergingAi', name: 'Emerging AI', href: '#indie-launchpad' },
+  { key: 'trendingRepos', name: 'Trending Repos', href: '/#trending-repos' },
+  { key: 'emergingAi', name: 'Emerging AI', href: '/#indie-launchpad' },
   { key: 'weeklyDigests', name: 'Weekly Digests', href: '/digests/' },
   { key: 'categories', name: 'Categories', href: '/categories/' },
   { key: 'about', name: 'About', href: '/about/' },
 ];
-
 ---
 
 <header class="border-b border-[var(--border-subtle)] bg-[var(--bg-surface)] sticky top-0 z-50">
   <!-- Top Ticker Bar -->
   <div class="border-b border-[var(--border-subtle)] bg-[var(--bg-card)] text-xs py-2 px-4 sm:px-8">
-    <div class="max-w-7xl mx-auto flex items-center justify-between text-[var(--text-muted)]">
-      <div class="flex items-center space-x-3">
-        <span class="inline-flex items-center gap-2 text-[var(--accent-editorial)] font-mono font-medium text-[11px] tracking-wider uppercase">
+    <div class="max-w-7xl mx-auto flex items-center justify-between gap-2 text-[var(--text-muted)]">
+      <div class="flex items-center space-x-3 min-w-0">
+        <span class="inline-flex items-center gap-2 text-[var(--accent-editorial)] font-mono font-medium text-[11px] tracking-wider uppercase shrink-0">
           <span class="h-2 w-2 rounded-full bg-[var(--accent-editorial)]" aria-hidden="true"></span>
           Source-linked AI news
         </span>
-        <span class="hidden sm:inline text-[var(--border-strong)]">|</span>
-        <span class="hidden sm:inline font-mono text-[var(--text-muted)]">Publication dates appear on each story</span>
+        <span class="hidden md:inline text-[var(--border-strong)]">|</span>
+        <span class="hidden md:inline font-mono text-[var(--text-muted)] truncate">Publication dates appear on each story</span>
       </div>
 
-      <div class="flex items-center space-x-3">
-        <!-- Search Modal Trigger -->
+      <div class="flex items-center space-x-2 sm:space-x-3 shrink-0">
         <SearchModal />
-
-        <!-- Language Selector -->
         <LanguageSelector />
-        <!-- White Mode / Dark Mode Switcher -->
+
         <button
           id="theme-toggle"
           type="button"
@@ -43,36 +40,53 @@ const navItems = [
           <span id="theme-label" class="font-semibold text-[11px] hidden sm:inline">Dark Mode</span>
         </button>
 
-        <a href={getPath('/rss.xml')} class="hover:text-[var(--accent-editorial)] transition-colors flex items-center gap-1.5 font-mono text-xs text-[var(--text-headline)]">
+        <a href={getPath('/rss.xml')} class="hover:text-[var(--accent-editorial)] transition-colors flex items-center gap-1.5 font-mono text-xs text-[var(--text-headline)]" title="RSS Feed">
           <svg class="w-3.5 h-3.5 text-amber-500" fill="currentColor" viewBox="0 0 24 24">
             <path d="M6.18 15.64a2.18 2.18 0 1 1-2.18 2.18 2.18 2.18 0 0 1 2.18-2.18zm0-6.1a8.28 8.28 0 0 1 8.28 8.28h-2.92a5.36 5.36 0 0 0-5.36-5.36zm0-6.1A14.38 14.38 0 0 1 20.56 17.82h-2.92a11.46 11.46 0 0 0-11.46-11.46z"/>
           </svg>
-          <span data-i18n="rss">RSS</span>
+          <span class="hidden sm:inline" data-i18n="rss">RSS</span>
         </a>
       </div>
     </div>
   </div>
 
   <!-- Newspaper Masthead Bar -->
-  <div class="max-w-7xl mx-auto px-4 sm:px-8 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+  <div class="max-w-7xl mx-auto px-4 sm:px-8 py-3.5 md:py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-3 md:gap-4">
     <div class="flex items-center justify-between">
-      <a href={getPath('/')} class="group flex items-center gap-3.5">
-        <div class="w-10 h-10 rounded bg-[var(--bg-card)] border border-[var(--border-strong)] flex items-center justify-center text-[var(--accent-editorial)] font-bold font-serif text-xl shadow-xs transition-colors">
+      <a href={getPath('/')} class="group flex items-center gap-3">
+        <div class="w-9 h-9 md:w-10 md:h-10 rounded bg-[var(--bg-card)] border border-[var(--border-strong)] flex items-center justify-center text-[var(--accent-editorial)] font-bold font-serif text-lg md:text-xl shadow-xs transition-colors">
           ⚡
         </div>
         <div>
-          <span class="text-2xl sm:text-3xl font-black tracking-widest text-[var(--text-headline)] uppercase font-newspaper">NEURAL <span class="text-[var(--accent-editorial)]">PULSE</span></span>
-          <p class="text-[10px] text-[var(--text-muted)] tracking-widest font-mono uppercase">AI developments linked to original sources</p>
+          <span class="text-xl sm:text-2xl md:text-3xl font-black tracking-widest text-[var(--text-headline)] uppercase font-newspaper">NEURAL <span class="text-[var(--accent-editorial)]">PULSE</span></span>
+          <p class="hidden sm:block text-[10px] text-[var(--text-muted)] tracking-widest font-mono uppercase">AI developments linked to original sources</p>
         </div>
       </a>
+
+      <!-- Mobile Menu Toggle -->
+      <button
+        id="mobile-nav-toggle"
+        type="button"
+        class="md:hidden inline-flex items-center justify-center p-2 rounded border border-[var(--border-strong)] bg-[var(--bg-card)] text-[var(--text-headline)] hover:border-[var(--accent-editorial)] transition-colors cursor-pointer"
+        aria-expanded="false"
+        aria-controls="main-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg id="mobile-nav-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+        <svg id="mobile-nav-icon-close" class="hidden w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
     </div>
 
     <!-- Navigation links with proper getPath and data-i18n -->
-    <nav class="flex flex-wrap items-center gap-1.5 sm:gap-2">
+    <nav id="main-nav" class="hidden md:flex flex-col md:flex-row md:flex-wrap md:items-center gap-1 sm:gap-1.5 pt-2 md:pt-0 border-t md:border-t-0 border-[var(--border-subtle)]">
       {navItems.map((item) => (
         <a
-          href={item.href.startsWith('#') ? item.href : getPath(item.href)}
-          class="px-3.5 py-1.5 rounded text-sm font-medium text-[var(--text-headline)] hover:bg-[var(--bg-card)] hover:text-[var(--accent-editorial)] transition-colors"
+          href={getPath(item.href)}
+          class="nav-link px-3 py-2 md:py-1.5 rounded text-sm font-medium text-[var(--text-headline)] hover:bg-[var(--bg-card)] hover:text-[var(--accent-editorial)] transition-colors"
         >
           <span data-i18n={item.key}>{item.name}</span>
         </a>
@@ -109,6 +123,37 @@ const navItems = [
         localStorage.setItem('theme', 'dark');
       }
       updateToggleUI();
+    });
+  }
+
+  const mobileToggle = document.getElementById('mobile-nav-toggle');
+  const mainNav = document.getElementById('main-nav');
+  const openIcon = document.getElementById('mobile-nav-icon-open');
+  const closeIcon = document.getElementById('mobile-nav-icon-close');
+
+  if (mobileToggle && mainNav) {
+    mobileToggle.addEventListener('click', () => {
+      const isHidden = mainNav.classList.toggle('hidden');
+      mainNav.classList.toggle('flex', !isHidden);
+      mobileToggle.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+      if (openIcon && closeIcon) {
+        openIcon.classList.toggle('hidden', !isHidden);
+        closeIcon.classList.toggle('hidden', isHidden);
+      }
+    });
+
+    mainNav.querySelectorAll('a.nav-link').forEach((link) => {
+      link.addEventListener('click', () => {
+        if (window.innerWidth < 768) {
+          mainNav.classList.add('hidden');
+          mainNav.classList.remove('flex');
+          mobileToggle.setAttribute('aria-expanded', 'false');
+          if (openIcon && closeIcon) {
+            openIcon.classList.remove('hidden');
+            closeIcon.classList.add('hidden');
+          }
+        }
+      });
     });
   }
 </script>

@@ -3,13 +3,16 @@ title: "MagicBeanStalk: Escaping the RLVR Zero Advantage Trap with Recursive Dat
 description: "Data-centric scaling of RLVR has focused on collecting or generating verifiable training problems."
 pubDate: 2026-10-13
 category: "AI Research"
-tags: []
+tags: ["Reasoning", "Open Source"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.12659"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Data-centric scaling of RLVR has focused on collecting or generating verifiable training problems."
+  - "However, corpus size alone does not determine whether the dataset provides a useful learning signal for a target policy."
+  - "To guide the synthesis of effective RLVR data, we experimentally characterize dataset effectiveness as a function of its problems, the target policy, and the training rollout budget."
 ---
 
 ### Source-attributed summary

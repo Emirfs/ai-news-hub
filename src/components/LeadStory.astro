@@ -1,5 +1,5 @@
 ---
-import { getPath } from '../utils/url';
+import { getPath, slugifyTerm } from '../utils/url';
 
 interface Props {
   title: string;
@@ -25,23 +25,28 @@ const formattedDate = new Intl.DateTimeFormat('en-US', {
   weekday: 'long',
   month: 'long',
   day: 'numeric',
-  year: 'numeric'
+  year: 'numeric',
 }).format(pubDate);
 
 const articleUrl = getPath(`/news/${slug}/`);
+const sourceUrlPath = sourceName ? getPath(`/sources/${slugifyTerm(sourceName)}/`) : '';
 ---
 
 <section class="relative overflow-hidden rounded-2xl border border-[var(--border-strong)] bg-[var(--bg-card)] p-6 sm:p-9 lg:p-11 mb-10 shadow-sm" data-news-id={slug}>
   <div class="absolute inset-y-0 left-0 w-1.5 bg-[var(--accent-editorial)]" aria-hidden="true"></div>
   <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
     <div class:list={['space-y-5', keyTakeaways.length > 0 ? 'lg:col-span-8' : 'lg:col-span-12']}>
-      <div class="flex items-center gap-2.5 text-xs font-mono">
-        <span class="px-2 py-0.5 rounded bg-[var(--badge-bg)] text-[var(--accent-editorial)] border border-[var(--border-strong)] font-bold uppercase tracking-wider text-[11px]">
-          Featured story
+      <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
+        <span class="px-2 py-0.5 rounded bg-[var(--badge-bg)] text-[var(--accent-editorial)] border border-[var(--border-strong)] font-bold uppercase tracking-wider text-[11px]" data-i18n="topStory">
+          ★ Featured Story
         </span>
-        <span class="text-[var(--text-muted)]">{category}</span>
+        <a href={getPath(`/categories/${encodeURIComponent(category)}/`)} class="text-[var(--text-muted)] hover:text-[var(--accent-editorial)] transition-colors" data-category={category}>
+          {category}
+        </a>
         <span class="text-[var(--border-strong)]">•</span>
-        <span class="text-[var(--text-muted)]">{formattedDate}</span>
+        <time datetime={pubDate.toISOString()} data-date={pubDate.toISOString()} data-date-style="long" class="text-[var(--text-muted)]">
+          {formattedDate}
+        </time>
       </div>
 
       <h1 class="max-w-4xl text-3xl sm:text-5xl lg:text-6xl font-bold text-[var(--text-headline)] tracking-tight leading-[1.12] font-newspaper hover:text-[var(--accent-editorial)] transition-colors">
@@ -59,7 +64,7 @@ const articleUrl = getPath(`/news/${slug}/`);
           href={articleUrl}
           class="inline-flex items-center gap-2 px-5 py-2.5 rounded bg-[var(--text-headline)] hover:opacity-90 text-[var(--bg-primary)] font-semibold text-sm transition-opacity"
         >
-          Read story
+          <span data-i18n="readFullAnalysis">Read Story</span>
           <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M14 5l7 7m0 0l-7 7m7-7H3" />
           </svg>
@@ -67,7 +72,10 @@ const articleUrl = getPath(`/news/${slug}/`);
 
         {sourceName && (
           <span class="text-xs font-mono text-[var(--text-muted)]">
-            Source attribution: <strong class="text-[var(--text-headline)]">{sourceName}</strong>; not independently verified.
+            <span data-i18n="originalSourceLabel">Original source:</span>{' '}
+            <a href={sourceUrlPath} class="font-semibold text-[var(--text-headline)] hover:text-[var(--accent-editorial)] underline underline-offset-2 transition-colors">
+              {sourceName}
+            </a>
           </span>
         )}
       </div>
@@ -75,15 +83,15 @@ const articleUrl = getPath(`/news/${slug}/`);
 
     <!-- Takeaways Box (Sidebar on desktop) -->
     {keyTakeaways && keyTakeaways.length > 0 && (
-      <div class="lg:col-span-4 rounded-lg bg-[var(--bg-card)] border border-[var(--border-subtle)] p-5 space-y-3.5">
+      <div class="lg:col-span-4 rounded-lg bg-[var(--bg-surface)] border border-[var(--border-subtle)] p-5 space-y-3.5">
         <div class="flex items-center gap-2 text-xs font-mono font-bold text-[var(--accent-editorial)] uppercase tracking-wider border-b border-[var(--border-subtle)] pb-2">
-          <span>⚡</span> Executive Highlights
+          <span>⚡</span> <span data-i18n="executiveHighlights">Executive Highlights</span>
         </div>
         <ul class="space-y-3 text-xs sm:text-sm text-[var(--text-body)]">
-          {keyTakeaways.slice(0, 3).map((item) => (
+          {keyTakeaways.slice(0, 3).map((item, idx) => (
             <li class="flex items-start gap-2.5 leading-relaxed">
               <span class="text-[var(--accent-editorial)] font-bold mt-0.5">▸</span>
-              <span data-news-takeaway>{item}</span>
+              <span data-news-takeaway={idx}>{item}</span>
             </li>
           ))}
         </ul>

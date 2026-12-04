@@ -3,13 +3,16 @@ title: "EvoBelief: Falsifiable World Models for Self-Improving LLM Agents"
 description: "Self-evolving LLM agents typically improve how they act through accumulated experience, reflection, or skills."
 pubDate: 2026-10-13
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.12789"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Self-evolving LLM agents typically improve how they act through accumulated experience, reflection, or skills."
+  - "Yet even procedurally capable agents can fail when their beliefs about environment dynamics are incomplete, incorrect, or outdated."
+  - "We study a complementary axis of self-evolution: evolving those beliefs during deployment."
 ---
 
 ### Source-attributed summary

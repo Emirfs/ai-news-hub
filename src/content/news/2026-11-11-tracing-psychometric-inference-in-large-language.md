@@ -3,13 +3,16 @@ title: "Tracing Psychometric Inference in Large Language Models"
 description: "Do large language models represent psychological constructs internally, or do they only generate outputs that resemble psychometric structure?"
 pubDate: 2026-11-11
 category: "AI Research"
-tags: []
+tags: ["AI Safety", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.12937"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Do large language models represent psychological constructs internally, or do they only generate outputs that resemble psychometric structure?"
+  - "We address this question using a cross-persona paradigm across 14 model variants from two families (Llama 3 and Qwen 2.5, 0.5B-14B, base and instruct)."
+  - "Given responses on one psychological scale from real individuals (N = 272 Taiwanese university students), models predict responses on six other scales."
 ---
 
 ### Source-attributed summary

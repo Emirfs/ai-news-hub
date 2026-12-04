@@ -3,13 +3,16 @@ title: "From Events to Reasoning: Hierarchical Rule Composition over Explicit St
 description: "What a reasoning system emits is a conclusion; what it owes is a justification."
 pubDate: 2026-10-19
 category: "AI Research"
-tags: []
+tags: ["Reasoning"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.22403"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "What a reasoning system emits is a conclusion; what it owes is a justification."
+  - "Producing one requires every operation to be admissible on the facts actually available, the dependencies of intermediate results to survive to the end of the path, and the path to be revised when a premise changes."
+  - "We present the Event Reasoning System (ERS), in which the reasoning state is an explicit event graph."
 ---
 
 ### Source-attributed summary

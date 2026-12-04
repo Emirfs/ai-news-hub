@@ -3,13 +3,16 @@ title: "Large language model and reinforcement learning based autonomous constru
 description: "Due to the rapid growth of the global population, traditional construction methods are gradually unable to meet the current housing demand."
 pubDate: 2026-10-21
 category: "AI Research"
-tags: []
+tags: ["Robotics"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.26899"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Due to the rapid growth of the global population, traditional construction methods are gradually unable to meet the current housing demand."
+  - "The advancement of machine learning algorithms has encouraged researchers to explore their applications in the construction industry, leading to more intelligent and efficient building processes."
+  - "In particular, the rise of large language models in recent years has provided more possibilities for the transformation from traditional construction to smart construction."
 ---
 
 ### Source-attributed summary

@@ -3,13 +3,16 @@ title: "Math Reasoning in LLMs is Organized by Approach, Not Topic"
 description: "Mathematical reasoning benchmarks are typically organized by topic, but language models may organize their internal computation by reusable reasoning approach instead."
 pubDate: 2026-09-24
 category: "AI Research"
-tags: []
+tags: ["Reasoning"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.27041"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Mathematical reasoning benchmarks are typically organized by topic, but language models may organize their internal computation by reusable reasoning approach instead."
+  - "In this paper, we investigate whether open math-capable LLMs organize internally by topical sub-skill or by reasoning approach, and we present evidence that the approach is the key."
+  - "We introduce a generation-replay protocol: a model first generates a solution, after which we replay the exact prompt-plus-generation trajectory and extract activation-importance signatures over the reasoning tokens."
 ---
 
 ### Source-attributed summary

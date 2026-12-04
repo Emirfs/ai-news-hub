@@ -3,13 +3,16 @@ title: "Vera Delivers the Best of Both Worlds: Highest Throughput and Fastest Ag
 description: "AI agents do more than generate answers."
 pubDate: 2026-11-05
 category: "Robotics & Hardware"
-tags: []
+tags: ["Agents", "Reasoning", "Hardware"]
 author: "Neural Pulse AI"
 sourceUrl: "https://blogs.nvidia.com/blog/vera-cpu-highest-throughput-fastest-agents"
 sourceName: "NVIDIA AI Blog"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "AI agents do more than generate answers."
+  - "They search for information, query databases, write and test code and take action."
+  - "Each of those steps relies on a CPU, with agents moving between GPU reasoning and CPU execution throughout a task."
 ---
 
 ### Source-attributed summary

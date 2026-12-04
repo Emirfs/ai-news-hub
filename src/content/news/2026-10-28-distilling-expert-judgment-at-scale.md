@@ -3,13 +3,16 @@ title: "Distilling Expert Judgment at Scale"
 description: "Frontier AI models are increasingly deployed on topics where the stakes are high and expert judgment is required, including healthcare, defense, finance, governance, and politics."
 pubDate: 2026-10-27
 category: "AI Research"
-tags: []
+tags: ["Reasoning"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.33233"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Frontier AI models are increasingly deployed on topics where the stakes are high and expert judgment is required, including healthcare, defense, finance, governance, and politics."
+  - "We present a general methodology for distilling expert human judgment into automated evaluation systems that operate at scale."
+  - "Our approach assembles networks of domain experts and develops techniques for extracting not just their conclusions but their reasoning processes, encoding those processes into structured editorial standards that automated judges can apply continuously."
 ---
 
 ### Source-attributed summary

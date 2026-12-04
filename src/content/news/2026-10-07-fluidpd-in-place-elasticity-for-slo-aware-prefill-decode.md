@@ -3,13 +3,16 @@ title: "FluidPD: In-Place Elasticity for SLO-Aware Prefill-Decode Disaggregated 
 description: "Prefill-decode disaggregation is becoming a common architecture for LLM serving because it separates two phases with distinct execution patterns and SLO objectives."
 pubDate: 2026-10-07
 category: "AI Research"
-tags: []
+tags: ["Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.06917"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Prefill-decode disaggregation is becoming a common architecture for LLM serving because it separates two phases with distinct execution patterns and SLO objectives."
+  - "Existing systems typically combine a fixed prefill/decode worker ratio with request routing across workers."
+  - "However, real-world workloads exhibit both short bursts and sustained shifts in the prefill-to-decode demand ratio."
 ---
 
 ### Source-attributed summary

@@ -8,3 +8,14 @@ export function getPath(path: string): string {
   const cleanPath = path.startsWith('/') ? path : `/${path}`;
   return `${base}${cleanPath}`;
 }
+
+/**
+ * Create a clean, deterministic URL slug for tags and source names.
+ */
+export function slugifyTerm(value: string): string {
+  return value
+    .toLowerCase()
+    .trim()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '') || 'general';
+}

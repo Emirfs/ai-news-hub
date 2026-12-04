@@ -3,13 +3,16 @@ title: "LandslideFM: A Foundation Model Towards Unified Landslide Perception and
 description: "Intelligent landslide detection is essential for disaster prevention."
 pubDate: 2026-11-11
 category: "AI Research"
-tags: []
+tags: ["Reasoning", "Benchmarks", "Multimodal"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.12936"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Intelligent landslide detection is essential for disaster prevention."
+  - "However, existing models primarily focus on isolated visual tasks, require extensive labeled data, and lack deep analytical and scene-understanding capabilities."
+  - "To address these limitations, we propose LandslideFM, the first unified foundation model that connects visual perception tasks with contextual interpretation of landslides."
 ---
 
 ### Source-attributed summary

@@ -3,13 +3,16 @@ title: "Are Stated Reasoning Steps Causally Load-Bearing?"
 description: "Chain-of-thought (CoT) monitoring assumes that the reasoning a model writes reflects the computation that directly produces its answer."
 pubDate: 2026-09-24
 category: "AI Research"
-tags: []
+tags: ["Reasoning"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.27038"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Chain-of-thought (CoT) monitoring assumes that the reasoning a model writes reflects the computation that directly produces its answer."
+  - "Previous faithfulness metrics have been predominantly behavioral, as they simply edit the reasoning text and observe the resulting answer."
+  - "However, our methodology aims to measure faithfulness causally at the activation level, specifically on self-generated reasoning."
 ---
 
 ### Source-attributed summary

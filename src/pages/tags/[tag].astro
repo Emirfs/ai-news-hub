@@ -1,0 +1,73 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import NewsListItem from '../../components/NewsListItem.astro';
+import { getPath, slugifyTerm } from '../../utils/url';
+
+export async function getStaticPaths() {
+  const allNews = (await getCollection('news')).filter((item) => item.data.sourcePolicy === 'primary');
+  const tagMap = new Map<string, { label: string; articles: typeof allNews }>();
+
+  for (const article of allNews) {
+    for (const rawTag of article.data.tags || []) {
+      const slug = slugifyTerm(rawTag);
+      const existing = tagMap.get(slug);
+      if (existing) {
+        existing.articles.push(article);
+      } else {
+        tagMap.set(slug, { label: rawTag, articles: [article] });
+      }
+    }
+  }
+
+  return Array.from(tagMap.entries()).map(([tag, info]) => ({
+    params: { tag },
+    props: {
+      tagLabel: info.label,
+      articles: info.articles.sort((a, b) => b.data.pubDate.getTime() - a.data.pubDate.getTime()),
+    },
+  }));
+}
+
+const { tagLabel, articles } = Astro.props;
+---
+
+<BaseLayout
+  title={`#${tagLabel} | Neural Pulse`}
+  description={`Source-linked AI news stories filed under #${tagLabel}.`}
+>
+  <div class="max-w-4xl mx-auto py-4">
+    <nav class="flex items-center gap-2 text-xs font-mono text-[var(--text-muted)] mb-6 border-b border-[var(--border-subtle)] pb-3">
+      <a href={getPath('/')} class="hover:text-[var(--accent-editorial)] transition-colors" data-i18n="backToDispatches">← Back to Dispatches</a>
+      <span>/</span>
+      <span class="text-[var(--text-headline)]">#{tagLabel}</span>
+    </nav>
+
+    <header class="mb-10 border-b border-[var(--border-subtle)] pb-6">
+      <div class="text-xs font-mono font-bold text-[var(--accent-editorial)] uppercase tracking-wider mb-2">
+        Topic Tag Archive
+      </div>
+      <h1 class="text-3xl sm:text-4xl font-bold text-[var(--text-headline)] tracking-tight font-newspaper">
+        #{tagLabel}
+      </h1>
+      <p class="text-sm font-mono text-[var(--text-muted)] mt-2">
+        {articles.length} {articles.length === 1 ? 'story' : 'stories'} tagged
+      </p>
+    </header>
+
+    <div class="divide-y divide-[var(--border-subtle)]">
+      {articles.map((article) => (
+        <NewsListItem
+          title={article.data.title}
+          description={article.data.description}
+          slug={article.id.replace(/\.md$/, '')}
+          pubDate={article.data.pubDate}
+          category={article.data.category}
+          sourceName={article.data.sourceName}
+          keyTakeaways={article.data.keyTakeaways}
+          tags={article.data.tags}
+        />
+      ))}
+    </div>
+  </div>
+</BaseLayout>

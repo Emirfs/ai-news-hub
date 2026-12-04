@@ -3,13 +3,16 @@ title: "Towards Robust Long-Lived Agents: Benchmarking Experience Lifecycles in 
 description: "As agents become more capable, they are moving beyond one-off tasks toward sustained assistance across successive user goals."
 pubDate: 2026-11-05
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.05450"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "As agents become more capable, they are moving beyond one-off tasks toward sustained assistance across successive user goals."
+  - "Such assistance requires agents to discover how unfamiliar environments work, reuse what they learn across tasks, and keep that experience current as environments evolve."
+  - "Existing benchmarks increasingly study experience reuse and adaptation, but provide limited insight into which parts of accumulated experience agents revise, retain, or lose."
 ---
 
 ### Source-attributed summary

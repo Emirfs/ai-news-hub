@@ -3,13 +3,16 @@ title: "More Programs or More Rolls? Separating Coverage from Specialization in 
 description: "Automated generation of LLM harnesses promises to improve inference through task specialization."
 pubDate: 2026-09-30
 category: "AI Research"
-tags: []
+tags: ["Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.35873"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Automated generation of LLM harnesses promises to improve inference through task specialization."
+  - "Yet additional answer coverage can arise from repeated execution of the same program, making specialization difficult to identify."
+  - "We introduce a controlled evaluation that separates answer coverage, repeatable task advantages, and gains from pre-execution selection."
 ---
 
 ### Source-attributed summary

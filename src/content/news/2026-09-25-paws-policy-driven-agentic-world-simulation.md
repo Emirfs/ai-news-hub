@@ -3,13 +3,16 @@ title: "PAWS: Policy-driven Agentic World Simulation"
 description: "Policy interventions propagate through public communication, institutional decisions, and stakeholder responses, yet datasets for financial multi-agent simulation rarely connect these processes to temporally aligned historical evidence."
 pubDate: 2026-09-25
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.28547"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Policy interventions propagate through public communication, institutional decisions, and stakeholder responses, yet datasets for financial multi-agent simulation rarely connect these processes to temporally aligned historical evidence."
+  - "We introduce PAWS, a Policy-driven Agentic World Simulation dataset covering 36 verified U.S."
+  - "financial and economic policy episodes, 12,727 policy-linked news records, and 65,291 source-grounded stakeholder actions."
 ---
 
 ### Source-attributed summary

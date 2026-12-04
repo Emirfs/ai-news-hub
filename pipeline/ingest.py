@@ -1,41 +1,51 @@
 """Discover recent AI stories from official primary-source feeds."""
 
+import html
 import json
 import re
 import urllib.parse
 import urllib.request
+import xml.etree.ElementTree as ET
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
-import xml.etree.ElementTree as ET
 
-from pipeline.social_discovery import discover_primary_candidates, is_official
+from pipeline.social_discovery import discover_primary_candidates, fetch_page_excerpt, is_official
+
 HISTORY_FILE = Path(__file__).parent / "history.json"
 FEEDS = [
-    {"name": "Anthropic Newsroom", "type": "anthropic_html", "url": "https://www.anthropic.com/news", "category": "LLMs & Foundation Models"},
-    {"name": "OpenAI News", "type": "rss", "url": "https://openai.com/news/rss.xml", "category": "LLMs & Foundation Models"},
-    {"name": "arXiv (cs.AI)", "type": "rss", "url": "https://export.arxiv.org/rss/cs.AI", "category": "AI Research"},
-    {"name": "arXiv (cs.LG)", "type": "rss", "url": "https://export.arxiv.org/rss/cs.LG", "category": "AI Research"},
-    {"name": "Hugging Face Blog", "type": "atom", "url": "https://huggingface.co/blog/feed.xml", "category": "Open Source AI"},
-    {"name": "NVIDIA AI Blog", "type": "rss", "url": "https://blogs.nvidia.com/feed/", "category": "Robotics & Hardware"},
+    {"name": "Anthropic Newsroom", "type": "anthropic_html", "url": "https://www.anthropic.com/news", "category": "LLMs & Foundation Models", "score": 60},
+    {"name": "OpenAI News", "type": "rss", "url": "https://openai.com/news/rss.xml", "category": "LLMs & Foundation Models", "score": 58},
+    {"name": "Google DeepMind", "type": "rss", "url": "https://deepmind.google/blog/rss.xml", "category": "LLMs & Foundation Models", "score": 56},
+    {"name": "Google AI Blog", "type": "rss", "url": "https://blog.google/technology/ai/rss/", "category": "LLMs & Foundation Models", "score": 52},
+    {"name": "Microsoft Research", "type": "rss", "url": "https://www.microsoft.com/en-us/research/feed/", "category": "AI Research", "score": 48},
+    {"name": "Meta Engineering AI", "type": "rss", "url": "https://engineering.fb.com/category/ml-applications/feed/", "category": "Open Source AI", "score": 48},
+    {"name": "Hugging Face Blog", "type": "atom", "url": "https://huggingface.co/blog/feed.xml", "category": "Open Source AI", "score": 50},
+    {"name": "NVIDIA AI Blog", "type": "rss", "url": "https://blogs.nvidia.com/feed/", "category": "Robotics & Hardware", "score": 46},
+    {"name": "arXiv (cs.AI)", "type": "rss", "url": "https://export.arxiv.org/rss/cs.AI", "category": "AI Research", "score": 40},
+    {"name": "arXiv (cs.LG)", "type": "rss", "url": "https://export.arxiv.org/rss/cs.LG", "category": "AI Research", "score": 40},
 ]
 RELEVANCE_PATTERNS = [
-    r"\b(ai|artificial intelligence)\b", r"\b(llm|llms|foundation model|foundation models)\b",
-    r"\b(deep learning|machine learning)\b", r"\b(neural network|transformers?|reasoning|benchmarks?)\b",
+    r"\b(ai|artificial intelligence)\b",
+    r"\b(llm|llms|foundation model|foundation models)\b",
+    r"\b(deep learning|machine learning)\b",
+    r"\b(neural network|transformers?|reasoning|benchmarks?)\b",
     r"\b(gpus?|chip|silicon|accelerator|robotics|embodied ai|humanoid)\b",
     r"\b(open source|weights|checkpoint|autonomous agent|agents|agentic)\b",
     r"\b(gemini|openai|chatgpt|claude|anthropic|deepmind|deepseek|mistral|llama|groq|gpt[-\s]?\d+|opus\s+\d+(?:\.\d+)?)\b",
 ]
 COMPILED_PATTERNS = [re.compile(p, re.IGNORECASE) for p in RELEVANCE_PATTERNS]
 RUMOR_RE = re.compile(r"\b(rumou?rs?|leaks?|leaked|speculation|unreleased|unconfirmed|reportedly|allegedly|expected)\b", re.I)
+STOPWORDS = {"a", "an", "the", "for", "and", "or", "of", "to", "in", "on", "with", "via", "from", "by", "is", "are", "how", "new", "ai"}
 
 
 def clean_html(raw_html: str) -> str:
     if not raw_html:
         return ""
-    import html
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", raw_html))).strip()
+
 
 def source_excerpt(summary: str, max_chars: int = 1200) -> str:
     """Keep source text readable without ending an excerpt mid-sentence."""
@@ -44,7 +54,7 @@ def source_excerpt(summary: str, max_chars: int = 1200) -> str:
         return summary
     endings = [match.start() for match in re.finditer(r"(?<=[.!?])\s+", summary[:max_chars])]
     if endings and endings[-1] >= 200:
-        return summary[:endings[-1]].strip()
+        return summary[: endings[-1]].strip()
     return summary[:max_chars].rsplit(" ", 1)[0].strip() + "…"
 
 
@@ -52,11 +62,31 @@ def clean_url(url: str) -> str:
     if not url:
         return ""
     parsed = urllib.parse.urlparse(url)
-    pairs = [(k, v) for k, v in urllib.parse.parse_qsl(parsed.query)
-             if not k.startswith("utm_") and k not in ("ref", "source", "feed")]
+    pairs = [
+        (k, v)
+        for k, v in urllib.parse.parse_qsl(parsed.query)
+        if not k.startswith("utm_") and k not in ("ref", "source", "feed")
+    ]
     path = parsed.path.rstrip("/") or "/"
-    return urllib.parse.urlunparse((parsed.scheme.lower(), parsed.netloc.lower(), path, parsed.params,
-                                    urllib.parse.urlencode(pairs), ""))
+    return urllib.parse.urlunparse(
+        (parsed.scheme.lower(), parsed.netloc.lower(), path, parsed.params, urllib.parse.urlencode(pairs), "")
+    )
+
+
+def title_tokens(title: str) -> set[str]:
+    words = re.findall(r"[a-z0-9]+", title.lower())
+    return {w for w in words if len(w) > 2 and w not in STOPWORDS}
+
+
+def is_similar_title(title_a: str, title_b: str, threshold: float = 0.78) -> bool:
+    """Detect near-duplicate headlines across feeds using Jaccard token overlap."""
+    tokens_a = title_tokens(title_a)
+    tokens_b = title_tokens(title_b)
+    if len(tokens_a) < 3 or len(tokens_b) < 3:
+        return title_a.strip().lower() == title_b.strip().lower()
+    intersection = len(tokens_a & tokens_b)
+    union = len(tokens_a | tokens_b)
+    return (intersection / union) >= threshold if union else False
 
 
 def load_history() -> dict:
@@ -85,7 +115,7 @@ def parse_publication_date(value: str) -> datetime | None:
         except (AttributeError, ValueError):
             date = None
     if date is None:
-        for fmt in ("%B %d, %Y", "%b %d, %Y"):
+        for fmt in ("%B %d, %Y", "%b %d, %Y", "%Y-%m-%d"):
             try:
                 date = datetime.strptime(value.strip(), fmt).replace(tzinfo=timezone.utc)
                 break
@@ -103,6 +133,7 @@ def recent_date(value: str, days: int = 7) -> bool:
     age = datetime.now(timezone.utc) - published
     return timedelta(0) <= age <= timedelta(days=days)
 
+
 def verify_live_url(url: str, timeout: int = 8) -> bool:
     """Require an accessible official HTTPS page; reachability is not fact-checking."""
     if not is_official(url):
@@ -115,9 +146,9 @@ def verify_live_url(url: str, timeout: int = 8) -> bool:
         return False
 
 
-
 class _AnthropicNewsParser(HTMLParser):
     """Parse dated visible links from the official newsroom listing."""
+
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.items, self.current, self.stack = [], None, []
@@ -126,8 +157,12 @@ class _AnthropicNewsParser(HTMLParser):
         attrs = dict(attrs)
         if tag == "a" and attrs.get("href", "").startswith("/"):
             self._finish()
-            self.current = {"url": urllib.parse.urljoin("https://www.anthropic.com", attrs["href"]),
-                            "title": "", "summary": "", "published": ""}
+            self.current = {
+                "url": urllib.parse.urljoin("https://www.anthropic.com", attrs["href"]),
+                "title": "",
+                "summary": "",
+                "published": "",
+            }
         if self.current is None:
             return
         self.stack.append(tag)
@@ -180,7 +215,11 @@ def fetch_feed_data(feed: dict) -> list[dict]:
             entries = parser.items
         else:
             root = ET.fromstring(content)
-            ns = {"atom": "http://www.w3.org/2005/Atom", "dc": "http://purl.org/dc/elements/1.1/", "content": "http://purl.org/rss/1.0/modules/content/"}
+            ns = {
+                "atom": "http://www.w3.org/2005/Atom",
+                "dc": "http://purl.org/dc/elements/1.1/",
+                "content": "http://purl.org/rss/1.0/modules/content/",
+            }
             raw_entries = root.findall(".//item") if feed["type"] == "rss" else root.findall(".//atom:entry", ns)
             entries = []
             for entry in raw_entries:
@@ -190,51 +229,88 @@ def fetch_feed_data(feed: dict) -> list[dict]:
                         if elem is not None and elem.text:
                             return elem.text.strip()
                     return ""
+
                 link = entry.find("link", ns)
+                if link is None:
+                    link = entry.find("atom:link", ns)
                 url = (link.get("href") or link.text or "").strip() if link is not None else ""
                 cat = entry.find("category")
-                category = "AI Research" if feed["name"] == "OpenAI News" and cat is not None and (cat.text or "").lower() == "research" else feed["category"]
-                entries.append({"title": text("title"), "summary": text("description", "summary", "content:encoded"),
-                                "url": url, "published": text("pubDate", "published", "updated", "dc:date"),
-                                "category": category})
+                category = (
+                    "AI Research"
+                    if feed["name"] == "OpenAI News" and cat is not None and (cat.text or "").lower() == "research"
+                    else feed["category"]
+                )
+                entries.append({
+                    "title": text("title", "atom:title"),
+                    "summary": text("description", "summary", "atom:summary", "content:encoded"),
+                    "url": url,
+                    "published": text("pubDate", "published", "updated", "atom:published", "atom:updated", "dc:date"),
+                    "category": category,
+                })
         items = []
+        base_score = feed.get("score", 40)
         for entry in entries:
             title, summary = clean_html(entry.get("title", "")), clean_html(entry.get("summary", ""))
             url = clean_url(entry.get("url", ""))
             if title and summary and url:
-                items.append({"title": title, "url": url, "summary": source_excerpt(summary),
-                              "source_name": feed["name"], "default_category": entry.get("category", feed["category"]),
-                              "published": entry.get("published", ""),
-                              "score": 60 if feed["name"] == "Anthropic Newsroom" else 55 if feed["name"] == "OpenAI News" else 40,
-                              "is_primary_source": True})
+                items.append({
+                    "title": title,
+                    "url": url,
+                    "summary": source_excerpt(summary),
+                    "source_name": feed["name"],
+                    "default_category": entry.get("category", feed["category"]),
+                    "published": entry.get("published", ""),
+                    "score": base_score,
+                    "is_primary_source": True,
+                })
         return items
     except Exception as exc:
         print(f"ERROR: Feed fetch failed: {feed['name']} ({feed['url']}): {exc}")
         return []
 
-def _published_source_urls() -> set[str]:
-    urls = set()
+
+def _published_metadata() -> tuple[set[str], list[str]]:
+    urls: set[str] = set()
+    titles: list[str] = []
     news_dir = Path(__file__).resolve().parent.parent / "src" / "content" / "news"
     if not news_dir.exists():
-        return urls
+        return urls, titles
     for article in news_dir.glob("*.md"):
         try:
             content = article.read_text(encoding="utf-8")
-            match = re.search(r'^sourceUrl:\s*["\']?([^"\'\n]+)', content, re.M)
-            if match:
-                urls.add(clean_url(match.group(1).strip()))
+            url_match = re.search(r'^sourceUrl:\s*["\']?([^"\'\n]+)', content, re.M)
+            if url_match:
+                urls.add(clean_url(url_match.group(1).strip()))
+            title_match = re.search(r'^title:\s*["\']?(.*?)["\']?\s*$', content, re.M)
+            if title_match:
+                titles.append(title_match.group(1).strip().strip('"'))
         except OSError as exc:
             print(f"WARNING: Could not inspect {article.name}: {exc}")
-    return urls
+    return urls, titles
 
 
 def collect_candidate_news(max_items: int = 5) -> list[dict]:
-    """Select recent, sourced stories from official feeds and community discovery."""
-    seen_urls = {clean_url(url) for url in load_history().get("seen_urls", [])}
-    seen_urls.update(_published_source_urls())
-    unique = {}
-    sources = [item for feed in FEEDS for item in fetch_feed_data(feed)]
-    sources.extend(discover_primary_candidates())
+    """Select recent, sourced, deduplicated stories from official feeds and discovery."""
+    history = load_history()
+    seen_urls = {clean_url(url) for url in history.get("seen_urls", [])}
+    published_urls, existing_titles = _published_metadata()
+    seen_urls.update(published_urls)
+    for pub in history.get("published_articles", []):
+        if pub.get("title"):
+            existing_titles.append(pub["title"])
+
+    sources: list[dict] = []
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        feed_futures = [pool.submit(fetch_feed_data, feed) for feed in FEEDS]
+        discovery_future = pool.submit(discover_primary_candidates)
+        for fut in as_completed(feed_futures):
+            sources.extend(fut.result() or [])
+        try:
+            sources.extend(discovery_future.result() or [])
+        except Exception as exc:
+            print(f"Discovery pool error: {exc}")
+
+    unique: dict[str, dict] = {}
     for item in sources:
         url = clean_url(item.get("url", ""))
         title = item.get("title", "").strip()
@@ -245,16 +321,46 @@ def collect_candidate_news(max_items: int = 5) -> list[dict]:
             continue
         if RUMOR_RE.search(title) or RUMOR_RE.search(summary):
             continue
+        if any(is_similar_title(title, prev) for prev in existing_titles):
+            continue
         item.update(url=url, title=title, summary=summary)
         if url not in unique or item["score"] > unique[url]["score"]:
             unique[url] = item
-    ranked = sorted(unique.values(), key=lambda story: (story["score"], parse_publication_date(story["published"])), reverse=True)
-    eligible = []
-    for item in ranked:
-        if verify_live_url(item["url"]):
-            eligible.append(item)
-            if len(eligible) >= max_items:
-                break
+
+    # Deduplicate similar titles among new candidates (keeping highest-scored)
+    ranked = sorted(
+        unique.values(),
+        key=lambda story: (story["score"], parse_publication_date(story["published"])),
+        reverse=True,
+    )
+    deduped: list[dict] = []
+    for candidate in ranked:
+        if any(is_similar_title(candidate["title"], chosen["title"]) for chosen in deduped):
+            continue
+        deduped.append(candidate)
+
+    eligible: list[dict] = []
+    # Check reachability & enrich short excerpts in parallel for top candidates
+    probe_pool = deduped[: max(max_items * 4, 12)]
+    live_flags: dict[str, bool] = {}
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futs = {pool.submit(verify_live_url, item["url"]): item["url"] for item in probe_pool}
+        for fut in as_completed(futs):
+            live_flags[futs[fut]] = bool(fut.result())
+
+    for item in probe_pool:
+        if not live_flags.get(item["url"]):
+            continue
+        # Enrich stub RSS summaries (e.g. 2-word NVIDIA titles) directly from the official page
+        if len(item["summary"]) < 80:
+            better_excerpt = fetch_page_excerpt(item["url"])
+            if len(better_excerpt) > len(item["summary"]):
+                item["summary"] = source_excerpt(better_excerpt)
+        if len(item["summary"]) < 40:
+            continue
+        eligible.append(item)
+        if len(eligible) >= max_items:
+            break
     return eligible
 
 

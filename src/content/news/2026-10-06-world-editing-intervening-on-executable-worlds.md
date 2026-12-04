@@ -3,13 +3,16 @@ title: "World Editing: Intervening on Executable Worlds at Increasing Depth"
 description: "Interactive world models are increasingly capable of generating environments and acting within them, yet deliberately editing an existing executable world remains underexplored."
 pubDate: 2026-10-05
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.02331"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Interactive world models are increasingly capable of generating environments and acting within them, yet deliberately editing an existing executable world remains underexplored."
+  - "We formulate world editing as intervening on an existing world while preserving properties that should remain unchanged, and introduce intervention depth as an axis describing how strongly an edit couples world entities, dynamics, and systems."
+  - "We instantiate this capability through industry-grade game modding and introduce IGMWorld, together with IGMBench, a benchmark of 110 tasks and over 1.1K executable state and behavioral criteria across Minecraft and Terraria."
 ---
 
 ### Source-attributed summary

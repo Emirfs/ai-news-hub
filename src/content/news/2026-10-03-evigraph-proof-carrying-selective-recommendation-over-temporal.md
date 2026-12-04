@@ -3,13 +3,16 @@ title: "EviGraph: Proof-Carrying Selective Recommendation over Temporal Public-S
 description: "Public-service recommendations require evidence that matches the requested service, scope, and date."
 pubDate: 2026-10-02
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.00212"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Public-service recommendations require evidence that matches the requested service, scope, and date."
+  - "Yet treating every missing detail as decisive can withhold useful recommendations."
+  - "We introduce EviGraph, which distinguishes critical decision requirements from information that can remain unresolved."
 ---
 
 ### Source-attributed summary

@@ -3,13 +3,16 @@ title: "Challenge-Aware Knowledge Recruitment with Meta-Agent Supervision for Me
 description: "Large language models perform strongly on standard medical QA but degrade on harder reasoning tasks, where multi-agent debate often fails to beat strong single-model prompting."
 pubDate: 2026-11-05
 category: "AI Research"
-tags: []
+tags: ["Agents", "Reasoning", "AI for Science"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.05393"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Large language models perform strongly on standard medical QA but degrade on harder reasoning tasks, where multi-agent debate often fails to beat strong single-model prompting."
+  - "We argue that a key limitation is that existing systems select experts and retrieve knowledge from the question alone, rather than from gaps that emerge during reasoning."
+  - "We propose challenge-aware adaptive recruitment: an external CHALLENGER inspects the evolving reasoning trace and identifies specific factual or expertise gaps."
 ---
 
 ### Source-attributed summary

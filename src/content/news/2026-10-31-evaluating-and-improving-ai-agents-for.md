@@ -3,13 +3,16 @@ title: "Evaluating and improving AI agents for sequencing protocol understanding
 description: "Existing scientific-agent benchmarks rarely evaluate whether agents can reconstruct the exact molecular structures and generation workflows specified by sequencing protocols, a capability critical for analyzing customized sequencing assays."
 pubDate: 2026-10-31
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.37851"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Existing scientific-agent benchmarks rarely evaluate whether agents can reconstruct the exact molecular structures and generation workflows specified by sequencing protocols, a capability critical for analyzing customized sequencing assays."
+  - "We introduce LibStructBench, a document-grounded benchmark for reconstructing sequencing-library structures and molecular workflows."
+  - "Our experiments show that frontier agents often produce approximately correct reconstructions but remain unreliable at exact reconstruction, particularly in molecular-state representation and workflow connectivity."
 ---
 
 ### Source-attributed summary

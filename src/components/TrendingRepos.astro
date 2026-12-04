@@ -9,7 +9,8 @@ interface Repo {
   description: string;
   language: string;
   tag: string;
-  owner_avatar?: string;
+  stars_delta?: number;
+  pushed_at?: string;
 }
 
 const repos: Repo[] = reposData as Repo[];
@@ -26,14 +27,14 @@ function formatNumber(num: number): string {
   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
     <div>
       <div class="flex items-center gap-2 text-xs font-mono font-bold text-[var(--accent-editorial)] uppercase tracking-wider mb-1">
-        <span>⚡</span> Open-Source Radar
+        <span>⚡</span> <span data-i18n="openSourceRadar">Open-Source Radar</span>
       </div>
-      <h2 class="text-2xl font-bold font-newspaper text-[var(--text-headline)]">
+      <h2 class="text-2xl font-bold font-newspaper text-[var(--text-headline)]" data-i18n="trendingReposTitle">
         Trending & Novel AI Repositories
       </h2>
     </div>
-    <div class="text-xs font-mono text-[var(--text-muted)]">
-      Curated directly from GitHub telemetry • Updated hourly
+    <div class="text-xs font-mono text-[var(--text-muted)]" data-i18n="trendingReposSub">
+      Curated directly from GitHub telemetry • Updated regularly
     </div>
   </div>
 
@@ -48,12 +49,19 @@ function formatNumber(num: number): string {
         <div>
           <!-- Tag & Stars -->
           <div class="flex items-center justify-between gap-2 mb-2 text-xs font-mono">
-            <span class="px-2 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] text-[10px] font-semibold">
+            <span class="px-2 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] text-[10px] font-semibold truncate">
               {repo.tag}
             </span>
-            <span class="text-[var(--accent-secondary)] font-bold flex items-center gap-1">
-              ★ {formatNumber(repo.stars)}
-            </span>
+            <div class="flex items-center gap-1.5 shrink-0">
+              {typeof repo.stars_delta === 'number' && repo.stars_delta > 0 && (
+                <span class="px-1.5 py-0.5 rounded bg-emerald-500/10 text-emerald-700 dark:text-emerald-400 text-[10px] font-bold">
+                  +{formatNumber(repo.stars_delta)}
+                </span>
+              )}
+              <span class="text-[var(--accent-secondary)] font-bold flex items-center gap-0.5">
+                ★ {formatNumber(repo.stars)}
+              </span>
+            </div>
           </div>
 
           <!-- Repo Name -->

@@ -3,13 +3,16 @@ title: "VEPA: Verified Evolving Formal Policy for Lifelong LLM Agent Guardrails"
 description: "LLM agents increasingly operate over sensitive resources, such as private documents and mutable system states, which can create serious safety and security risks."
 pubDate: 2026-10-13
 category: "AI Research"
-tags: []
+tags: ["Agents", "AI Safety", "Systems"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.12813"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "LLM agents increasingly operate over sensitive resources, such as private documents and mutable system states, which can create serious safety and security risks."
+  - "Runtime guardrails should therefore make inspectable, reproducible, and deterministic allow or refuse decisions before potentially irreversible agent actions are executed."
+  - "However, safety and security requirements are rarely complete before deployment, so guardrails need to keep adapting as new risks emerge."
 ---
 
 ### Source-attributed summary

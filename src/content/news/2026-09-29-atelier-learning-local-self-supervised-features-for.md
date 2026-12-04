@@ -3,13 +3,16 @@ title: "Atelier: Learning Local Self-Supervised Features for CryoEM Volumes via 
 description: "CryoEM map interpretation requires features that are spatially localized, consistent across samples, and informative across spatial scales."
 pubDate: 2026-09-29
 category: "AI Research"
-tags: []
+tags: ["AI for Science"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2609.30569"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "CryoEM map interpretation requires features that are spatially localized, consistent across samples, and informative across spatial scales."
+  - "Most deep learning methods for map annotation extract features from fixed voxel grids."
+  - "However, implicit neural representations (INRs) are able to model volumetric data as scale-agnostic, coordinate-conditioned functions."
 ---
 
 ### Source-attributed summary

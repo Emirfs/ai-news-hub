@@ -3,13 +3,16 @@ title: "Back Up Before You Regret: Measuring Backup Awareness and Automating Bac
 description: "Coding agents now complete tasks autonomously, modifying real-world state such as artifacts, software environments, and configurations along the way."
 pubDate: 2026-10-23
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.28934"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Coding agents now complete tasks autonomously, modifying real-world state such as artifacts, software environments, and configurations along the way."
+  - "Yet they show limited backup awareness: recognizing that an action will modify state that may later be needed, and preserving it beforehand."
+  - "To evaluate backup awareness, we introduce RegretBench, a benchmark of 205 executable tasks grounded in regret moments reported on platforms such as X.com, GitHub, and Stack Overflow, where users explicitly regretted not preserving state they later needed."
 ---
 
 ### Source-attributed summary

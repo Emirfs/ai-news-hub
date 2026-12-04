@@ -1,5 +1,5 @@
 ---
-import { getPath } from '../utils/url';
+import { getPath, slugifyTerm } from '../utils/url';
 
 interface Props {
   title: string;
@@ -9,6 +9,8 @@ interface Props {
   category: string;
   sourceName?: string;
   keyTakeaways?: string[];
+  tags?: string[];
+  hidden?: boolean;
 }
 
 const {
@@ -19,32 +21,51 @@ const {
   category,
   sourceName,
   keyTakeaways = [],
+  tags = [],
+  hidden = false,
 } = Astro.props;
 
 const formattedDate = new Intl.DateTimeFormat('en-US', {
   month: 'short',
   day: 'numeric',
-  year: 'numeric'
+  year: 'numeric',
 }).format(pubDate);
 
 const articleUrl = getPath(`/news/${slug}/`);
+const sourceArchiveUrl = sourceName ? getPath(`/sources/${slugifyTerm(sourceName)}/`) : '';
 ---
 
-<article class="py-6 border-b border-[var(--border-subtle)] group flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 transition-colors hover:bg-[var(--bg-card)] px-3 -mx-3 rounded-lg" data-news-id={slug}>
+<article
+  class:list={[
+    'wire-item py-6 border-b border-[var(--border-subtle)] group flex flex-col md:flex-row md:items-baseline md:justify-between gap-4 transition-colors hover:bg-[var(--bg-card)] px-3 -mx-3 rounded-lg',
+    hidden && 'hidden',
+  ]}
+  data-news-id={slug}
+  data-wire-category={category}
+  data-wire-source={sourceName || ''}
+  data-wire-date={pubDate.toISOString()}
+>
   <div class="space-y-2 flex-grow max-w-3xl">
     <!-- Meta row -->
     <div class="flex flex-wrap items-center gap-2.5 text-xs font-mono">
-      <span class="px-2 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] text-[10px] uppercase font-bold tracking-wider">
+      <a
+        href={getPath(`/categories/${encodeURIComponent(category)}/`)}
+        class="px-2 py-0.5 rounded border border-[var(--border-strong)] bg-[var(--badge-bg)] text-[var(--badge-text)] hover:border-[var(--accent-editorial)] text-[10px] uppercase font-bold tracking-wider transition-colors"
+        data-category={category}
+      >
         {category}
-      </span>
-      <time datetime={pubDate.toISOString()} class="text-[var(--text-muted)]">
+      </a>
+      <time datetime={pubDate.toISOString()} data-date={pubDate.toISOString()} data-date-style="medium" class="text-[var(--text-muted)]">
         {formattedDate}
       </time>
       {sourceName && (
         <>
           <span class="text-[var(--border-strong)]">•</span>
           <span class="text-[var(--text-muted)]">
-            Original source: <span class="text-[var(--text-headline)]">{sourceName}</span>
+            <span data-i18n="originalSourceLabel">Original source:</span>{' '}
+            <a href={sourceArchiveUrl} class="text-[var(--text-headline)] hover:text-[var(--accent-editorial)] transition-colors">
+              {sourceName}
+            </a>
           </span>
         </>
       )}
@@ -52,7 +73,7 @@ const articleUrl = getPath(`/news/${slug}/`);
 
     <!-- Title -->
     <h3 class="text-xl sm:text-2xl font-bold text-[var(--text-headline)] group-hover:text-[var(--accent-editorial)] transition-colors leading-snug font-newspaper">
-      <a href={articleUrl} class="focus:outline-none" data-news-title>
+      <a href={articleUrl} class="focus:outline-none wire-article-link" data-news-title>
         {title}
       </a>
     </h3>
@@ -65,19 +86,42 @@ const articleUrl = getPath(`/news/${slug}/`);
     <!-- Key Takeaway preview if present -->
     {keyTakeaways.length > 0 && (
       <div class="pt-1 text-xs text-[var(--text-muted)] flex items-start gap-1.5 font-mono">
-        <span class="text-[var(--accent-editorial)] font-bold">Reported takeaway:</span>
-        <span class="text-[var(--text-body)]" data-news-takeaway>{keyTakeaways[0]}</span>
+        <span class="text-[var(--accent-editorial)] font-bold shrink-0" data-i18n="reportedTakeawayLabel">Reported takeaway:</span>
+        <span class="text-[var(--text-body)]" data-news-takeaway="0">{keyTakeaways[0]}</span>
+      </div>
+    )}
+
+    {tags.length > 0 && (
+      <div class="pt-1 flex flex-wrap items-center gap-1.5">
+        {tags.slice(0, 4).map((tag) => (
+          <a
+            href={getPath(`/tags/${slugifyTerm(tag)}/`)}
+            class="px-2 py-0.5 rounded bg-[var(--bg-surface)] border border-[var(--border-subtle)] hover:border-[var(--accent-editorial)] text-[11px] font-mono text-[var(--text-muted)] hover:text-[var(--accent-editorial)] transition-colors"
+          >
+            #{tag}
+          </a>
+        ))}
       </div>
     )}
   </div>
 
-  <!-- Read Action Link -->
-  <div class="shrink-0 self-start md:self-center pt-2 md:pt-0">
+  <!-- Actions -->
+  <div class="shrink-0 self-start md:self-center pt-2 md:pt-0 flex items-center gap-2">
+    <button
+      type="button"
+      class="bookmark-btn inline-flex items-center gap-1 text-xs font-mono text-[var(--text-muted)] hover:text-[var(--accent-editorial)] transition-colors py-1 px-2 rounded border border-[var(--border-subtle)] hover:border-[var(--accent-editorial)] bg-[var(--bg-surface)] cursor-pointer"
+      data-bookmark-slug={slug}
+      aria-pressed="false"
+      title="Save for later"
+    >
+      <span class="bookmark-icon">☆</span>
+      <span class="bookmark-label" data-i18n="saveAction">Save</span>
+    </button>
     <a
       href={articleUrl}
       class="inline-flex items-center gap-1.5 text-xs font-mono text-[var(--text-muted)] group-hover:text-[var(--accent-editorial)] transition-colors uppercase tracking-wider font-semibold py-1 px-2.5 rounded border border-[var(--border-subtle)] group-hover:border-[var(--accent-editorial)] bg-[var(--bg-surface)]"
     >
-      <span>Read</span>
+      <span data-i18n="readAction">Read</span>
       <span class="text-[var(--accent-editorial)] group-hover:translate-x-0.5 transition-transform">→</span>
     </a>
   </div>

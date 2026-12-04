@@ -3,13 +3,16 @@ title: "SynthCorp: A Platform for Creating Benchmarks for Data Agents"
 description: "Current benchmarks for LLM-driven data agents saturate quickly and cannot target specific capabilities."
 pubDate: 2026-11-14
 category: "AI Research"
-tags: []
+tags: ["Agents"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2611.14765"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Current benchmarks for LLM-driven data agents saturate quickly and cannot target specific capabilities."
+  - "We present SynthCorp, a platform that creates customizable data estates and benchmarks by simulating how business events produce and modify corporate data over time."
+  - "Each data estate combines relational databases, a document store, and a data catalog, paired with evaluation tasks and executable gold programs."
 ---
 
 ### Source-attributed summary

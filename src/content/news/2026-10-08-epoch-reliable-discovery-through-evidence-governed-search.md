@@ -3,13 +3,16 @@ title: "EPOCH: Reliable Discovery through Evidence-Governed Search"
 description: "AI research agents are increasingly used to search over programs, mathematical constructions, and proofs."
 pubDate: 2026-10-08
 category: "AI Research"
-tags: []
+tags: ["Agents", "Benchmarks"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.06986"
 sourceName: "arXiv (cs.AI)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "AI research agents are increasingly used to search over programs, mathematical constructions, and proofs."
+  - "However, existing systems typically optimize evaluator feedback without adequately governing how that feedback is interpreted, challenged, and reused."
+  - "As a result, promising but fragile candidates can be promoted as discoveries, while benchmark improvements, finite certificates, and theorem-level claims are too easily conflated."
 ---
 
 ### Source-attributed summary

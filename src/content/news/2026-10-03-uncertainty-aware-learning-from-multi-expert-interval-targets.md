@@ -3,13 +3,16 @@ title: "Uncertainty-Aware Learning from Multi-Expert Interval Targets"
 description: "Many machine learning (ML) applications rely on expert labels, and qualified experts may provide different but plausible interpretations of the same observation."
 pubDate: 2026-10-03
 category: "AI Research"
-tags: []
+tags: ["AI Research"]
 author: "Neural Pulse AI"
 sourceUrl: "https://arxiv.org/abs/2610.00102"
 sourceName: "arXiv (cs.LG)"
 isWeeklyDigest: false
 sourcePolicy: primary
-keyTakeaways: []
+keyTakeaways:
+  - "Many machine learning (ML) applications rely on expert labels, and qualified experts may provide different but plausible interpretations of the same observation."
+  - "Such variation across expert labels may reflect genuine disagreement or ambiguity rather than annotation error."
+  - "When individual experts additionally report intervals rather than exact values, the supervision contains two distinct sources of label uncertainty: within-label imprecision and between-expert variation."
 ---
 
 ### Source-attributed summary
