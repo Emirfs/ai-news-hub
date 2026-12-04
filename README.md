@@ -1,21 +1,82 @@
-# ⚡ Neural Pulse — Autonomous AI & Tech News
+<div align="center">
 
-**Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+<a href="https://emirfs.github.io/ai-news-hub/"><img src="public/og-image.svg" alt="Neural Pulse — Autonomous AI Newsroom & MCP Server" width="100%" /></a>
+
+# ⚡ Neural Pulse — Autonomous AI Newsroom & MCP Server
+
+**Zero-cost, source-linked AI newsroom, open-source repo radar, static JSON API, and MCP server — running 100% on GitHub Actions & Astro.**
+
+[![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
+[![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
+[![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-392-111827?style=for-the-badge)](ARCHIVE.md)
+[![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
+[![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
+[![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
+
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (392)](ARCHIVE.md)
+
+**Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
+
+</div>
 
 ---
 
-## 🇬🇧 English
+## ✨ Why Neural Pulse?
 
-> **What Neural Pulse Does:** Scheduled automation discovers AI news from official sources and publishes source-attributed excerpts.
-> Publication dates appear on each story. Source availability is not independent fact-checking.
-> **Latest story date:** `2026-12-03` | **Total indexed stories:** `392` ([Full Archive](ARCHIVE.md))
+- **26 Official Primary Feeds + Community Discovery** — Monitors Anthropic (`/news`, `/research`, `/engineering`), OpenAI, Google DeepMind & Research, Apple ML, Microsoft Research, Meta AI, AWS ML, NVIDIA, Qwen, Hugging Face, Ollama, Together AI, PyTorch, GitHub, Cloudflare, MIT, Stanford SAIL, Berkeley BAIR, arXiv (`cs.AI`, `cs.LG`, `cs.CL`, `cs.RO`), plus Hacker News, Reddit & X/Twitter.
+- **Zero Server Cost (`$0/month`)** — Pure Python stdlib pipeline on GitHub Actions + static Astro site on GitHub Pages.
+- **Built-in MCP Server & Static JSON API** — Query latest AI news, weekly digests, and trending GitHub repos directly inside Claude Desktop, Cursor, Windsurf, or any AI agent.
+- **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
+- **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-**Publication Outlets & APIs:**
-- 🌐 [Live Web Publication (White Mode & Dark Mode)](https://emirfs.github.io/ai-news-hub/)
-- 📡 [RSS 2.0 Syndication Feed](https://emirfs.github.io/ai-news-hub/rss.xml)
-- 🔌 [Static JSON API (`news.json`)](https://emirfs.github.io/ai-news-hub/api/news.json) · [Repos API (`repos.json`)](https://emirfs.github.io/ai-news-hub/api/repos.json)
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-03` · Source availability does not constitute independent fact-checking.
 
-### 🔥 Trending & Novel Open-Source AI Repositories
+---
+
+## 🤖 Connect via MCP (Claude, Cursor, Windsurf)
+
+Use Neural Pulse as a live AI news & open-source repo tool directly in your coding agent (zero third-party Python dependencies):
+
+```json
+{
+  "mcpServers": {
+    "neural-pulse-news": {
+      "command": "python",
+      "args": ["-m", "pipeline.news_mcp"]
+    }
+  }
+}
+```
+
+**Available MCP tools:** `latest_news` (with `query` & `category` filters) · `get_weekly_digests` · `get_trending_repos` (`trending` / `emerging`).
+
+### 🔌 Static JSON & RSS Endpoints
+
+```bash
+# Latest AI dispatches (JSON)
+curl -s https://emirfs.github.io/ai-news-hub/api/news.json | jq '.articles[:3]'
+
+# Trending & emerging AI repositories (JSON)
+curl -s https://emirfs.github.io/ai-news-hub/api/repos.json | jq '.trending[:5]'
+```
+
+---
+
+## 🏗️ Architecture
+
+```mermaid
+flowchart LR
+    A["26 Official Feeds<br/>Anthropic, OpenAI, DeepMind,<br/>Apple, AWS, NVIDIA, arXiv…"] --> C["Deduplicate & Enrich<br/>URL + Fuzzy Title + Page Excerpt"]
+    B["Social Discovery<br/>Hacker News, Reddit, X/Twitter,<br/>HF Daily Papers"] --> C
+    C --> D["Grounded Summary & Tags<br/>Optional Gemini Flash JSON"]
+    D --> E["Markdown Content +<br/>Discord / Telegram Broadcast"]
+    E --> F["Astro Static Build<br/>Site + RSS + JSON API + MCP"]
+```
+
+---
+
+## 🔥 Trending & Novel Open-Source AI Repositories
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -26,9 +87,9 @@
 | [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 216.1k` | `—` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 204.2k` | `—` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
 
-### 🚀 Emerging AI & Community Launchpad (<500 Stars)
+## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
-> 💡 **Submit your independent AI project:** [Open a submission issue on GitHub](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F).
+> 💡 **Building an indie AI tool?** [Submit your repository via GitHub Issue](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) to get featured.
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -39,7 +100,18 @@
 | [HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core) | `★ 176` | `2026-12-03` | Local AI | `JavaScript` | The open framework AI agents use to share knowledge with one another. Pack knowledge ... |
 | [basetenlabs/baseten-switch](https://github.com/basetenlabs/baseten-switch) | `★ 103` | `2026-12-03` | Local AI | `Go` | Local macOS app and gateway for routing AI coding harnesses through Baseten |
 
-### 📰 Latest 20 Source-linked AI Stories
+<details>
+<summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
+
+```markdown
+[![Featured on Neural Pulse](https://img.shields.io/badge/Featured_on-Neural_Pulse-b91c1c?style=flat-square&logo=lightning)](https://emirfs.github.io/ai-news-hub/#indie-launchpad)
+```
+
+</details>
+
+---
+
+## 📰 Latest 20 Source-Linked AI Stories
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -64,17 +136,12 @@
 | `2026-11-26` | AI Research | [Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs](src/content/news/2026-11-26-beyond-static-charts-benchmarking-interactive-chart-to-code.md) | In recent years, multimodal large language models (MLLMs) have achieved significant progress in chart-to-code gener... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-11-26-beyond-static-charts-benchmarking-interactive-chart-to-code/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.31345) |
 | `2026-11-24` | LLMs & Foundation Models | [GPT-6 models demonstrate intrinsic protein-design capabilities](src/content/news/2026-11-25-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities.md) | GPT-6 models design protein structures and sequences using reasoning and code. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-11-25-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) | [OpenAI News](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) |
 
-> 📚 Looking for older coverage? See all **392** indexed stories in [ARCHIVE.md](ARCHIVE.md).
+> 📚 Looking for older coverage? Browse all **392** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
----
+<details>
+<summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-## 🇹🇷 Türkçe
-
-> **Ne İşe Yarar:** Neural Pulse resmî kaynaklardan yapay zekâ haberlerini düzenli tarar ve kaynak bağlantısıyla yayımlar.
-> Kaynağa ulaşılması, iddiaların bağımsız doğrulandığı anlamına gelmez.
-> **Son haber tarihi:** `2026-12-03` | **Toplam yayımlanan haber:** `392` ([Tam Arşiv](ARCHIVE.md))
-
-### 📰 En Son 20 Haber
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `392` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -99,5 +166,27 @@
 | `2026-11-26` | AI Research | [Beyond Static Charts: Benchmarking Interactive Chart-to-Code Generation for MLLMs](src/content/news/2026-11-26-beyond-static-charts-benchmarking-interactive-chart-to-code.md) | In recent years, multimodal large language models (MLLMs) have achieved significant progress in chart-to-code gener... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-11-26-beyond-static-charts-benchmarking-interactive-chart-to-code/) | [arXiv (cs.AI)](https://arxiv.org/abs/2611.31345) |
 | `2026-11-24` | LLMs & Foundation Models | [GPT-6 models demonstrate intrinsic protein-design capabilities](src/content/news/2026-11-25-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities.md) | GPT-6 models design protein structures and sequences using reasoning and code. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-11-25-gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/) | [OpenAI News](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities) |
 
+</details>
+
 ---
-*Stories link to their original sources; source availability does not constitute independent verification.*
+
+## 🛠️ Self-Host / Fork in 2 Minutes
+
+1. Fork this repository and enable **GitHub Pages** (`Source: GitHub Actions`).
+2. *(Optional)* Add secrets under **Settings → Secrets and variables → Actions**:
+   - `GEMINI_API_KEY` — Grounded JSON summaries, key takeaways, tags & Turkish translations.
+   - `X_BEARER_TOKEN` — Live ingestion from 14 official AI X/Twitter accounts.
+   - `REDDIT_CLIENT_ID` & `REDDIT_CLIENT_SECRET` — Rate-limit-free Reddit OAuth2 discovery (`r/ClaudeAI`, `r/LocalLLaMA`, `r/OpenAI`, `r/MachineLearning`).
+   - `DISCORD_WEBHOOK_URL` / `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID` — Auto-broadcast new dispatches and weekly digests.
+3. Run locally:
+
+```bash
+npm ci && npm run dev
+python -m unittest discover -s tests -v
+```
+
+---
+
+<div align="center">
+<sub>If you find Neural Pulse useful, consider giving the repo a ⭐ — it helps other builders discover the project!</sub>
+</div>
