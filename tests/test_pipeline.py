@@ -8,7 +8,7 @@ from pipeline.generator import create_slug, format_markdown_file, generate_artic
 from pipeline.ingest import FEEDS, _AnthropicNewsParser, clean_url, is_similar_title, parse_publication_date, source_excerpt
 from pipeline.news_mcp import dispatch
 from pipeline.repos import compute_star_delta
-from pipeline.social_discovery import Metadata, is_official
+from pipeline.social_discovery import Metadata, is_official, parse_page_metadata
 from pipeline.weekly_digest import extract_frontmatter
 
 
@@ -57,7 +57,13 @@ class TestIngestHelpers(unittest.TestCase):
 class TestSocialDiscovery(unittest.TestCase):
     def test_is_official_host_and_path_rules(self):
         self.assertTrue(is_official("https://www.anthropic.com/news/post"))
+        self.assertTrue(is_official("https://claude.com/resources/articles/personal-finance"))
+        self.assertTrue(is_official("https://x.com/AnthropicAI/status/1234567890"))
+        self.assertFalse(is_official("https://x.com/randomuser123/status/1234567890"))
+        self.assertTrue(is_official("https://www.reddit.com/r/ClaudeAI/comments/abc123/test_post/"))
+        self.assertFalse(is_official("https://www.reddit.com/r/funny/comments/abc123/meme/"))
         self.assertTrue(is_official("https://huggingface.co/blog/new-model"))
+        self.assertTrue(is_official("https://huggingface.co/Qwen/Qwen4-35B-A3B"))
         self.assertFalse(is_official("https://huggingface.co/models/random"))
         self.assertTrue(is_official("https://arxiv.org/abs/2611.01234"))
         self.assertFalse(is_official("https://arxiv.org/pdf/2611.01234"))
@@ -79,6 +85,20 @@ class TestSocialDiscovery(unittest.TestCase):
             self.assertTrue(feed["url"].startswith("https://"), feed["name"])
             if "arxiv.org" not in feed["url"]:
                 self.assertTrue(is_official(feed["url"]), f"Feed URL not allowlisted: {feed['name']} -> {feed['url']}")
+
+    def test_parse_page_metadata_reads_jsonld_date(self):
+        html = """
+        <html><head>
+          <meta property="og:title" content="Anthropic Engineering Post" />
+          <meta property="og:description" content="How Anthropic builds reliable tool-use agents in production systems." />
+        </head><body>
+          <script type="application/ld+json">{"datePublished":"2026-12-02T00:00:00.000Z"}</script>
+        </body></html>
+        """
+        title, excerpt, published = parse_page_metadata(html)
+        self.assertEqual(title, "Anthropic Engineering Post")
+        self.assertIn("tool-use agents", excerpt)
+        self.assertEqual(published, "2026-12-02T00:00:00.000Z")
 
     def test_metadata_best_excerpt_falls_back_to_paragraphs(self):
         html = """

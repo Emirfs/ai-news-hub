@@ -12,12 +12,19 @@ from email.utils import parsedate_to_datetime
 from html.parser import HTMLParser
 from pathlib import Path
 
-from pipeline.social_discovery import discover_primary_candidates, fetch_page_excerpt, is_official
+from pipeline.social_discovery import (
+    discover_primary_candidates,
+    fetch_page_excerpt,
+    is_official,
+    parse_page_metadata,
+)
 
 HISTORY_FILE = Path(__file__).parent / "history.json"
 FEEDS = [
     # Frontier Model Labs
     {"name": "Anthropic Newsroom", "type": "anthropic_html", "url": "https://www.anthropic.com/news", "category": "LLMs & Foundation Models", "score": 60},
+    {"name": "Anthropic Research", "type": "anthropic_html", "url": "https://www.anthropic.com/research", "category": "AI Research", "score": 58},
+    {"name": "Anthropic Engineering", "type": "anthropic_html", "url": "https://www.anthropic.com/engineering", "category": "LLMs & Foundation Models", "score": 58},
     {"name": "OpenAI News", "type": "rss", "url": "https://openai.com/news/rss.xml", "category": "LLMs & Foundation Models", "score": 58},
     {"name": "Google DeepMind", "type": "rss", "url": "https://blog.google/technology/google-deepmind/rss/", "category": "LLMs & Foundation Models", "score": 56},
     {"name": "Google AI Blog", "type": "rss", "url": "https://blog.google/technology/ai/rss/", "category": "LLMs & Foundation Models", "score": 52},
@@ -221,19 +228,65 @@ class _AnthropicNewsParser(HTMLParser):
         self.current, self.stack = None, []
 
 
+def _fetch_anthropic_listing(listing_url: str, max_pages: int = 12) -> list[dict]:
+    """Extract article URLs from Anthropic /news, /research, or /engineering and read their official metadata."""
+    request = urllib.request.Request(
+        listing_url,
+        headers={"User-Agent": "NeuralPulse/1.1 (+https://github.com/Emirfs/ai-news-hub)"},
+    )
+    with urllib.request.urlopen(request, timeout=20) as response:
+        html_text = response.read().decode("utf-8", errors="replace")
+
+    seen_paths: list[str] = []
+    seen_set: set[str] = set()
+    for match in re.finditer(r'href="(/(?:news|research|engineering)/[a-z0-9][a-z0-9-]{2,})"', html_text):
+        path = match.group(1)
+        if path not in seen_set:
+            seen_set.add(path)
+            seen_paths.append(path)
+
+    parser = _AnthropicNewsParser()
+    parser.feed(html_text)
+    if parser.items:
+        return parser.items
+
+    def _load_one(path: str) -> dict | None:
+        full_url = urllib.parse.urljoin("https://www.anthropic.com", path)
+        try:
+            req = urllib.request.Request(
+                full_url,
+                headers={"User-Agent": "NeuralPulse/1.1 (+https://github.com/Emirfs/ai-news-hub)"},
+            )
+            with urllib.request.urlopen(req, timeout=12) as resp:
+                page_html = resp.read(500_000).decode("utf-8", errors="replace")
+            title, excerpt, published = parse_page_metadata(page_html)
+            if title and excerpt and published:
+                return {"url": full_url, "title": title, "summary": excerpt, "published": published}
+        except Exception:
+            return None
+        return None
+
+    entries: list[dict] = []
+    with ThreadPoolExecutor(max_workers=6) as pool:
+        futs = [pool.submit(_load_one, p) for p in seen_paths[:max_pages]]
+        for fut in as_completed(futs):
+            result = fut.result()
+            if result:
+                entries.append(result)
+    return entries
+
+
 def fetch_feed_data(feed: dict) -> list[dict]:
     try:
-        request = urllib.request.Request(
-            feed["url"],
-            headers={"User-Agent": "NeuralPulse/1.0 (+https://github.com/Emirfs/ai-news-hub)"},
-        )
-        with urllib.request.urlopen(request, timeout=20) as response:
-            content = response.read()
         if feed["type"] == "anthropic_html":
-            parser = _AnthropicNewsParser()
-            parser.feed(content.decode("utf-8", errors="replace"))
-            entries = parser.items
+            entries = _fetch_anthropic_listing(feed["url"])
         else:
+            request = urllib.request.Request(
+                feed["url"],
+                headers={"User-Agent": "NeuralPulse/1.1 (+https://github.com/Emirfs/ai-news-hub)"},
+            )
+            with urllib.request.urlopen(request, timeout=20) as response:
+                content = response.read()
             root = ET.fromstring(content)
             ns = {
                 "atom": "http://www.w3.org/2005/Atom",
@@ -363,8 +416,12 @@ def collect_candidate_news(max_items: int = 5) -> list[dict]:
     # Check reachability & enrich short excerpts in parallel for top candidates
     probe_pool = deduped[: max(max_items * 4, 12)]
     live_flags: dict[str, bool] = {}
+    to_verify = [item for item in probe_pool if not item.get("skip_live_check")]
+    for item in probe_pool:
+        if item.get("skip_live_check"):
+            live_flags[item["url"]] = True
     with ThreadPoolExecutor(max_workers=10) as pool:
-        futs = {pool.submit(verify_live_url, item["url"]): item["url"] for item in probe_pool}
+        futs = {pool.submit(verify_live_url, item["url"]): item["url"] for item in to_verify}
         for fut in as_completed(futs):
             live_flags[futs[fut]] = bool(fut.result())
 
