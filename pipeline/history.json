@@ -378,6 +378,7 @@
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/intuit",
+    "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/business/customer-stories/netomi-2026",
     "https://openai.com/business/customer-stories/pillsbury",
     "https://openai.com/business/customer-stories/revolut",
@@ -420,6 +421,7 @@
     "https://twitter.com/ylecun/status/1793326904692428907",
     "https://www.anthropic.com/claude-haiku-5-5",
     "https://www.anthropic.com/claude-sonnet-5-5",
+    "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
@@ -2598,6 +2600,16 @@
       "slug": "2026-12-05-how-godaddy-brings-openai-daybreak-into",
       "date": "2026-12-02",
       "title": "How GoDaddy brings OpenAI Daybreak into everyday security work"
+    },
+    {
+      "slug": "2026-12-05-joint-statement-from-anthropic-and-openai",
+      "date": "2026-12-05",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+    },
+    {
+      "slug": "2026-12-05-momentic-builds-software-tests-that-adapt",
+      "date": "2026-12-02",
+      "title": "Momentic builds software tests that adapt as products change"
     }
   ]
 }
