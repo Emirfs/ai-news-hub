@@ -375,6 +375,7 @@
     "https://news.ycombinator.com/item?id=48473166",
     "https://news.ycombinator.com/item?id=49624603",
     "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/intuit",
     "https://openai.com/business/customer-stories/netomi-2026",
@@ -391,6 +392,7 @@
     "https://openai.com/index/combatting-adversarial-distillation",
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+    "https://openai.com/index/expanding-our-salesforce-partnership",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
     "https://openai.com/index/introducing-chatgpt-for-sales",
@@ -2586,6 +2588,16 @@
       "slug": "2026-12-05-looking-back-on-the-2026-midterms",
       "date": "2026-12-03",
       "title": "Looking back on the 2026 midterms"
+    },
+    {
+      "slug": "2026-12-05-openai-and-salesforce-expand-partnership-to",
+      "date": "2026-12-02",
+      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+    },
+    {
+      "slug": "2026-12-05-how-godaddy-brings-openai-daybreak-into",
+      "date": "2026-12-02",
+      "title": "How GoDaddy brings OpenAI Daybreak into everyday security work"
     }
   ]
 }
