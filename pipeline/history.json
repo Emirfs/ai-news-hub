@@ -286,6 +286,8 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
     "https://blogs.nvidia.com/blog/20-years-cuda",
     "https://blogs.nvidia.com/blog/ai-breast-cancer-startups",
     "https://blogs.nvidia.com/blog/ai-day-seoul-wrapup",
@@ -2622,6 +2624,16 @@
       "slug": "2026-12-06-the-latest-ai-news-we-announced",
       "date": "2026-12-03",
       "title": "The latest AI news we announced in November 2026"
+    },
+    {
+      "slug": "2026-12-06-how-agents-are-reshaping-software-engineering",
+      "date": "2026-11-30",
+      "title": "How agents are reshaping software engineering"
+    },
+    {
+      "slug": "2026-12-06-introducing-mid-conversation-instructions-in-the-gemini",
+      "date": "2026-12-03",
+      "title": "Introducing mid-conversation instructions in the Gemini API"
     }
   ]
 }
