@@ -1,9 +1,10 @@
 # 📚 Neural Pulse — Complete News Archive
 
-> **Total indexed stories:** `408` | **Latest story date:** `2026-12-05` | [Back to README](README.md)
+> **Total indexed stories:** `409` | **Latest story date:** `2026-12-06` | [Back to README](README.md)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-06` | Weekly Digest | 📋 **[Digest]** [Weekly AI Briefing (Week 48): 24 source-linked stories](src/content/news/2026-12-06-weekly-ai-briefing-w48.md) | A categorized digest of 24 AI developments across 3 domains, linked to primary sources. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-06-weekly-ai-briefing-w48/) | Neural Pulse |
 | `2026-12-05` | LLMs & Foundation Models | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](src/content/news/2026-12-05-joint-statement-from-anthropic-and-openai.md) | Anthropic and OpenAI issued a joint statement regarding recent advances in cryptography. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-05-joint-statement-from-anthropic-and-openai/) | [Anthropic Newsroom](https://www.anthropic.com/news/joint-statement-cryptography) |
 | `2026-12-04` | LLMs & Foundation Models | [Sierra completes 3 months of work in 2 days with Codex](src/content/news/2026-12-04-sierra-completes-3-months-of-work.md) | Sierra utilized Codex to build and scale an internal AI platform. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-sierra-completes-3-months-of-work/) | [OpenAI News](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | `2026-12-04` | AI Research | [Measuring model capabilities for pacing the frontier](src/content/news/2026-12-04-measuring-model-capabilities-for-pacing-the.md) | Jared Kaplan shares Anthropic's pretraining loss curve. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-measuring-model-capabilities-for-pacing-the/) | [Anthropic Research](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |

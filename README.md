@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-408-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-409-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (408)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (409)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-05` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-06` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -115,6 +115,7 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-06` | Weekly Digest | 📋 **[Digest]** [Weekly AI Briefing (Week 48): 24 source-linked stories](src/content/news/2026-12-06-weekly-ai-briefing-w48.md) | A categorized digest of 24 AI developments across 3 domains, linked to primary sources. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-06-weekly-ai-briefing-w48/) | Neural Pulse |
 | `2026-12-05` | LLMs & Foundation Models | [Joint statement from Anthropic and OpenAI on recent advances in cryptography](src/content/news/2026-12-05-joint-statement-from-anthropic-and-openai.md) | Anthropic and OpenAI issued a joint statement regarding recent advances in cryptography. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-05-joint-statement-from-anthropic-and-openai/) | [Anthropic Newsroom](https://www.anthropic.com/news/joint-statement-cryptography) |
 | `2026-12-04` | LLMs & Foundation Models | [Sierra completes 3 months of work in 2 days with Codex](src/content/news/2026-12-04-sierra-completes-3-months-of-work.md) | Sierra utilized Codex to build and scale an internal AI platform. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-sierra-completes-3-months-of-work/) | [OpenAI News](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | `2026-12-04` | AI Research | [Measuring model capabilities for pacing the frontier](src/content/news/2026-12-04-measuring-model-capabilities-for-pacing-the.md) | Jared Kaplan shares Anthropic's pretraining loss curve. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-measuring-model-capabilities-for-pacing-the/) | [Anthropic Research](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
@@ -134,17 +135,17 @@ flowchart LR
 | `2026-12-02` | LLMs & Foundation Models | [How GoDaddy brings OpenAI Daybreak into everyday security work](src/content/news/2026-12-05-how-godaddy-brings-openai-daybreak-into.md) | GoDaddy is utilizing OpenAI Daybreak to speed up code reviews and vulnerability triage. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-05-how-godaddy-brings-openai-daybreak-into/) | [OpenAI News](https://openai.com/business/customer-stories/godaddy) |
 | `2026-12-02` | LLMs & Foundation Models | [Bringing dots to more people in ChatGPT](src/content/news/2026-12-02-bringing-dots-to-more-people-in.md) | Dots are now available with ChatGPT Plus worldwide. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-02-bringing-dots-to-more-people-in/) | [OpenAI News](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into prod... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
-| `2026-12-01` | Robotics & Hardware | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](src/content/news/2026-12-01-nvidia-and-aws-bring-vera-rubin.md) | Amazon EC2 P7 UltraServers and instances powered by NVIDIA Vera Rubin become generally available, while software in... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-01-nvidia-and-aws-bring-vera-rubin/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) |
 
-> 📚 Looking for older coverage? Browse all **408** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **409** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `408` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `409` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-06` | Weekly Digest | 📋 **[Haftalık Bülten]** [Weekly AI Briefing (Week 48): 24 source-linked stories](src/content/news/2026-12-06-weekly-ai-briefing-w48.md) | A categorized digest of 24 AI developments across 3 domains, linked to primary sources. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-06-weekly-ai-briefing-w48/) | Neural Pulse |
 | `2026-12-05` | LLMs & Foundation Models | [Anthropic ve OpenAI'dan kriptografi konulu ortak açıklama](src/content/news/2026-12-05-joint-statement-from-anthropic-and-openai.md) | Anthropic ve OpenAI, kriptografideki son gelişmeler üzerine ortak bir açıklama yayınladı. Anthropic, güvenilir, yor... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-05-joint-statement-from-anthropic-and-openai/) | [Anthropic Newsroom](https://www.anthropic.com/news/joint-statement-cryptography) |
 | `2026-12-04` | LLMs & Foundation Models | [Sierra, Codex ile 3 aylık çalışmayı 2 günde tamamladı](src/content/news/2026-12-04-sierra-completes-3-months-of-work.md) | Sierra, çalışanların yanıt bulmasına, toplantılara hazırlanmasına ve kod göndermesine yardımcı olan dahili bir yapa... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-04-sierra-completes-3-months-of-work/) | [OpenAI News](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | `2026-12-04` | AI Research | [Sınır Yapay Zekasını Hızlandırmak İçin Model Yeteneklerini Ölçmek](src/content/news/2026-12-04-measuring-model-capabilities-for-pacing-the.md) | Jared Kaplan, Anthropic'in ön eğitim kayıp eğrisini paylaşıyor ve kaybı sınır yapay zekasını hızlandırmak için kull... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-04-measuring-model-capabilities-for-pacing-the/) | [Anthropic Research](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
@@ -164,7 +165,6 @@ flowchart LR
 | `2026-12-02` | LLMs & Foundation Models | [GoDaddy, OpenAI Daybreak'i Güvenlik Çalışmalarına Nasıl Dahil Ediyor](src/content/news/2026-12-05-how-godaddy-brings-openai-daybreak-into.md) | GoDaddy, kod incelemesini ve güvenlik açığı önceliklendirmesini hızlandırmak, sızma testlerini güçlendirmek ve güve... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-05-how-godaddy-brings-openai-daybreak-into/) | [OpenAI News](https://openai.com/business/customer-stories/godaddy) |
 | `2026-12-02` | LLMs & Foundation Models | [Bringing dots to more people in ChatGPT](src/content/news/2026-12-02-bringing-dots-to-more-people-in.md) | Dots are now available with ChatGPT Plus worldwide. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-02-bringing-dots-to-more-people-in/) | [OpenAI News](https://openai.com/index/bringing-dots-to-more-people-in-chatgpt) |
 | `2026-12-01` | LLMs & Foundation Models | [OpenAI and AWS expand partnership at re:Invent](src/content/news/2026-12-01-openai-and-aws-expand-partnership-at.md) | OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into prod... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-openai-and-aws-expand-partnership-at/) | [OpenAI News](https://openai.com/index/openai-aws-reinvent-2026) |
-| `2026-12-01` | Robotics & Hardware | [NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI](src/content/news/2026-12-01-nvidia-and-aws-bring-vera-rubin.md) | Amazon EC2 P7 UltraServers and instances powered by NVIDIA Vera Rubin become generally available, while software in... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-01-nvidia-and-aws-bring-vera-rubin/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai) |
 
 </details>
 
