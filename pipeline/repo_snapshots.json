@@ -1,1 +1,137 @@
-{}
+{
+  "DietrichGebert/ponytail": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 206179
+  },
+  "HG-ha/Argusai": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 47
+  },
+  "Hebbian-Robotics/hflow": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 314
+  },
+  "HyperbolicCurve/Awesome-World-Action-Model": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 38
+  },
+  "IHUI-INF-AI/IHUI-AI": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 33
+  },
+  "KaelLee335/agent-evaluation-platform": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 35
+  },
+  "MichelKerkmeester/skilled_harness-for-spec-driven-loops": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 40
+  },
+  "NousResearch/hermes-agent": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 268858
+  },
+  "Sagargupta16/awesome-mcp-servers": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 350
+  },
+  "ShuaixinHuang/awesome-robotics": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 13
+  },
+  "affaan-m/ECC": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 317882
+  },
+  "anomalyco/opencode": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 231491
+  },
+  "bigduu/Bamboo-agent": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 27
+  },
+  "deepseek-ai/deepseek-harness": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 291729
+  },
+  "firecrawl/firecrawl": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 217727
+  },
+  "headroomlabs-ai/headroom": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 81651
+  },
+  "jackulau/coding.sh": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 444
+  },
+  "koala73/worldmonitor": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 91572
+  },
+  "madebyzan/knovum": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 148
+  },
+  "marcusquinn/aidevops": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 482
+  },
+  "punkpeye/awesome-mcp-servers": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 98898
+  },
+  "rookiestar28/ComfyUI_Text_Processor": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 20
+  },
+  "thatsme/giulia": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 74
+  },
+  "ultraworkers/claw-code": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 194629
+  },
+  "utkualsir/sharkyclips": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 44
+  },
+  "wuji-technology/wuji-description": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 58
+  },
+  "zylon-ai/private-gpt": {
+    "baseline_date": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "stars": 57666
+  }
+}

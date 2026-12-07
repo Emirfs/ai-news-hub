@@ -1,82 +1,90 @@
 [
   {
-    "name": "schmitech/orbit",
-    "url": "https://github.com/schmitech/orbit",
-    "stars": 369,
-    "forks": 64,
-    "description": "Self-hosted AI gateway for private RAG, natural-language data access, and tool-calling agents.",
-    "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-03"
+    "name": "marcusquinn/aidevops",
+    "url": "https://github.com/marcusquinn/aidevops",
+    "stars": 482,
+    "stars_delta": 0,
+    "forks": 83,
+    "description": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Op...",
+    "language": "Shell",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-07"
+  },
+  {
+    "name": "jackulau/coding.sh",
+    "url": "https://github.com/jackulau/coding.sh",
+    "stars": 444,
+    "stars_delta": 0,
+    "forks": 34,
+    "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
+    "language": "TypeScript",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-07"
   },
   {
     "name": "Sagargupta16/awesome-mcp-servers",
     "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-    "stars": 288,
-    "forks": 376,
+    "stars": 350,
+    "stars_delta": 0,
+    "forks": 443,
     "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
-    "name": "lefttosolve2/open-math-agents",
-    "url": "https://github.com/lefttosolve2/open-math-agents",
-    "stars": 283,
-    "forks": 4395,
-    "description": "Collaborative registry of open mathematical problems and AI-solved problems for multi-agent research (shipfastwith.me)",
-    "language": "Lean",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-03"
-  },
-  {
-    "name": "open-nvr/open-nvr",
-    "url": "https://github.com/open-nvr/open-nvr",
-    "stars": 230,
-    "forks": 48,
-    "description": "Open vision AI platform for the cameras you already have. Records like an NVR, runs any AI model through one open contract, and ships apps: ...",
+    "name": "Hebbian-Robotics/hflow",
+    "url": "https://github.com/Hebbian-Robotics/hflow",
+    "stars": 314,
+    "stars_delta": 0,
+    "forks": 173,
+    "description": "SDK for robotics teams to verify the quality of their data used for AI model training.",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
-    "name": "HiveForensics-AI/knolo-core",
-    "url": "https://github.com/HiveForensics-AI/knolo-core",
-    "stars": 176,
-    "forks": 55,
-    "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by ...",
-    "language": "JavaScript",
+    "name": "madebyzan/knovum",
+    "url": "https://github.com/madebyzan/knovum",
+    "stars": 148,
+    "stars_delta": 0,
+    "forks": 13,
+    "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished wo...",
+    "language": "Rust",
     "tag": "Local AI",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
-    "name": "basetenlabs/baseten-switch",
-    "url": "https://github.com/basetenlabs/baseten-switch",
-    "stars": 103,
-    "forks": 9,
-    "description": "Local macOS app and gateway for routing AI coding harnesses through Baseten",
-    "language": "Go",
+    "name": "thatsme/giulia",
+    "url": "https://github.com/thatsme/giulia",
+    "stars": 74,
+    "stars_delta": 0,
+    "forks": 6,
+    "description": "A persistent, local-first AI development daemon built in Elixir/OTP. AST-level code intelligence, Property Graph, runtime BEAM introspection...",
+    "language": "Elixir",
     "tag": "Local AI",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
-    "name": "Adyansh04/grove-g1",
-    "url": "https://github.com/Adyansh04/grove-g1",
-    "stars": 99,
+    "name": "wuji-technology/wuji-description",
+    "url": "https://github.com/wuji-technology/wuji-description",
+    "stars": 58,
+    "stars_delta": 0,
     "forks": 11,
-    "description": "ROS 2 Jazzy autonomy stack for the Unitree G1 humanoid, developed in simulation first on unitree_mujoco: a learned walking policy in ros2_co...",
-    "language": "C++",
+    "description": "Robot model description files for Wuji robots (URDF, MJCF, MJX, USD)",
+    "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
-    "name": "QWED-AI/qwed-verification",
-    "url": "https://github.com/QWED-AI/qwed-verification",
-    "stars": 81,
-    "forks": 17,
-    "description": "Open-source AI verification infrastructure for deterministic verification of LLM outputs, tool calls, code, schemas, and agent state before ...",
+    "name": "HG-ha/Argusai",
+    "url": "https://github.com/HG-ha/Argusai",
+    "stars": 47,
+    "stars_delta": 0,
+    "forks": 14,
+    "description": "ArgusAI 是跨平台的 Agent 原生安全工作台，支持自主 Agent、多智能体协作、实时流量分析、全平台逆向、浏览器与桌面控制，以及持续巡检、威胁发现和主动报告。可直接使用 Claude Code、Codex、Cursor 等本地 Agent来驱动，完成规划、执行、验证与...",
     "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-03"
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-07"
   }
 ]

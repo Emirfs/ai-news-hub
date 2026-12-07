@@ -2,58 +2,64 @@
   {
     "name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
-    "stars": 315771,
-    "forks": 46277,
+    "stars": 317882,
+    "stars_delta": 0,
+    "forks": 46540,
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code...",
     "language": "JavaScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-01"
+    "pushed_at": "2026-12-07"
   },
   {
     "name": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 290563,
-    "forks": 36428,
+    "stars": 291729,
+    "stars_delta": 0,
+    "forks": 36640,
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "language": "TypeScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-11-28"
+    "pushed_at": "2026-12-05"
   },
   {
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 268026,
-    "forks": 61051,
+    "stars": 268858,
+    "stars_delta": 0,
+    "forks": 61304,
     "description": "The agent that grows with you",
     "language": "Python",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
     "name": "anomalyco/opencode",
     "url": "https://github.com/anomalyco/opencode",
-    "stars": 230845,
-    "forks": 31529,
+    "stars": 231491,
+    "stars_delta": 0,
+    "forks": 31652,
     "description": "The open source coding agent.",
     "language": "TypeScript",
     "tag": "Developer Tools",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-07"
   },
   {
     "name": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 216089,
-    "forks": 11527,
+    "stars": 217727,
+    "stars_delta": 0,
+    "forks": 11635,
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
     "language": "TypeScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-03"
+    "pushed_at": "2026-12-06"
   },
   {
     "name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 204183,
-    "forks": 11715,
+    "stars": 206179,
+    "stars_delta": 0,
+    "forks": 11901,
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "language": "JavaScript",
     "tag": "Foundation Models",
@@ -62,21 +68,23 @@
   {
     "name": "ultraworkers/claw-code",
     "url": "https://github.com/ultraworkers/claw-code",
-    "stars": 194667,
-    "forks": 106914,
+    "stars": 194629,
+    "stars_delta": 0,
+    "forks": 106834,
     "description": "An agent-managed museum exhibit, built in Rust with Gajae-Code / LazyCodex — developed and maintained with no human intervention.",
     "language": "Rust",
     "tag": "Developer Tools",
-    "pushed_at": "2026-11-29"
+    "pushed_at": "2026-12-07"
   },
   {
-    "name": "ollama/ollama",
-    "url": "https://github.com/ollama/ollama",
-    "stars": 189005,
-    "forks": 19365,
-    "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-    "language": "Go",
-    "tag": "DeepSeek Ecosystem",
+    "name": "punkpeye/awesome-mcp-servers",
+    "url": "https://github.com/punkpeye/awesome-mcp-servers",
+    "stars": 98898,
+    "stars_delta": 0,
+    "forks": 21879,
+    "description": "A collection of MCP servers.",
+    "language": "Python",
+    "tag": "MCP Ecosystem",
     "pushed_at": "2026-12-03"
   }
 ]
