@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-415-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-417-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (415)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (417)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-07` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-08` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 318.8k` | `+937` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 206.9k` | `+677` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 292.1k` | `+408` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 218.1k` | `+387` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 269.1k` | `+260` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 231.7k` | `+230` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 319.4k` | `+1534` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 207.2k` | `+1024` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 218.3k` | `+606` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 292.3k` | `+594` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 269.3k` | `+426` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 231.8k` | `+346` | Developer Tools | `TypeScript` | The open source coding agent. |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | `★ 236` | `2026-12-08` | Embodied AI | `Python` | Open vision AI platform for the cameras you already have. Records like an NVR, runs a... |
-| [AI-WorkDeck/aiworkdeck](https://github.com/AI-WorkDeck/aiworkdeck) | `★ 198` | `2026-12-08` | Local AI | `JavaScript` | Open-source AI workspace for legal & document work: native Word tracked changes, link... |
-| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 125` | `2026-12-08` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
-| [QWED-AI/qwed-verification](https://github.com/QWED-AI/qwed-verification) | `★ 81` | `2026-12-08` | Indie Tool | `Python` | Open-source AI verification infrastructure for deterministic verification of LLM outp... |
-| [jakemanger/whatmodel](https://github.com/jakemanger/whatmodel) | `★ 55` | `2026-12-08` | Experimental Agent | `TypeScript` | Find the best AI models you can run |
-| [HIDORAKAI002/ai-workspace-archive](https://github.com/HIDORAKAI002/ai-workspace-archive) | `★ 42` | `2026-12-08` | Indie Tool | `Python` | A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP s... |
+| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 129` | `2026-12-08` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
+| [kaanozhan/Frame](https://github.com/kaanozhan/Frame) | `★ 463` | `2026-12-08` | Experimental Agent | `JavaScript` | ADE( Agentic Development Environment) The spec-driven environment for AI coding agent... |
+| [Changan-Su/Forsion](https://github.com/Changan-Su/Forsion) | `★ 233` | `2026-12-08` | Local AI | `TypeScript` | Forsion is All You Need. A local-first second-brain workbench: your files on one desk... |
+| [fangrui202575/muse-canvas-deploy](https://github.com/fangrui202575/muse-canvas-deploy) | `★ 191` | `2026-12-08` | Local AI | `PowerShell` | MuseCanvas local deployment package for Windows - give the one-line instruction to yo... |
+| [ldbumble/taskuary](https://github.com/ldbumble/taskuary) | `★ 157` | `2026-12-08` | Experimental Agent | `Python` | Your AI work partner. Mail, chats and tickets become one list in the right order; you... |
+| [taskade/awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) | `★ 148` | `2026-12-08` | Indie Tool | `Python` | A curated list of vibe-coding tools and resources: build software with AI from plain-... |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
@@ -115,6 +115,8 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-08` | LLMs & Foundation Models | [Perplexity builds and secures AI search with Codex and Daybreak](src/content/news/2026-12-08-perplexity-builds-and-secures-ai-search.md) | Perplexity users are completing complex tasks using GPT-6 Astra and GPT-6 Sol. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-08-perplexity-builds-and-secures-ai-search/) | [OpenAI News](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
+| `2026-12-08` | LLMs & Foundation Models | [Millennium expands access to OpenAI models and expertise](src/content/news/2026-12-08-millennium-expands-access-to-openai-models.md) | Millennium is expanding its access to ChatGPT and Codex through a multiyear agreement. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-08-millennium-expands-access-to-openai-models/) | [OpenAI News](https://openai.com/index/millennium-expands-openai-access) |
 | `2026-12-07` | LLMs & Foundation Models | [Join Google and Kaggle’s new AI Evaluation Intensive](src/content/news/2026-12-07-join-google-and-kaggles-new-ai.md) | Google is launching a new 5-Day AI Evaluation Intensive course in collaboration with Kaggle. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-07-join-google-and-kaggles-new-ai/) | [Google DeepMind](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | `2026-12-07` | AI Research | [Can coding agents accelerate social science?](src/content/news/2026-12-07-can-coding-agents-accelerate-social-science.md) | Researchers randomly provided 400 social scientists with access to Claude Code to observe its effects on their work... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-07-can-coding-agents-accelerate-social-science/) | [Anthropic Research](https://www.anthropic.com/research/social-science-rct) |
 | `2026-12-07` | Robotics & Hardware | [American Manufacturing Needs You, NVIDIA’s Suppliers Say](src/content/news/2026-12-08-american-manufacturing-needs-you-nvidias-suppliers.md) | NVIDIA's suppliers indicate that a new industrial revolution is underway in American manufacturing. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-08-american-manufacturing-needs-you-nvidias-suppliers/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains) |
@@ -133,18 +135,18 @@ flowchart LR
 | `2026-12-03` | AI Research | [HyperTransport: Amortized Conditioning of T2I Generative Models](src/content/news/2026-12-08-hypertransport-amortized-conditioning-of-t2i-generative.md) | Foundation models require efficient and reliable behavior control as they grow in capability. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-08-hypertransport-amortized-conditioning-of-t2i-generative/) | [Apple ML Research](https://machinelearning.apple.com/research/hypertransport-amortized-conditioning) |
 | `2026-12-03` | LLMs & Foundation Models | [3 Gemini holiday trends — and prompts to try](src/content/news/2026-12-06-3-gemini-holiday-trends-and-prompts.md) | Gemini trends reveal insights into 2026 holiday gift shopping, travel plans, and kitchen swaps. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-06-3-gemini-holiday-trends-and-prompts/) | [Google AI Blog](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) |
 | `2026-12-02` | AI Research | [Wellbeing and AI use: a study of 2,000 Claude users](src/content/news/2026-12-06-wellbeing-and-ai-use-a-study.md) | A study examined how the wellbeing of approximately 2,000 Claude users relates to their artificial intelligence use... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-06-wellbeing-and-ai-use-a-study/) | [Anthropic Research](https://www.anthropic.com/research/wellbeing-ai-use) |
-| `2026-12-02` | AI Research | [The demand for frontier intelligence](src/content/news/2026-12-03-the-demand-for-frontier-intelligence.md) | OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acr... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-03-the-demand-for-frontier-intelligence/) | [OpenAI News](https://openai.com/index/the-demand-for-frontier-intelligence) |
-| `2026-12-02` | LLMs & Foundation Models | [OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots](src/content/news/2026-12-05-openai-and-salesforce-expand-partnership-to.md) | OpenAI and Salesforce are expanding their partnership to integrate various business workflows into ChatGPT and dots... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-05-openai-and-salesforce-expand-partnership-to/) | [OpenAI News](https://openai.com/index/expanding-our-salesforce-partnership) |
 
-> 📚 Looking for older coverage? Browse all **415** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **417** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `415` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `417` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-08` | LLMs & Foundation Models | [Perplexity, Codex ve Daybreak ile Yapay Zeka Aramasını Geliştiriyor ve Güvenceye Alıyor](src/content/news/2026-12-08-perplexity-builds-and-secures-ai-search.md) | Perplexity kullanıcıları GPT-6 Astra ve GPT-6 Sol ile karmaşık görevleri tamamlarken, mühendisler Codex ve Daybreak... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-08-perplexity-builds-and-secures-ai-search/) | [OpenAI News](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
+| `2026-12-08` | LLMs & Foundation Models | [Millennium, OpenAI modellerine ve uzmanlığına erişimi genişletiyor](src/content/news/2026-12-08-millennium-expands-access-to-openai-models.md) | Millennium, çok yıllı bir anlaşma kapsamında ChatGPT ve Codex erişimini genişletiyor. OpenAI mühendisleri yatırım ş... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-08-millennium-expands-access-to-openai-models/) | [OpenAI News](https://openai.com/index/millennium-expands-openai-access) |
 | `2026-12-07` | LLMs & Foundation Models | [Google ve Kaggle'ın Yeni Yapay Zeka Değerlendirme Yoğun Eğitim Programına Katılın](src/content/news/2026-12-07-join-google-and-kaggles-new-ai.md) | Google, Kaggle ile birlikte yeni bir 5 Günlük Yapay Zeka Değerlendirme Yoğun Kursu başlatıyor ve kayıtlar şu anda a... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-07-join-google-and-kaggles-new-ai/) | [Google DeepMind](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
 | `2026-12-07` | AI Research | [Kodlama ajanları sosyal bilimi hızlandırabilir mi?](src/content/news/2026-12-07-can-coding-agents-accelerate-social-science.md) | Rastgele seçilen 400 sosyal bilimciye Claude Code erişimi verilmiş ve altı ay sonunda kontrol grubuna kıyasla %14 d... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-07-can-coding-agents-accelerate-social-science/) | [Anthropic Research](https://www.anthropic.com/research/social-science-rct) |
 | `2026-12-07` | Robotics & Hardware | [NVIDIA'nın Tedarikçilerine Göre Amerikan İmalatı](src/content/news/2026-12-08-american-manufacturing-needs-you-nvidias-suppliers.md) | Yeni bir sanayi devriminin yaşandığı Amerikan imalatında, fabrikalar inşa edilmeden önce simülasyonlarla planlanıyo... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-08-american-manufacturing-needs-you-nvidias-suppliers/) | [NVIDIA AI Blog](https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains) |
@@ -163,8 +165,6 @@ flowchart LR
 | `2026-12-03` | AI Research | [HyperTransport: T2I Üretken Modellerin Amortize Koşullandırması](src/content/news/2026-12-08-hypertransport-amortized-conditioning-of-t2i-generative.md) | Temel modellerin yetenekleri arttıkça davranışlarını verimli bir şekilde kontrol etme ihtiyacı kritik hale gelmekte... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-08-hypertransport-amortized-conditioning-of-t2i-generative/) | [Apple ML Research](https://machinelearning.apple.com/research/hypertransport-amortized-conditioning) |
 | `2026-12-03` | LLMs & Foundation Models | [3 Gemini tatil trendi ve denenecek komutlar](src/content/news/2026-12-06-3-gemini-holiday-trends-and-prompts.md) | Gemini trendlerinin 2026 tatil alışverişi, seyahat planları ve mutfak değişimleri hakkında neler ortaya koyduğunu k... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-06-3-gemini-holiday-trends-and-prompts/) | [Google AI Blog](https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026) |
 | `2026-12-02` | AI Research | [İyi oluş ve yapay zeka kullanımı: 2.000 Claude kullanıcısı üzerine bir araştırma](src/content/news/2026-12-06-wellbeing-and-ai-use-a-study.md) | Yaklaşık 2.000 Claude kullanıcısının yapay zeka kullanımı ile iyi oluşları arasındaki ilişki incelendi. Araştırma, ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-06-wellbeing-and-ai-use-a-study/) | [Anthropic Research](https://www.anthropic.com/research/wellbeing-ai-use) |
-| `2026-12-02` | AI Research | [The demand for frontier intelligence](src/content/news/2026-12-03-the-demand-for-frontier-intelligence.md) | OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies acr... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-03-the-demand-for-frontier-intelligence/) | [OpenAI News](https://openai.com/index/the-demand-for-frontier-intelligence) |
-| `2026-12-02` | LLMs & Foundation Models | [OpenAI ve Salesforce ortaklıklarını genişletiyor](src/content/news/2026-12-05-openai-and-salesforce-expand-partnership-to.md) | OpenAI ve Salesforce, satış, pazarlama ve gelir operasyonları iş akışlarını ChatGPT ve dots'a taşımak için ortaklık... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-05-openai-and-salesforce-expand-partnership-to/) | [OpenAI News](https://openai.com/index/expanding-our-salesforce-partnership) |
 
 </details>
 
