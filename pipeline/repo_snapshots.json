@@ -1,13 +1,28 @@
 {
+  "13days/my-agents": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 17
+  },
+  "AI-WorkDeck/aiworkdeck": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 198
+  },
   "DietrichGebert/ponytail": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 206179
   },
   "HG-ha/Argusai": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 47
+  },
+  "HIDORAKAI002/ai-workspace-archive": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 42
   },
   "Hebbian-Robotics/hflow": {
     "baseline_date": "2026-12-07",
@@ -36,8 +51,18 @@
   },
   "NousResearch/hermes-agent": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 268858
+  },
+  "QWED-AI/qwed-verification": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 81
+  },
+  "QuoteMem/QuoteMem": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 31
   },
   "Sagargupta16/awesome-mcp-servers": {
     "baseline_date": "2026-12-07",
@@ -46,17 +71,17 @@
   },
   "ShuaixinHuang/awesome-robotics": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 13
   },
   "affaan-m/ECC": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 317882
   },
   "anomalyco/opencode": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 231491
   },
   "bigduu/Bamboo-agent": {
@@ -64,19 +89,24 @@
     "last_seen": "2026-12-07",
     "stars": 27
   },
+  "bobmatnyc/trusty-tools": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 24
+  },
   "deepseek-ai/deepseek-harness": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 291729
   },
   "firecrawl/firecrawl": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 217727
   },
   "headroomlabs-ai/headroom": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 81651
   },
   "jackulau/coding.sh": {
@@ -84,9 +114,14 @@
     "last_seen": "2026-12-07",
     "stars": 444
   },
+  "jakemanger/whatmodel": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 55
+  },
   "koala73/worldmonitor": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 91572
   },
   "madebyzan/knovum": {
@@ -94,14 +129,39 @@
     "last_seen": "2026-12-07",
     "stars": 148
   },
+  "manishiitg/agentworks": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 16
+  },
   "marcusquinn/aidevops": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 482
   },
+  "mingzi206-gh/GemBridge": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 32
+  },
+  "modelscript/modelscript": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 21
+  },
+  "mstar-project/mstar": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 125
+  },
+  "open-nvr/open-nvr": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 236
+  },
   "punkpeye/awesome-mcp-servers": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 98898
   },
   "rookiestar28/ComfyUI_Text_Processor": {
@@ -109,14 +169,24 @@
     "last_seen": "2026-12-07",
     "stars": 20
   },
+  "santoshray02/csv-editor": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 25
+  },
   "thatsme/giulia": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 74
   },
+  "thiswind/cursor-agent-team": {
+    "baseline_date": "2026-12-08",
+    "last_seen": "2026-12-08",
+    "stars": 33
+  },
   "ultraworkers/claw-code": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 194629
   },
   "utkualsir/sharkyclips": {
@@ -131,7 +201,7 @@
   },
   "zylon-ai/private-gpt": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
+    "last_seen": "2026-12-08",
     "stars": 57666
   }
 }

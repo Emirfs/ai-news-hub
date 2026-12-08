@@ -349,6 +349,7 @@
     "https://blogs.nvidia.com/blog/open-source-openshell-infrastructure",
     "https://blogs.nvidia.com/blog/physical-ai-halos-safety",
     "https://blogs.nvidia.com/blog/productive-durable-fungible-ai-factories",
+    "https://blogs.nvidia.com/blog/reindustrializing-america-advanced-semiconductors-supply-chains",
     "https://blogs.nvidia.com/blog/rtx-spark-desktop-local-ai-available-now",
     "https://blogs.nvidia.com/blog/rubin-hpc",
     "https://blogs.nvidia.com/blog/spain-startups-barcelona-supercomputing-center",
@@ -376,6 +377,7 @@
     "https://huggingface.co/convaiinnovations/laya",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
     "https://news.ycombinator.com/item?id=41590682",
     "https://news.ycombinator.com/item?id=47895029",
     "https://news.ycombinator.com/item?id=48473166",
@@ -2670,6 +2672,16 @@
       "slug": "2026-12-07-join-google-and-kaggles-new-ai",
       "date": "2026-12-07",
       "title": "Join Google and Kaggle’s new AI Evaluation Intensive"
+    },
+    {
+      "slug": "2026-12-08-hypertransport-amortized-conditioning-of-t2i-generative",
+      "date": "2026-12-03",
+      "title": "HyperTransport: Amortized Conditioning of T2I Generative Models"
+    },
+    {
+      "slug": "2026-12-08-american-manufacturing-needs-you-nvidias-suppliers",
+      "date": "2026-12-07",
+      "title": "American Manufacturing Needs You, NVIDIA’s Suppliers Say"
     }
   ]
 }

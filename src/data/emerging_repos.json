@@ -1,90 +1,90 @@
 [
   {
-    "name": "marcusquinn/aidevops",
-    "url": "https://github.com/marcusquinn/aidevops",
-    "stars": 482,
+    "name": "open-nvr/open-nvr",
+    "url": "https://github.com/open-nvr/open-nvr",
+    "stars": 236,
     "stars_delta": 0,
-    "forks": 83,
-    "description": "Vibe-Coding is easy. DevOps is hard. OpenCode & Git token-efficient AI agent automation for your app, business, and personal development. Op...",
-    "language": "Shell",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-07"
+    "forks": 50,
+    "description": "Open vision AI platform for the cameras you already have. Records like an NVR, runs any AI model through one open contract, and ships apps: ...",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-08"
   },
   {
-    "name": "jackulau/coding.sh",
-    "url": "https://github.com/jackulau/coding.sh",
-    "stars": 444,
+    "name": "AI-WorkDeck/aiworkdeck",
+    "url": "https://github.com/AI-WorkDeck/aiworkdeck",
+    "stars": 198,
     "stars_delta": 0,
-    "forks": 34,
-    "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
-    "language": "TypeScript",
+    "forks": 32,
+    "description": "Open-source AI workspace for legal & document work: native Word tracked changes, linked sources, Git history, local MCP server & plugin SDK....",
+    "language": "JavaScript",
     "tag": "Local AI",
-    "pushed_at": "2026-12-07"
+    "pushed_at": "2026-12-08"
   },
   {
-    "name": "Sagargupta16/awesome-mcp-servers",
-    "url": "https://github.com/Sagargupta16/awesome-mcp-servers",
-    "stars": 350,
+    "name": "mstar-project/mstar",
+    "url": "https://github.com/mstar-project/mstar",
+    "stars": 125,
     "stars_delta": 0,
-    "forks": 443,
-    "description": "A curated list of MCP (Model Context Protocol) servers, tools, frameworks, and resources",
+    "forks": 51,
+    "description": "A high-performance, universal serving framework for any-to-any models. ",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-08"
+  },
+  {
+    "name": "QWED-AI/qwed-verification",
+    "url": "https://github.com/QWED-AI/qwed-verification",
+    "stars": 81,
+    "stars_delta": 0,
+    "forks": 17,
+    "description": "Open-source AI verification infrastructure for deterministic verification of LLM outputs, tool calls, code, schemas, and agent state before ...",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-07"
+    "pushed_at": "2026-12-08"
   },
   {
-    "name": "Hebbian-Robotics/hflow",
-    "url": "https://github.com/Hebbian-Robotics/hflow",
-    "stars": 314,
+    "name": "jakemanger/whatmodel",
+    "url": "https://github.com/jakemanger/whatmodel",
+    "stars": 55,
     "stars_delta": 0,
-    "forks": 173,
-    "description": "SDK for robotics teams to verify the quality of their data used for AI model training.",
+    "forks": 3,
+    "description": "Find the best AI models you can run",
+    "language": "TypeScript",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-08"
+  },
+  {
+    "name": "HIDORAKAI002/ai-workspace-archive",
+    "url": "https://github.com/HIDORAKAI002/ai-workspace-archive",
+    "stars": 42,
+    "stars_delta": 0,
+    "forks": 12,
+    "description": "A massive, self-updating local archive of AI tools — 11,000+ agent skills, 240+ MCP servers, 2,200+ IDE rules (Cursor/Cline), and 30+ system...",
     "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-07"
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-08"
   },
   {
-    "name": "madebyzan/knovum",
-    "url": "https://github.com/madebyzan/knovum",
-    "stars": 148,
+    "name": "thiswind/cursor-agent-team",
+    "url": "https://github.com/thiswind/cursor-agent-team",
+    "stars": 33,
     "stars_delta": 0,
-    "forks": 13,
-    "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished wo...",
-    "language": "Rust",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-07"
-  },
-  {
-    "name": "thatsme/giulia",
-    "url": "https://github.com/thatsme/giulia",
-    "stars": 74,
-    "stars_delta": 0,
-    "forks": 6,
-    "description": "A persistent, local-first AI development daemon built in Elixir/OTP. AST-level code intelligence, Property Graph, runtime BEAM introspection...",
-    "language": "Elixir",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-07"
-  },
-  {
-    "name": "wuji-technology/wuji-description",
-    "url": "https://github.com/wuji-technology/wuji-description",
-    "stars": 58,
-    "stars_delta": 0,
-    "forks": 11,
-    "description": "Robot model description files for Wuji robots (URDF, MJCF, MJX, USD)",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-07"
-  },
-  {
-    "name": "HG-ha/Argusai",
-    "url": "https://github.com/HG-ha/Argusai",
-    "stars": 47,
-    "stars_delta": 0,
-    "forks": 14,
-    "description": "ArgusAI 是跨平台的 Agent 原生安全工作台，支持自主 Agent、多智能体协作、实时流量分析、全平台逆向、浏览器与桌面控制，以及持续巡检、威胁发现和主动报告。可直接使用 Claude Code、Codex、Cursor 等本地 Agent来驱动，完成规划、执行、验证与...",
+    "forks": 8,
+    "description": "Cursor AI Agent Team Framework: A three-agent collaboration system for AI-assisted work",
     "language": "Python",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-07"
+    "pushed_at": "2026-12-08"
+  },
+  {
+    "name": "mingzi206-gh/GemBridge",
+    "url": "https://github.com/mingzi206-gh/GemBridge",
+    "stars": 32,
+    "stars_delta": 0,
+    "forks": 2,
+    "description": "Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopba...",
+    "language": "Python",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-08"
   }
 ]
