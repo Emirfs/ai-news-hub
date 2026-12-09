@@ -422,6 +422,7 @@
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
     "https://openai.com/index/the-demand-for-frontier-intelligence",
     "https://openai.com/index/the-silent-consensus",
+    "https://openai.com/index/vulnerability-response-with-ai",
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
     "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
     "https://spectrum.ieee.org/llms-for-chip-design",
@@ -437,6 +438,7 @@
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+    "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
     "https://www.anthropic.com/research/social-science-rct",
     "https://www.anthropic.com/research/wellbeing-ai-use",
     "https://www.bloomberg.com/news/articles/2026-08-26/china-s-z-ai-made-ox-alpha-stealth-model-that-rivals-deepseek",
@@ -2694,6 +2696,16 @@
       "slug": "2026-12-08-millennium-expands-access-to-openai-models",
       "date": "2026-12-08",
       "title": "Millennium expands access to OpenAI models and expertise"
+    },
+    {
+      "slug": "2026-12-09-scaling-a-coordinated-response-to-critical",
+      "date": "2026-12-08",
+      "title": "Scaling a coordinated response to critical vulnerabilities"
+    },
+    {
+      "slug": "2026-12-09-using-claude-to-find-a-new",
+      "date": "2026-12-08",
+      "title": "Using Claude to find a new dwarf planet candidate in public telescope data"
     }
   ]
 }
