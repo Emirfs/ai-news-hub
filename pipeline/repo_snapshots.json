@@ -19,9 +19,14 @@
     "last_seen": "2026-12-08",
     "stars": 233
   },
+  "DexForce/EmbodiChain": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 247
+  },
   "DietrichGebert/ponytail": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 206179
   },
   "HG-ha/Argusai": {
@@ -49,10 +54,25 @@
     "last_seen": "2026-12-07",
     "stars": 33
   },
+  "Island-Team/isos-aether": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 20
+  },
   "KaelLee335/agent-evaluation-platform": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 35
+  },
+  "MANMAY01-bug/windows-local-llm-kit": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 101
+  },
+  "MIT-CDFG/Survey-AI-for-3D-modeling-Robotics": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 12
   },
   "MichelKerkmeester/skilled_harness-for-spec-driven-loops": {
     "baseline_date": "2026-12-07",
@@ -61,7 +81,7 @@
   },
   "NousResearch/hermes-agent": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 268858
   },
   "QWED-AI/qwed-verification": {
@@ -73,6 +93,11 @@
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
     "stars": 31
+  },
+  "Raven-Scout/Scout": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 20
   },
   "RobotLocomotion/models": {
     "baseline_date": "2026-12-08",
@@ -86,17 +111,22 @@
   },
   "ShuaixinHuang/awesome-robotics": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 13
   },
   "affaan-m/ECC": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 317882
+  },
+  "agentclientprotocol/registry": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 498
   },
   "anomalyco/opencode": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 231491
   },
   "benseverndev-oss/goldenmatch": {
@@ -114,10 +144,30 @@
     "last_seen": "2026-12-08",
     "stars": 24
   },
+  "caglarsu/ai-coders-library": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 83
+  },
+  "daniel3303/Equibles": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 258
+  },
+  "dctanner/jelly": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 96
+  },
   "deepseek-ai/deepseek-harness": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 291729
+  },
+  "doodersrage/castcut": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 24
   },
   "dreamference/ragon": {
     "baseline_date": "2026-12-08",
@@ -131,13 +181,28 @@
   },
   "firecrawl/firecrawl": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 217727
+  },
+  "gitlabhq/orbit-knowledge-graph": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 68
   },
   "headroomlabs-ai/headroom": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 81651
+  },
+  "hivecommons/hive": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 102
+  },
+  "initMAX/zabbix-mcp-server": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 261
   },
   "jackulau/coding.sh": {
     "baseline_date": "2026-12-07",
@@ -156,7 +221,7 @@
   },
   "koala73/worldmonitor": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 91572
   },
   "ldbumble/taskuary": {
@@ -206,8 +271,13 @@
   },
   "punkpeye/awesome-mcp-servers": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 98898
+  },
+  "qaml-ai/run": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 35
   },
   "rookiestar28/ComfyUI_Text_Processor": {
     "baseline_date": "2026-12-07",
@@ -223,6 +293,11 @@
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
     "stars": 21
+  },
+  "svetlovtech/capsa": {
+    "baseline_date": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "stars": 47
   },
   "taskade/awesome-vibe-coding": {
     "baseline_date": "2026-12-08",
@@ -246,7 +321,7 @@
   },
   "ultraworkers/claw-code": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 194629
   },
   "utkualsir/sharkyclips": {
@@ -261,7 +336,7 @@
   },
   "zylon-ai/private-gpt": {
     "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-08",
+    "last_seen": "2026-12-11",
     "stars": 57666
   }
 }

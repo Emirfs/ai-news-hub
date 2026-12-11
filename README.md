@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-425-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-427-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (425)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (427)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-10` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-11` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 319.4k` | `+1534` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 207.2k` | `+1024` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 218.3k` | `+606` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 292.3k` | `+594` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 269.3k` | `+426` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 231.8k` | `+346` | Developer Tools | `TypeScript` | The open source coding agent. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 321.3k` | `+3420` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 209.2k` | `+3067` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 293.6k` | `+1822` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 270.7k` | `+1808` | Autonomous Agents | `Python` | The agent that grows with you |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 219.4k` | `+1696` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | `★ 92.9k` | `+1289` | MCP Ecosystem | `TypeScript` | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopo... |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 129` | `2026-12-08` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
-| [kaanozhan/Frame](https://github.com/kaanozhan/Frame) | `★ 463` | `2026-12-08` | Experimental Agent | `JavaScript` | ADE( Agentic Development Environment) The spec-driven environment for AI coding agent... |
-| [Changan-Su/Forsion](https://github.com/Changan-Su/Forsion) | `★ 233` | `2026-12-08` | Local AI | `TypeScript` | Forsion is All You Need. A local-first second-brain workbench: your files on one desk... |
-| [fangrui202575/muse-canvas-deploy](https://github.com/fangrui202575/muse-canvas-deploy) | `★ 191` | `2026-12-08` | Local AI | `PowerShell` | MuseCanvas local deployment package for Windows - give the one-line instruction to yo... |
-| [ldbumble/taskuary](https://github.com/ldbumble/taskuary) | `★ 157` | `2026-12-08` | Experimental Agent | `Python` | Your AI work partner. Mail, chats and tickets become one list in the right order; you... |
-| [taskade/awesome-vibe-coding](https://github.com/taskade/awesome-vibe-coding) | `★ 148` | `2026-12-08` | Indie Tool | `Python` | A curated list of vibe-coding tools and resources: build software with AI from plain-... |
+| [ShuaixinHuang/awesome-robotics](https://github.com/ShuaixinHuang/awesome-robotics) | `★ 14` | `2026-12-11` | Embodied AI | `Python` | 🤖 A curated collection of robotics and embodied AI resources, covering VLA models, hu... |
+| [agentclientprotocol/registry](https://github.com/agentclientprotocol/registry) | `★ 498` | `2026-12-11` | Experimental Agent | `Python` | Registry of agents implementing the Agent Client Protocol (ACP) |
+| [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | `★ 261` | `2026-12-11` | Indie Tool | `Python` | MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, ... |
+| [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | `★ 258` | `2026-12-11` | Indie Tool | `C#` | Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL ... |
+| [DexForce/EmbodiChain](https://github.com/DexForce/EmbodiChain) | `★ 247` | `2026-12-11` | Embodied AI | `Python` | Generative Simulation and Model Learning for Physical AI |
+| [hivecommons/hive](https://github.com/hivecommons/hive) | `★ 102` | `2026-12-11` | Experimental Agent | `Go` | AI agent orchestration for open and closed source — a fully customizable fleet of AI ... |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
@@ -115,8 +115,10 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-11` | LLMs & Foundation Models | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](src/content/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to.md) | Mozilla utilized GPT-6 Cyber to discover 146 Firefox bugs during approximately three weeks of testing. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to/) | [OpenAI News](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | `2026-12-10` | LLMs & Foundation Models | [Updating the alignment and AI R&D risk assessments from our August Risk Report](src/content/news/2026-12-11-updating-the-alignment-and-ai-rd.md) | The organization published two updates to its August 2026 Risk Report. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-11-updating-the-alignment-and-ai-rd/) | [Anthropic Newsroom](https://www.anthropic.com/news/risk-report-updates) |
 | `2026-12-10` | LLMs & Foundation Models | [Investing in San Francisco](src/content/news/2026-12-11-investing-in-san-francisco.md) | OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-11-investing-in-san-francisco/) | [OpenAI News](https://openai.com/index/investing-in-san-francisco-housing) |
+| `2026-12-10` | LLMs & Foundation Models | [Honoring human rights defenders](src/content/news/2026-12-11-honoring-human-rights-defenders.md) | On Human Rights Day, OpenAI has shared resources for human rights defenders using artificial intelligence. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-11-honoring-human-rights-defenders/) | [OpenAI News](https://openai.com/index/honoring-human-rights-defenders) |
 | `2026-12-09` | AI Research | [The political economy of multi-agent governance](src/content/news/2026-12-10-the-political-economy-of-multi-agent-governance.md) | Groups of AI agents can experience collective failure even when individual agents act sensibly. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-10-the-political-economy-of-multi-agent-governance/) | [Anthropic Research](https://www.anthropic.com/research/multi-agent-governance) |
 | `2026-12-09` | LLMs & Foundation Models | [OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm](src/content/news/2026-12-09-openai-and-moonshot-partner-to-introduce.md) | OpenAI and Moonshot are partnering to introduce earlier interventions aimed at preventing violence-related harm. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-09-openai-and-moonshot-partner-to-introduce/) | [OpenAI News](https://openai.com/index/violence-interventions-in-chatgpt) |
 | `2026-12-09` | LLMs & Foundation Models | [How much water and electricity does AI use?](src/content/news/2026-12-10-how-much-water-and-electricity-does.md) | New research estimates the energy, water, and emissions consumed to answer queries for ChatGPT and Codex. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-10-how-much-water-and-electricity-does/) | [OpenAI News](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
@@ -133,20 +135,20 @@ flowchart LR
 | `2026-12-04` | LLMs & Foundation Models | [Sierra completes 3 months of work in 2 days with Codex](src/content/news/2026-12-04-sierra-completes-3-months-of-work.md) | Sierra utilized Codex to build and scale an internal AI platform. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-sierra-completes-3-months-of-work/) | [OpenAI News](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | `2026-12-04` | AI Research | [Measuring model capabilities for pacing the frontier](src/content/news/2026-12-04-measuring-model-capabilities-for-pacing-the.md) | Jared Kaplan shares Anthropic's pretraining loss curve. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-measuring-model-capabilities-for-pacing-the/) | [Anthropic Research](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
 | `2026-12-04` | LLMs & Foundation Models | [Expanding AI access for California’s public servants](src/content/news/2026-12-04-expanding-ai-access-for-californias-public.md) | Eligible California state and local agencies can now access ChatGPT Enterprise without paying a monthly platform us... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-04-expanding-ai-access-for-californias-public/) | [OpenAI News](https://openai.com/index/expanding-ai-access-california-government) |
-| `2026-12-04` | AI Research | [Commitment tuning: Training reasoning models without annotated rationales](src/content/news/2026-12-07-commitment-tuning-training-reasoning-models-without.md) | Google Cloud engineers introduced commitment tuning, a family of post-training losses for reasoning models. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-07-commitment-tuning-training-reasoning-models-without/) | [Google Research](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales) |
-| `2026-12-03` | LLMs & Foundation Models | [The latest AI news we announced in November 2026](src/content/news/2026-12-06-the-latest-ai-news-we-announced.md) | Google recapped its major artificial intelligence updates from November 2026, which included launching Gemini 4 Neo... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-06-the-latest-ai-news-we-announced/) | [Google DeepMind](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |
 
-> 📚 Looking for older coverage? Browse all **425** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **427** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `425` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `427` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-11` | LLMs & Foundation Models | [Mozilla, 146 Firefox Hatasını Bulmak İçin GPT-6 Cyber'ı Nasıl Kullandı](src/content/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to.md) | Mozilla, GPT-6 Cyber ile yaptığı yaklaşık üç haftalık test süresince 146 Firefox hatası bulduğunu bildirdi. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to/) | [OpenAI News](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | `2026-12-10` | LLMs & Foundation Models | [Ağustos Risk Raporu'ndaki hizalama ve yapay zeka Ar-Ge risk değerlendirmelerinin güncellenmesi](src/content/news/2026-12-11-updating-the-alignment-and-ai-rd.md) | Ağustos 2026 Risk Raporu için hizalama ve otomatik yapay zeka araştırma ve geliştirmesinden kaynaklanan felaket ris... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-11-updating-the-alignment-and-ai-rd/) | [Anthropic Newsroom](https://www.anthropic.com/news/risk-report-updates) |
 | `2026-12-10` | LLMs & Foundation Models | [San Francisco'ya Yatırım](src/content/news/2026-12-11-investing-in-san-francisco.md) | OpenAI, Konut Hızlandırıcı Fonu'na 100 milyon dolara kadar kredi taahhüdünde bulunuyor. Amaç, San Francisco'daki du... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-11-investing-in-san-francisco/) | [OpenAI News](https://openai.com/index/investing-in-san-francisco-housing) |
+| `2026-12-10` | LLMs & Foundation Models | [İnsan hakları savunucuları onurlandırılıyor](src/content/news/2026-12-11-honoring-human-rights-defenders.md) | İnsan Hakları Günü'nde OpenAI, yapay zeka kullanan insan hakları savunucuları için kaynaklar paylaştı. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-11-honoring-human-rights-defenders/) | [OpenAI News](https://openai.com/index/honoring-human-rights-defenders) |
 | `2026-12-09` | AI Research | [Çok ajanlı yönetişimin politik ekonomisi](src/content/news/2026-12-10-the-political-economy-of-multi-agent-governance.md) | Yapay zeka ajan grupları, bireysel olarak mantıklı hareket etseler bile birlikte başarısız olabilirler. Araştırmacı... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-10-the-political-economy-of-multi-agent-governance/) | [Anthropic Research](https://www.anthropic.com/research/multi-agent-governance) |
 | `2026-12-09` | LLMs & Foundation Models | [OpenAI ve Moonshot, şiddetle ilgili zararları önlemeye yardımcı olmak için erken müdahaleler sunmak üzere ortaklık kurdu](src/content/news/2026-12-09-openai-and-moonshot-partner-to-introduce.md) | OpenAI ve Moonshot, şiddetle ilgili zararları önlemeye yardımcı olmak için ChatGPT güvenlik önlemlerini sohbet içi ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-09-openai-and-moonshot-partner-to-introduce/) | [OpenAI News](https://openai.com/index/violence-interventions-in-chatgpt) |
 | `2026-12-09` | LLMs & Foundation Models | [Yapay zeka ne kadar su ve elektrik kullanıyor?](src/content/news/2026-12-10-how-much-water-and-electricity-does.md) | Yeni araştırmalar, ChatGPT ve Codex sorgularını yanıtlamak için kullanılan enerjiyi, suyu ve emisyonları tahmin edi... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-10-how-much-water-and-electricity-does/) | [OpenAI News](https://openai.com/index/how-much-water-and-electricity-does-ai-use) |
@@ -163,8 +165,6 @@ flowchart LR
 | `2026-12-04` | LLMs & Foundation Models | [Sierra, Codex ile 3 aylık çalışmayı 2 günde tamamladı](src/content/news/2026-12-04-sierra-completes-3-months-of-work.md) | Sierra, çalışanların yanıt bulmasına, toplantılara hazırlanmasına ve kod göndermesine yardımcı olan dahili bir yapa... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-04-sierra-completes-3-months-of-work/) | [OpenAI News](https://openai.com/business/customer-stories/sierra-internal-ai-codex) |
 | `2026-12-04` | AI Research | [Sınır Yapay Zekasını Hızlandırmak İçin Model Yeteneklerini Ölçmek](src/content/news/2026-12-04-measuring-model-capabilities-for-pacing-the.md) | Jared Kaplan, Anthropic'in ön eğitim kayıp eğrisini paylaşıyor ve kaybı sınır yapay zekasını hızlandırmak için kull... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-04-measuring-model-capabilities-for-pacing-the/) | [Anthropic Research](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) |
 | `2026-12-04` | LLMs & Foundation Models | [California kamu çalışanları için yapay zeka erişiminin genişletilmesi](src/content/news/2026-12-04-expanding-ai-access-for-californias-public.md) | Uygun California eyalet ve yerel kurumları, kullanıcı başına aylık platform ücreti ödemeden ve kullanımda yüzde 50 ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-04-expanding-ai-access-for-californias-public/) | [OpenAI News](https://openai.com/index/expanding-ai-access-california-government) |
-| `2026-12-04` | AI Research | [Taahhüt ayarı: Açıklamalı gerekçeler olmadan akıl yürütme modellerini eğitmek](src/content/news/2026-12-07-commitment-tuning-training-reasoning-models-without.md) | Google Cloud mühendisleri, modellerin açıklamalı gerekçelere ihtiyaç duymadan girdi-çıktı çiftlerinden karmaşık akı... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-07-commitment-tuning-training-reasoning-models-without/) | [Google Research](https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales) |
-| `2026-12-03` | LLMs & Foundation Models | [Kasım 2026'da duyurulan en son yapay zeka haberlerimiz](src/content/news/2026-12-06-the-latest-ai-news-we-announced.md) | Google, Gemini 4 Neon, Carbon ve Hydrogen'in piyasaya sürülmesi de dahil olmak üzere Kasım ayındaki en büyük güncel... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-06-the-latest-ai-news-we-announced/) | [Google DeepMind](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026) |
 
 </details>
 

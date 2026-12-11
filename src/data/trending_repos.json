@@ -2,89 +2,89 @@
   {
     "name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
-    "stars": 319416,
-    "stars_delta": 1534,
-    "forks": 46778,
+    "stars": 321302,
+    "stars_delta": 3420,
+    "forks": 47050,
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code...",
     "language": "JavaScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-07"
+    "pushed_at": "2026-12-10"
   },
   {
     "name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 207203,
-    "stars_delta": 1024,
-    "forks": 11985,
+    "stars": 209246,
+    "stars_delta": 3067,
+    "forks": 12190,
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "language": "JavaScript",
     "tag": "Foundation Models",
-    "pushed_at": "2026-11-22"
-  },
-  {
-    "name": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 218333,
-    "stars_delta": 606,
-    "forks": 11528,
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
-    "language": "TypeScript",
-    "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   },
   {
     "name": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 292323,
-    "stars_delta": 594,
-    "forks": 36719,
+    "stars": 293551,
+    "stars_delta": 1822,
+    "forks": 36925,
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "language": "TypeScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-05"
+    "pushed_at": "2026-12-11"
   },
   {
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 269284,
-    "stars_delta": 426,
-    "forks": 61438,
+    "stars": 270666,
+    "stars_delta": 1808,
+    "forks": 61851,
     "description": "The agent that grows with you",
     "language": "Python",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   },
   {
-    "name": "anomalyco/opencode",
-    "url": "https://github.com/anomalyco/opencode",
-    "stars": 231837,
-    "stars_delta": 346,
-    "forks": 31724,
-    "description": "The open source coding agent.",
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "stars": 219423,
+    "stars_delta": 1696,
+    "forks": 11565,
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
     "language": "TypeScript",
-    "tag": "Developer Tools",
-    "pushed_at": "2026-12-08"
+    "tag": "Autonomous Agents",
+    "pushed_at": "2026-12-11"
   },
   {
     "name": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
-    "stars": 91677,
-    "stars_delta": 105,
-    "forks": 14334,
+    "stars": 92861,
+    "stars_delta": 1289,
+    "forks": 14569,
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ...",
     "language": "TypeScript",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
+  },
+  {
+    "name": "anomalyco/opencode",
+    "url": "https://github.com/anomalyco/opencode",
+    "stars": 232511,
+    "stars_delta": 1020,
+    "forks": 31871,
+    "description": "The open source coding agent.",
+    "language": "TypeScript",
+    "tag": "Developer Tools",
+    "pushed_at": "2026-12-11"
   },
   {
     "name": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "stars": 81744,
-    "stars_delta": 93,
-    "forks": 6454,
+    "stars": 81917,
+    "stars_delta": 266,
+    "forks": 6482,
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS...",
     "language": "Python",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   }
 ]

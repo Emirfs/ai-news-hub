@@ -387,6 +387,7 @@
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/intuit",
     "https://openai.com/business/customer-stories/momentic",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/business/customer-stories/netomi-2026",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/business/customer-stories/pillsbury",
@@ -404,6 +405,7 @@
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "https://openai.com/index/expanding-our-salesforce-partnership",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+    "https://openai.com/index/honoring-human-rights-defenders",
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
     "https://openai.com/index/introducing-chatgpt-for-sales",
@@ -2742,6 +2744,16 @@
       "slug": "2026-12-11-investing-in-san-francisco",
       "date": "2026-12-10",
       "title": "Investing in San Francisco"
+    },
+    {
+      "slug": "2026-12-11-how-mozilla-used-gpt-6-cyber-to",
+      "date": "2026-12-11",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs"
+    },
+    {
+      "slug": "2026-12-11-honoring-human-rights-defenders",
+      "date": "2026-12-10",
+      "title": "Honoring human rights defenders"
     }
   ]
 }

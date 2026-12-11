@@ -1,90 +1,90 @@
 [
   {
-    "name": "mstar-project/mstar",
-    "url": "https://github.com/mstar-project/mstar",
-    "stars": 129,
-    "stars_delta": 4,
-    "forks": 52,
-    "description": "A high-performance, universal serving framework for any-to-any models. ",
+    "name": "ShuaixinHuang/awesome-robotics",
+    "url": "https://github.com/ShuaixinHuang/awesome-robotics",
+    "stars": 14,
+    "stars_delta": 1,
+    "forks": 6,
+    "description": "🤖 A curated collection of robotics and embodied AI resources, covering VLA models, humanoid robots, robotic arms, SLAM, simulation, and embe...",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   },
   {
-    "name": "kaanozhan/Frame",
-    "url": "https://github.com/kaanozhan/Frame",
-    "stars": 463,
+    "name": "agentclientprotocol/registry",
+    "url": "https://github.com/agentclientprotocol/registry",
+    "stars": 498,
     "stars_delta": 0,
-    "forks": 42,
-    "description": "ADE( Agentic Development Environment) The spec-driven environment for AI coding agents, where your planning becomes lasting, shared project ...",
-    "language": "JavaScript",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-08"
-  },
-  {
-    "name": "Changan-Su/Forsion",
-    "url": "https://github.com/Changan-Su/Forsion",
-    "stars": 233,
-    "stars_delta": 0,
-    "forks": 0,
-    "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
-    "language": "TypeScript",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-08"
-  },
-  {
-    "name": "fangrui202575/muse-canvas-deploy",
-    "url": "https://github.com/fangrui202575/muse-canvas-deploy",
-    "stars": 191,
-    "stars_delta": 0,
-    "forks": 35,
-    "description": "MuseCanvas local deployment package for Windows - give the one-line instruction to your AI and it installs the same canvas workstation.",
-    "language": "PowerShell",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-08"
-  },
-  {
-    "name": "ldbumble/taskuary",
-    "url": "https://github.com/ldbumble/taskuary",
-    "stars": 157,
-    "stars_delta": 0,
-    "forks": 60,
-    "description": "Your AI work partner. Mail, chats and tickets become one list in the right order; your agents do the work, and nothing goes out until you ap...",
+    "forks": 459,
+    "description": "Registry of agents implementing the Agent Client Protocol (ACP)",
     "language": "Python",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   },
   {
-    "name": "taskade/awesome-vibe-coding",
-    "url": "https://github.com/taskade/awesome-vibe-coding",
-    "stars": 148,
+    "name": "initMAX/zabbix-mcp-server",
+    "url": "https://github.com/initMAX/zabbix-mcp-server",
+    "stars": 261,
     "stars_delta": 0,
-    "forks": 193,
-    "description": "A curated list of vibe-coding tools and resources: build software with AI from plain-language prompts. Maintained by Taskade.",
+    "forks": 50,
+    "description": "MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, OAuth 2.1 + bearer auth, admin portal, PDF reports. Wor...",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   },
   {
-    "name": "benseverndev-oss/goldenmatch",
-    "url": "https://github.com/benseverndev-oss/goldenmatch",
-    "stars": 141,
+    "name": "daniel3303/Equibles",
+    "url": "https://github.com/daniel3303/Equibles",
+    "stars": 258,
     "stars_delta": 0,
-    "forks": 18,
-    "description": "Zero-config entity resolution feeding a durable identity layer: messy records from any source become stable golden entities, a Customer 360 ...",
-    "language": "Python",
+    "forks": 34,
+    "description": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trade...",
+    "language": "C#",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
   },
   {
-    "name": "objectstack-ai/objectstack",
-    "url": "https://github.com/objectstack-ai/objectstack",
-    "stars": 114,
+    "name": "DexForce/EmbodiChain",
+    "url": "https://github.com/DexForce/EmbodiChain",
+    "stars": 247,
     "stars_delta": 0,
-    "forks": 33,
-    "description": "The ontology is the software. One executable business ontology: AI writes it, the runtime runs it, agents operate it, you own it. Open proto...",
-    "language": "TypeScript",
+    "forks": 31,
+    "description": "Generative Simulation and Model Learning for Physical AI",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-11"
+  },
+  {
+    "name": "hivecommons/hive",
+    "url": "https://github.com/hivecommons/hive",
+    "stars": 102,
+    "stars_delta": 0,
+    "forks": 64,
+    "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro...",
+    "language": "Go",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-08"
+    "pushed_at": "2026-12-11"
+  },
+  {
+    "name": "MANMAY01-bug/windows-local-llm-kit",
+    "url": "https://github.com/MANMAY01-bug/windows-local-llm-kit",
+    "stars": 101,
+    "stars_delta": 0,
+    "forks": 50,
+    "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install,...",
+    "language": "Python",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-11"
+  },
+  {
+    "name": "dctanner/jelly",
+    "url": "https://github.com/dctanner/jelly",
+    "stars": 96,
+    "stars_delta": 0,
+    "forks": 11,
+    "description": "A local-first workspace for persistent AI agents. Built with Bun, React, SQLite, and Pi.",
+    "language": "TypeScript",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-11"
   }
 ]
