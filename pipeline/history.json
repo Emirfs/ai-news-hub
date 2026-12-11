@@ -411,6 +411,7 @@
     "https://openai.com/index/introducing-medchembench",
     "https://openai.com/index/introducing-openai-for-chile",
     "https://openai.com/index/introducing-shirudo",
+    "https://openai.com/index/investing-in-san-francisco-housing",
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "https://openai.com/index/lvmh-media-division-partnership",
     "https://openai.com/index/managing-frontier-ai-risk",
@@ -439,6 +440,7 @@
     "https://www.anthropic.com/claude-sonnet-5-5",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+    "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
     "https://www.anthropic.com/research/multi-agent-governance",
@@ -2730,6 +2732,16 @@
       "slug": "2026-12-10-the-political-economy-of-multi-agent-governance",
       "date": "2026-12-09",
       "title": "The political economy of multi-agent governance"
+    },
+    {
+      "slug": "2026-12-11-updating-the-alignment-and-ai-rd",
+      "date": "2026-12-10",
+      "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+    },
+    {
+      "slug": "2026-12-11-investing-in-san-francisco",
+      "date": "2026-12-10",
+      "title": "Investing in San Francisco"
     }
   ]
 }
