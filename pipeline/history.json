@@ -422,6 +422,7 @@
     "https://openai.com/index/openai-aws-reinvent-2026",
     "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "https://openai.com/index/perplexity-and-intelligence",
+    "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "https://openai.com/index/research-acceleration-jagged-frontier",
     "https://openai.com/index/science-at-the-frontier",
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
@@ -429,6 +430,7 @@
     "https://openai.com/index/the-silent-consensus",
     "https://openai.com/index/violence-interventions-in-chatgpt",
     "https://openai.com/index/vulnerability-response-with-ai",
+    "https://openai.com/policies/au-privacy-information",
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
     "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers",
     "https://spectrum.ieee.org/llms-for-chip-design",
@@ -2754,6 +2756,16 @@
       "slug": "2026-12-11-honoring-human-rights-defenders",
       "date": "2026-12-10",
       "title": "Honoring human rights defenders"
+    },
+    {
+      "slug": "2026-12-12-additional-privacy-information-for-australian-users",
+      "date": "2026-12-10",
+      "title": "Additional privacy information for Australian users"
+    },
+    {
+      "slug": "2026-12-12-reconstructing-molecular-structures-with-ai",
+      "date": "2026-12-10",
+      "title": "Reconstructing molecular structures with AI"
     }
   ]
 }
