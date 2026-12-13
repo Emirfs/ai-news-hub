@@ -284,6 +284,7 @@
     "https://arxiv.org/abs/2611.33303",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
@@ -446,6 +447,7 @@
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/research/2026-midterms",
+    "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
     "https://www.anthropic.com/research/multi-agent-governance",
     "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
@@ -2766,6 +2768,16 @@
       "slug": "2026-12-12-reconstructing-molecular-structures-with-ai",
       "date": "2026-12-10",
       "title": "Reconstructing molecular structures with AI"
+    },
+    {
+      "slug": "2026-12-13-understanding-the-acceleration-in-ai-capabilities",
+      "date": "2026-12-10",
+      "title": "Understanding the acceleration in AI capabilities"
+    },
+    {
+      "slug": "2026-12-13-these-organizations-are-applying-ai-to",
+      "date": "2026-12-10",
+      "title": "These organizations are applying AI to climate and nature solutions"
     }
   ]
 }
