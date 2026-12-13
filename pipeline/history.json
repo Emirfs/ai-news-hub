@@ -286,9 +286,11 @@
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+    "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
     "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
@@ -2778,6 +2780,16 @@
       "slug": "2026-12-13-these-organizations-are-applying-ai-to",
       "date": "2026-12-10",
       "title": "These organizations are applying AI to climate and nature solutions"
+    },
+    {
+      "slug": "2026-12-13-try-your-google-ai-ultra-plan",
+      "date": "2026-12-09",
+      "title": "Try your Google AI Ultra plan in eligible coding agents"
+    },
+    {
+      "slug": "2026-12-13-google-deepmind-and-cancer-research-uk",
+      "date": "2026-12-09",
+      "title": "Google DeepMind and Cancer Research UK are launching a new fellowship for data science."
     }
   ]
 }
