@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-433-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-434-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (433)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (434)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-11` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-14` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -115,6 +115,7 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-14` | Weekly Digest | 📋 **[Digest]** [Weekly AI Briefing (Week 50): 18 source-linked stories](src/content/news/2026-12-14-weekly-ai-briefing-w50.md) | A categorized digest of 18 AI developments across 2 domains, linked to primary sources. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-14-weekly-ai-briefing-w50/) | Neural Pulse |
 | `2026-12-11` | LLMs & Foundation Models | [How Mozilla used GPT-6 Cyber to find 146 Firefox bugs](src/content/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to.md) | Mozilla utilized GPT-6 Cyber to discover 146 Firefox bugs during approximately three weeks of testing. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to/) | [OpenAI News](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | `2026-12-10` | LLMs & Foundation Models | [Updating the alignment and AI R&D risk assessments from our August Risk Report](src/content/news/2026-12-11-updating-the-alignment-and-ai-rd.md) | The organization published two updates to its August 2026 Risk Report. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-11-updating-the-alignment-and-ai-rd/) | [Anthropic Newsroom](https://www.anthropic.com/news/risk-report-updates) |
 | `2026-12-10` | AI Research | [Understanding the acceleration in AI capabilities](src/content/news/2026-12-13-understanding-the-acceleration-in-ai-capabilities.md) | This article explores the circumstances that could cause the acceleration of artificial intelligence progress to co... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-13-understanding-the-acceleration-in-ai-capabilities/) | [Anthropic Research](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
@@ -134,17 +135,17 @@ flowchart LR
 | `2026-12-08` | LLMs & Foundation Models | [Perplexity builds and secures AI search with Codex and Daybreak](src/content/news/2026-12-08-perplexity-builds-and-secures-ai-search.md) | Perplexity users are completing complex tasks using GPT-6 Astra and GPT-6 Sol. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-08-perplexity-builds-and-secures-ai-search/) | [OpenAI News](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
 | `2026-12-08` | LLMs & Foundation Models | [Millennium expands access to OpenAI models and expertise](src/content/news/2026-12-08-millennium-expands-access-to-openai-models.md) | Millennium is expanding its access to ChatGPT and Codex through a multiyear agreement. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-08-millennium-expands-access-to-openai-models/) | [OpenAI News](https://openai.com/index/millennium-expands-openai-access) |
 | `2026-12-07` | LLMs & Foundation Models | [Join Google and Kaggle’s new AI Evaluation Intensive](src/content/news/2026-12-07-join-google-and-kaggles-new-ai.md) | Google is launching a new 5-Day AI Evaluation Intensive course in collaboration with Kaggle. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-07-join-google-and-kaggles-new-ai/) | [Google DeepMind](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
-| `2026-12-07` | AI Research | [Can coding agents accelerate social science?](src/content/news/2026-12-07-can-coding-agents-accelerate-social-science.md) | Researchers randomly provided 400 social scientists with access to Claude Code to observe its effects on their work... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-07-can-coding-agents-accelerate-social-science/) | [Anthropic Research](https://www.anthropic.com/research/social-science-rct) |
 
-> 📚 Looking for older coverage? Browse all **433** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **434** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `433` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `434` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-14` | Weekly Digest | 📋 **[Haftalık Bülten]** [Weekly AI Briefing (Week 50): 18 source-linked stories](src/content/news/2026-12-14-weekly-ai-briefing-w50.md) | A categorized digest of 18 AI developments across 2 domains, linked to primary sources. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-14-weekly-ai-briefing-w50/) | Neural Pulse |
 | `2026-12-11` | LLMs & Foundation Models | [Mozilla, 146 Firefox Hatasını Bulmak İçin GPT-6 Cyber'ı Nasıl Kullandı](src/content/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to.md) | Mozilla, GPT-6 Cyber ile yaptığı yaklaşık üç haftalık test süresince 146 Firefox hatası bulduğunu bildirdi. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-11-how-mozilla-used-gpt-6-cyber-to/) | [OpenAI News](https://openai.com/business/customer-stories/mozilla-firefox-security) |
 | `2026-12-10` | LLMs & Foundation Models | [Ağustos Risk Raporu'ndaki hizalama ve yapay zeka Ar-Ge risk değerlendirmelerinin güncellenmesi](src/content/news/2026-12-11-updating-the-alignment-and-ai-rd.md) | Ağustos 2026 Risk Raporu için hizalama ve otomatik yapay zeka araştırma ve geliştirmesinden kaynaklanan felaket ris... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-11-updating-the-alignment-and-ai-rd/) | [Anthropic Newsroom](https://www.anthropic.com/news/risk-report-updates) |
 | `2026-12-10` | AI Research | [Yapay zeka yeteneklerindeki ivmelenmeyi anlamak](src/content/news/2026-12-13-understanding-the-acceleration-in-ai-capabilities.md) | Yapay zeka gelişimindeki ivmelenmenin hangi koşullar altında devam etmesi gerektiği ve bu durumun dünyayı nereye gö... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-13-understanding-the-acceleration-in-ai-capabilities/) | [Anthropic Research](https://www.anthropic.com/research/acceleration-in-ai-capabilities) |
@@ -164,7 +165,6 @@ flowchart LR
 | `2026-12-08` | LLMs & Foundation Models | [Perplexity, Codex ve Daybreak ile Yapay Zeka Aramasını Geliştiriyor ve Güvenceye Alıyor](src/content/news/2026-12-08-perplexity-builds-and-secures-ai-search.md) | Perplexity kullanıcıları GPT-6 Astra ve GPT-6 Sol ile karmaşık görevleri tamamlarken, mühendisler Codex ve Daybreak... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-08-perplexity-builds-and-secures-ai-search/) | [OpenAI News](https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex) |
 | `2026-12-08` | LLMs & Foundation Models | [Millennium, OpenAI modellerine ve uzmanlığına erişimi genişletiyor](src/content/news/2026-12-08-millennium-expands-access-to-openai-models.md) | Millennium, çok yıllı bir anlaşma kapsamında ChatGPT ve Codex erişimini genişletiyor. OpenAI mühendisleri yatırım ş... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-08-millennium-expands-access-to-openai-models/) | [OpenAI News](https://openai.com/index/millennium-expands-openai-access) |
 | `2026-12-07` | LLMs & Foundation Models | [Google ve Kaggle'ın Yeni Yapay Zeka Değerlendirme Yoğun Eğitim Programına Katılın](src/content/news/2026-12-07-join-google-and-kaggles-new-ai.md) | Google, Kaggle ile birlikte yeni bir 5 Günlük Yapay Zeka Değerlendirme Yoğun Kursu başlatıyor ve kayıtlar şu anda a... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-07-join-google-and-kaggles-new-ai/) | [Google DeepMind](https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027) |
-| `2026-12-07` | AI Research | [Kodlama ajanları sosyal bilimi hızlandırabilir mi?](src/content/news/2026-12-07-can-coding-agents-accelerate-social-science.md) | Rastgele seçilen 400 sosyal bilimciye Claude Code erişimi verilmiş ve altı ay sonunda kontrol grubuna kıyasla %14 d... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-07-can-coding-agents-accelerate-social-science/) | [Anthropic Research](https://www.anthropic.com/research/social-science-rct) |
 
 </details>
 
