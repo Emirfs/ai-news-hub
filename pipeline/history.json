@@ -423,7 +423,9 @@
     "https://openai.com/index/lvmh-media-division-partnership",
     "https://openai.com/index/managing-frontier-ai-risk",
     "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "https://openai.com/index/meet-skydive",
     "https://openai.com/index/millennium-expands-openai-access",
+    "https://openai.com/index/norad-tracks-santa-2026",
     "https://openai.com/index/openai-aws-reinvent-2026",
     "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "https://openai.com/index/perplexity-and-intelligence",
@@ -2802,6 +2804,16 @@
       "slug": "2026-12-14-new-updates-to-synthid-detector",
       "date": "2026-12-10",
       "title": "New updates to SynthID Detector"
+    },
+    {
+      "slug": "2026-12-15-openai-and-norad-bring-more-holiday",
+      "date": "2026-12-14",
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+    },
+    {
+      "slug": "2026-12-15-meet-skydive",
+      "date": "2026-12-14",
+      "title": "Meet Skydive"
     }
   ]
 }
