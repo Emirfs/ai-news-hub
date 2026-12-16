@@ -388,6 +388,7 @@
     "https://news.ycombinator.com/item?id=48473166",
     "https://news.ycombinator.com/item?id=49624603",
     "https://openai.com/business/customer-stories/clay-plugins-openai",
+    "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/intuit",
@@ -406,6 +407,7 @@
     "https://openai.com/index/astra-law-6-2",
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "https://openai.com/index/combatting-adversarial-distillation",
+    "https://openai.com/index/dynamic-weird-machine-programming",
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -2826,6 +2828,16 @@
       "slug": "2026-12-16-policy-principles-for-embedding-independent-evaluators",
       "date": "2026-12-15",
       "title": "Policy principles for embedding independent evaluators in frontier AI companies"
+    },
+    {
+      "slug": "2026-12-16-how-deutsche-telekom-turns-conversation-into",
+      "date": "2026-12-16",
+      "title": "How Deutsche Telekom turns conversation into connection"
+    },
+    {
+      "slug": "2026-12-16-dynamic-weird-machine-programming",
+      "date": "2026-12-15",
+      "title": "Dynamic Weird Machine Programming"
     }
   ]
 }
