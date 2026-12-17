@@ -396,6 +396,7 @@
     "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/business/customer-stories/perfectted",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/business/customer-stories/pillsbury",
     "https://openai.com/business/customer-stories/revolut",
@@ -462,6 +463,7 @@
     "https://www.anthropic.com/news/risk-report-updates",
     "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+    "https://www.anthropic.com/research/economic-index-data-release-december-2026",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
     "https://www.anthropic.com/research/multi-agent-governance",
     "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
@@ -2862,6 +2864,16 @@
       "slug": "2026-12-17-ai-use-is-accelerating-so-is",
       "date": "2026-12-15",
       "title": "AI use is accelerating. So is the gap between companies."
+    },
+    {
+      "slug": "2026-12-17-perfectted-is-making-ai-everyones-advantage",
+      "date": "2026-12-17",
+      "title": "PerfectTed is making AI everyone’s advantage"
+    },
+    {
+      "slug": "2026-12-17-anthropic-economic-index-data-release-december",
+      "date": "2026-12-15",
+      "title": "Anthropic Economic Index data release: December 2026"
     }
   ]
 }
