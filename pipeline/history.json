@@ -414,6 +414,7 @@
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "https://openai.com/index/expanding-our-salesforce-partnership",
+    "https://openai.com/index/global-post-election-report",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "https://openai.com/index/honoring-human-rights-defenders",
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
@@ -435,6 +436,7 @@
     "https://openai.com/index/openai-aws-reinvent-2026",
     "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "https://openai.com/index/perplexity-and-intelligence",
+    "https://openai.com/index/preserving-human-understanding",
     "https://openai.com/index/reconstructing-molecular-structures-with-ai",
     "https://openai.com/index/research-acceleration-jagged-frontier",
     "https://openai.com/index/science-at-the-frontier",
@@ -2886,6 +2888,16 @@
       "slug": "2026-12-17-is-insurance-the-answer",
       "date": "2026-12-14",
       "title": "Is insurance the answer?"
+    },
+    {
+      "slug": "2026-12-17-global-post-election-report",
+      "date": "2026-12-17",
+      "title": "Global post-election report"
+    },
+    {
+      "slug": "2026-12-17-preserving-human-understanding-in-the-age",
+      "date": "2026-12-14",
+      "title": "Preserving human understanding in the age of superintelligence"
     }
   ]
 }
