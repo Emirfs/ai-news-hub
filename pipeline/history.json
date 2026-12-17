@@ -392,6 +392,7 @@
     "https://openai.com/business/customer-stories/godaddy",
     "https://openai.com/business/customer-stories/hebbia",
     "https://openai.com/business/customer-stories/intuit",
+    "https://openai.com/business/customer-stories/meesho-code-review-codex",
     "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/business/customer-stories/netomi-2026",
@@ -408,6 +409,7 @@
     "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
     "https://openai.com/index/combatting-adversarial-distillation",
     "https://openai.com/index/dynamic-weird-machine-programming",
+    "https://openai.com/index/enterprise-ai-in-2027",
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "https://openai.com/index/expanding-our-salesforce-partnership",
@@ -2850,6 +2852,16 @@
       "slug": "2026-12-16-the-judgement-bubble",
       "date": "2026-12-15",
       "title": "The judgement bubble"
+    },
+    {
+      "slug": "2026-12-17-how-meesho-lets-ai-clear-low-risk",
+      "date": "2026-12-15",
+      "title": "How Meesho lets AI clear low-risk pull requests"
+    },
+    {
+      "slug": "2026-12-17-ai-use-is-accelerating-so-is",
+      "date": "2026-12-15",
+      "title": "AI use is accelerating. So is the gap between companies."
     }
   ]
 }
