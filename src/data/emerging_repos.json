@@ -1,90 +1,90 @@
 [
   {
-    "name": "ShuaixinHuang/awesome-robotics",
-    "url": "https://github.com/ShuaixinHuang/awesome-robotics",
-    "stars": 14,
+    "name": "benseverndev-oss/goldenmatch",
+    "url": "https://github.com/benseverndev-oss/goldenmatch",
+    "stars": 142,
     "stars_delta": 1,
-    "forks": 6,
-    "description": "🤖 A curated collection of robotics and embodied AI resources, covering VLA models, humanoid robots, robotic arms, SLAM, simulation, and embe...",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-11"
-  },
-  {
-    "name": "agentclientprotocol/registry",
-    "url": "https://github.com/agentclientprotocol/registry",
-    "stars": 498,
-    "stars_delta": 0,
-    "forks": 459,
-    "description": "Registry of agents implementing the Agent Client Protocol (ACP)",
-    "language": "Python",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-11"
-  },
-  {
-    "name": "initMAX/zabbix-mcp-server",
-    "url": "https://github.com/initMAX/zabbix-mcp-server",
-    "stars": 261,
-    "stars_delta": 0,
-    "forks": 50,
-    "description": "MCP server for the complete Zabbix API - 256 tools, Zabbix 5.0 to 8.0, multi-server, OAuth 2.1 + bearer auth, admin portal, PDF reports. Wor...",
+    "forks": 21,
+    "description": "Zero-config entity resolution feeding a durable identity layer: messy records from any source become stable golden entities, a Customer 360 ...",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
-    "name": "daniel3303/Equibles",
-    "url": "https://github.com/daniel3303/Equibles",
-    "stars": 258,
+    "name": "Puzzaks/PAIOS",
+    "url": "https://github.com/Puzzaks/PAIOS",
+    "stars": 176,
     "stars_delta": 0,
-    "forks": 34,
-    "description": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trade...",
-    "language": "C#",
+    "forks": 18,
+    "description": "Run Gemini Nano 100% offline. A powerful, private, & open-source AI interface.",
+    "language": "Dart",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-17"
+  },
+  {
+    "name": "Sami-Uysal/awesome-open-ai-developer-tools",
+    "url": "https://github.com/Sami-Uysal/awesome-open-ai-developer-tools",
+    "stars": 94,
+    "stars_delta": 0,
+    "forks": 136,
+    "description": "A curated guide & directory for open-source AI devtools, local LLMs, autonomous agents, and SaaS alternatives. Built for modern AI developer...",
+    "language": "JavaScript",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
-    "name": "DexForce/EmbodiChain",
-    "url": "https://github.com/DexForce/EmbodiChain",
-    "stars": 247,
+    "name": "QWED-AI/qwed-verification",
+    "url": "https://github.com/QWED-AI/qwed-verification",
+    "stars": 81,
     "stars_delta": 0,
-    "forks": 31,
-    "description": "Generative Simulation and Model Learning for Physical AI",
+    "forks": 18,
+    "description": "Open-source AI verification infrastructure for deterministic verification of LLM outputs, tool calls, code, schemas, and agent state before ...",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-17"
+  },
+  {
+    "name": "jiangjin1999/awesome-multimodal-agentic-coding",
+    "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
+    "stars": 79,
+    "stars_delta": 0,
+    "forks": 4,
+    "description": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical world...",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
-    "name": "hivecommons/hive",
-    "url": "https://github.com/hivecommons/hive",
-    "stars": 102,
+    "name": "ratneshjha/local-director",
+    "url": "https://github.com/ratneshjha/local-director",
+    "stars": 62,
     "stars_delta": 0,
-    "forks": 64,
-    "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro...",
-    "language": "Go",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-11"
-  },
-  {
-    "name": "MANMAY01-bug/windows-local-llm-kit",
-    "url": "https://github.com/MANMAY01-bug/windows-local-llm-kit",
-    "stars": 101,
-    "stars_delta": 0,
-    "forks": 50,
-    "description": "Portable Windows exe for chatting with local GGUF models - just run it, pick a .gguf file, get a browser chat UI over localhost. No install,...",
+    "forks": 8,
+    "description": "Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM",
     "language": "Python",
     "tag": "Local AI",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
-    "name": "dctanner/jelly",
-    "url": "https://github.com/dctanner/jelly",
-    "stars": 96,
+    "name": "james-joobs/awesome-nvidia-physical-ai",
+    "url": "https://github.com/james-joobs/awesome-nvidia-physical-ai",
+    "stars": 56,
     "stars_delta": 0,
-    "forks": 11,
-    "description": "A local-first workspace for persistent AI agents. Built with Bun, React, SQLite, and Pi.",
-    "language": "TypeScript",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-11"
+    "forks": 5,
+    "description": "An independent bilingual guide to NVIDIA Physical AI. Find tools, models, and workflows for robotics, simulation, and autonomous driving.",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-17"
+  },
+  {
+    "name": "mobius-os/mobius",
+    "url": "https://github.com/mobius-os/mobius",
+    "stars": 44,
+    "stars_delta": 0,
+    "forks": 26,
+    "description": "Self-hosted AI agent that builds apps. Chat with a coding agent (Claude Code or Codex) that builds mini-apps, modifies its own UI, and gets ...",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-17"
   }
 ]

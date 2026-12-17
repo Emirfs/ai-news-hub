@@ -1,90 +1,90 @@
 [
   {
-    "name": "affaan-m/ECC",
-    "url": "https://github.com/affaan-m/ECC",
-    "stars": 321302,
-    "stars_delta": 3420,
-    "forks": 47050,
-    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code...",
-    "language": "JavaScript",
-    "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-10"
-  },
-  {
     "name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 209246,
-    "stars_delta": 3067,
-    "forks": 12190,
+    "stars": 215218,
+    "stars_delta": 9039,
+    "forks": 12611,
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "language": "JavaScript",
     "tag": "Foundation Models",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-14"
   },
   {
-    "name": "deepseek-ai/deepseek-harness",
-    "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 293551,
-    "stars_delta": 1822,
-    "forks": 36925,
-    "description": "DeepSeek Harness: Everything is a Plugin.",
-    "language": "TypeScript",
+    "name": "affaan-m/ECC",
+    "url": "https://github.com/affaan-m/ECC",
+    "stars": 324231,
+    "stars_delta": 6349,
+    "forks": 47411,
+    "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code...",
+    "language": "JavaScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 270666,
-    "stars_delta": 1808,
-    "forks": 61851,
+    "stars": 273827,
+    "stars_delta": 4969,
+    "forks": 62507,
     "description": "The agent that grows with you",
     "language": "Python",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
-    "name": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 219423,
-    "stars_delta": 1696,
-    "forks": 11565,
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
+    "name": "deepseek-ai/deepseek-harness",
+    "url": "https://github.com/deepseek-ai/deepseek-harness",
+    "stars": 296578,
+    "stars_delta": 4849,
+    "forks": 37300,
+    "description": "DeepSeek Harness: Everything is a Plugin.",
     "language": "TypeScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
     "name": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
-    "stars": 92861,
-    "stars_delta": 1289,
-    "forks": 14569,
+    "stars": 95365,
+    "stars_delta": 3793,
+    "forks": 14613,
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ...",
     "language": "TypeScript",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
+  },
+  {
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "stars": 221312,
+    "stars_delta": 3585,
+    "forks": 11637,
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
+    "language": "TypeScript",
+    "tag": "Autonomous Agents",
+    "pushed_at": "2026-12-17"
   },
   {
     "name": "anomalyco/opencode",
     "url": "https://github.com/anomalyco/opencode",
-    "stars": 232511,
-    "stars_delta": 1020,
-    "forks": 31871,
+    "stars": 233810,
+    "stars_delta": 2319,
+    "forks": 32125,
     "description": "The open source coding agent.",
-    "language": "TypeScript",
+    "language": "Rust",
     "tag": "Developer Tools",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   },
   {
     "name": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "stars": 81917,
-    "stars_delta": 266,
-    "forks": 6482,
+    "stars": 82223,
+    "stars_delta": 572,
+    "forks": 6521,
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS...",
     "language": "Python",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-11"
+    "pushed_at": "2026-12-17"
   }
 ]

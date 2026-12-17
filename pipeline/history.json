@@ -424,6 +424,7 @@
     "https://openai.com/index/introducing-openai-for-chile",
     "https://openai.com/index/introducing-shirudo",
     "https://openai.com/index/investing-in-san-francisco-housing",
+    "https://openai.com/index/is-insurance-the-answer",
     "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership",
     "https://openai.com/index/lvmh-media-division-partnership",
     "https://openai.com/index/managing-frontier-ai-risk",
@@ -464,6 +465,7 @@
     "https://www.anthropic.com/research/2026-midterms",
     "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
     "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+    "https://www.anthropic.com/research/economic-index-december-2026-report",
     "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
     "https://www.anthropic.com/research/multi-agent-governance",
     "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
@@ -2874,6 +2876,16 @@
       "slug": "2026-12-17-anthropic-economic-index-data-release-december",
       "date": "2026-12-15",
       "title": "Anthropic Economic Index data release: December 2026"
+    },
+    {
+      "slug": "2026-12-17-anthropic-economic-index-report-undercurrents",
+      "date": "2026-12-15",
+      "title": "Anthropic Economic Index report: Undercurrents"
+    },
+    {
+      "slug": "2026-12-17-is-insurance-the-answer",
+      "date": "2026-12-14",
+      "title": "Is insurance the answer?"
     }
   ]
 }

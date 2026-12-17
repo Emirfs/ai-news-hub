@@ -19,15 +19,25 @@
     "last_seen": "2026-12-08",
     "stars": 233
   },
+  "DenisovAV/litetune": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 11
+  },
   "DexForce/EmbodiChain": {
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
     "stars": 247
   },
   "DietrichGebert/ponytail": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 206179
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 215218
+  },
+  "Govcraft/emergent": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 24
   },
   "HG-ha/Argusai": {
     "baseline_date": "2026-12-07",
@@ -80,13 +90,23 @@
     "stars": 40
   },
   "NousResearch/hermes-agent": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 268858
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 273827
+  },
+  "NoviceBulwark/ai-text-to-cad-generator": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 11
+  },
+  "Puzzaks/PAIOS": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 176
   },
   "QWED-AI/qwed-verification": {
-    "baseline_date": "2026-12-08",
-    "last_seen": "2026-12-08",
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
     "stars": 81
   },
   "QuoteMem/QuoteMem": {
@@ -109,15 +129,20 @@
     "last_seen": "2026-12-07",
     "stars": 350
   },
+  "Sami-Uysal/awesome-open-ai-developer-tools": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 94
+  },
   "ShuaixinHuang/awesome-robotics": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-11",
     "stars": 13
   },
   "affaan-m/ECC": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 317882
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 324231
   },
   "agentclientprotocol/registry": {
     "baseline_date": "2026-12-11",
@@ -125,14 +150,24 @@
     "stars": 498
   },
   "anomalyco/opencode": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 231491
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 233810
+  },
+  "aomi-labs/aomi": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 15
+  },
+  "ariftahab/path-of-assistant": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 17
   },
   "benseverndev-oss/goldenmatch": {
-    "baseline_date": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "stars": 141
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 142
   },
   "bigduu/Bamboo-agent": {
     "baseline_date": "2026-12-07",
@@ -160,9 +195,9 @@
     "stars": 96
   },
   "deepseek-ai/deepseek-harness": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 291729
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 296578
   },
   "doodersrage/castcut": {
     "baseline_date": "2026-12-11",
@@ -180,9 +215,9 @@
     "stars": 191
   },
   "firecrawl/firecrawl": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 217727
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 221312
   },
   "gitlabhq/orbit-knowledge-graph": {
     "baseline_date": "2026-12-11",
@@ -190,9 +225,14 @@
     "stars": 68
   },
   "headroomlabs-ai/headroom": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 81651
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 82223
+  },
+  "henrykbrzoska/bebok": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 16
   },
   "hivecommons/hive": {
     "baseline_date": "2026-12-11",
@@ -214,20 +254,40 @@
     "last_seen": "2026-12-08",
     "stars": 55
   },
+  "james-joobs/awesome-nvidia-physical-ai": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 56
+  },
+  "jekajeka2/crosswalk.to": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 26
+  },
+  "jiangjin1999/awesome-multimodal-agentic-coding": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 79
+  },
   "kaanozhan/Frame": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
     "stars": 463
   },
   "koala73/worldmonitor": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 91572
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 95365
   },
   "ldbumble/taskuary": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
     "stars": 157
+  },
+  "leeovery/agentic-skills": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 15
   },
   "madebyzan/knovum": {
     "baseline_date": "2026-12-07",
@@ -248,6 +308,11 @@
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
     "stars": 32
+  },
+  "mobius-os/mobius": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 44
   },
   "modelscript/modelscript": {
     "baseline_date": "2026-12-08",
@@ -270,14 +335,19 @@
     "stars": 236
   },
   "punkpeye/awesome-mcp-servers": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 98898
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 99304
   },
   "qaml-ai/run": {
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
     "stars": 35
+  },
+  "ratneshjha/local-director": {
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 62
   },
   "rookiestar28/ComfyUI_Text_Processor": {
     "baseline_date": "2026-12-07",
@@ -320,9 +390,9 @@
     "stars": 33
   },
   "ultraworkers/claw-code": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 194629
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 194379
   },
   "utkualsir/sharkyclips": {
     "baseline_date": "2026-12-07",
@@ -335,8 +405,8 @@
     "stars": 58
   },
   "zylon-ai/private-gpt": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-11",
-    "stars": 57666
+    "baseline_date": "2026-12-17",
+    "last_seen": "2026-12-17",
+    "stars": 57684
   }
 }
