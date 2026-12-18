@@ -419,12 +419,14 @@
     "https://openai.com/index/expanding-ai-access-california-government",
     "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
     "https://openai.com/index/expanding-our-salesforce-partnership",
+    "https://openai.com/index/faster-inference-with-etched",
     "https://openai.com/index/global-post-election-report",
     "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
     "https://openai.com/index/honoring-human-rights-defenders",
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
     "https://openai.com/index/how-we-built-intelligent-ui",
+    "https://openai.com/index/human-oversight-of-ai-research",
     "https://openai.com/index/introducing-chatgpt-for-sales",
     "https://openai.com/index/introducing-gpt-6-2-astra-sol",
     "https://openai.com/index/introducing-gpt-live-1-2",
@@ -2946,6 +2948,16 @@
       "slug": "2026-12-18-introducing-gpt-live-12-with-full-duplex-video",
       "date": "2026-12-18",
       "title": "Introducing GPT-Live-1.2 with full-duplex video"
+    },
+    {
+      "slug": "2026-12-18-staying-in-the-loop-measuring-human",
+      "date": "2026-12-18",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+    },
+    {
+      "slug": "2026-12-18-from-better-models-to-faster-inference",
+      "date": "2026-12-18",
+      "title": "From better models to faster inference with Etched"
     }
   ]
 }
