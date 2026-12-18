@@ -288,6 +288,7 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
     "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
@@ -462,6 +463,7 @@
     "https://twitter.com/ylecun/status/1793326904692428907",
     "https://www.anthropic.com/claude-haiku-5-5",
     "https://www.anthropic.com/claude-sonnet-5-5",
+    "https://www.anthropic.com/conjectures",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
@@ -2922,6 +2924,16 @@
       "slug": "2026-12-18-lyria-4-evolving-music-generation-into",
       "date": "2026-12-15",
       "title": "Lyria 4: Evolving music generation into co-production"
+    },
+    {
+      "slug": "2026-12-18-introducing-claude-conjectures",
+      "date": "2026-12-17",
+      "title": "Introducing Claude Conjectures"
+    },
+    {
+      "slug": "2026-12-18-how-gemini-4-is-helping-scientists",
+      "date": "2026-12-15",
+      "title": "How Gemini 4 is helping scientists accelerate their research"
     }
   ]
 }
