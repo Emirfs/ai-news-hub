@@ -282,6 +282,7 @@
     "https://arxiv.org/abs/2611.33190",
     "https://arxiv.org/abs/2611.33263",
     "https://arxiv.org/abs/2611.33303",
+    "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/ai-planet-accelerator-demo-day-2026",
@@ -396,6 +397,7 @@
     "https://openai.com/business/customer-stories/momentic",
     "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/business/customer-stories/netomi-2026",
+    "https://openai.com/business/customer-stories/ollive-ai-decisions-api",
     "https://openai.com/business/customer-stories/perfectted",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/business/customer-stories/pillsbury",
@@ -2898,6 +2900,16 @@
       "slug": "2026-12-17-preserving-human-understanding-in-the-age",
       "date": "2026-12-14",
       "title": "Preserving human understanding in the age of superintelligence"
+    },
+    {
+      "slug": "2026-12-18-ollive-ai-keeps-agents-in-check",
+      "date": "2026-12-14",
+      "title": "Ollive AI keeps agents in check with the Decisions API and Codex"
+    },
+    {
+      "slug": "2026-12-18-a-new-fund-to-help-scientists",
+      "date": "2026-12-17",
+      "title": "A new fund to help scientists validate AI-generated ideas"
     }
   ]
 }

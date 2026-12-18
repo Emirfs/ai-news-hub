@@ -1,90 +1,90 @@
 [
   {
+    "name": "open-nvr/open-nvr",
+    "url": "https://github.com/open-nvr/open-nvr",
+    "stars": 260,
+    "stars_delta": 24,
+    "forks": 53,
+    "description": "Open vision AI platform for the cameras you already have. Records like an NVR, runs any AI model through one open contract, and ships apps: ...",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-18"
+  },
+  {
+    "name": "cortexkit/aft",
+    "url": "https://github.com/cortexkit/aft",
+    "stars": 355,
+    "stars_delta": 0,
+    "forks": 51,
+    "description": "Give your agent a proper IDE and OS. The sensorimotor cortex for coding agents (OpenCode + Pi), part of CortexKit: symbol-aware edits, seman...",
+    "language": "Rust",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-18"
+  },
+  {
+    "name": "llm4s/llm4s",
+    "url": "https://github.com/llm4s/llm4s",
+    "stars": 296,
+    "stars_delta": 0,
+    "forks": 180,
+    "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and ...",
+    "language": "Scala",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-18"
+  },
+  {
+    "name": "taskdeskdev/taskdesk",
+    "url": "https://github.com/taskdeskdev/taskdesk",
+    "stars": 193,
+    "stars_delta": 0,
+    "forks": 445,
+    "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model,...",
+    "language": "TypeScript",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-18"
+  },
+  {
     "name": "benseverndev-oss/goldenmatch",
     "url": "https://github.com/benseverndev-oss/goldenmatch",
     "stars": 142,
-    "stars_delta": 1,
+    "stars_delta": 0,
     "forks": 21,
     "description": "Zero-config entity resolution feeding a durable identity layer: messy records from any source become stable golden entities, a Customer 360 ...",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-17"
+    "pushed_at": "2026-12-18"
   },
   {
-    "name": "Puzzaks/PAIOS",
-    "url": "https://github.com/Puzzaks/PAIOS",
-    "stars": 176,
+    "name": "nitrictech/sugabots",
+    "url": "https://github.com/nitrictech/sugabots",
+    "stars": 103,
     "stars_delta": 0,
     "forks": 18,
-    "description": "Run Gemini Nano 100% offline. A powerful, private, & open-source AI interface.",
-    "language": "Dart",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-17"
-  },
-  {
-    "name": "Sami-Uysal/awesome-open-ai-developer-tools",
-    "url": "https://github.com/Sami-Uysal/awesome-open-ai-developer-tools",
-    "stars": 94,
-    "stars_delta": 0,
-    "forks": 136,
-    "description": "A curated guide & directory for open-source AI devtools, local LLMs, autonomous agents, and SaaS alternatives. Built for modern AI developer...",
-    "language": "JavaScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-17"
-  },
-  {
-    "name": "QWED-AI/qwed-verification",
-    "url": "https://github.com/QWED-AI/qwed-verification",
-    "stars": 81,
-    "stars_delta": 0,
-    "forks": 18,
-    "description": "Open-source AI verification infrastructure for deterministic verification of LLM outputs, tool calls, code, schemas, and agent state before ...",
-    "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-17"
-  },
-  {
-    "name": "jiangjin1999/awesome-multimodal-agentic-coding",
-    "url": "https://github.com/jiangjin1999/awesome-multimodal-agentic-coding",
-    "stars": 79,
-    "stars_delta": 0,
-    "forks": 4,
-    "description": "A curated list of 640+ papers and tools on multimodal coding agents: visual feedback → models as tools → bridging digital and physical world...",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-17"
-  },
-  {
-    "name": "ratneshjha/local-director",
-    "url": "https://github.com/ratneshjha/local-director",
-    "stars": 62,
-    "stars_delta": 0,
-    "forks": 8,
-    "description": "Turn a story into a storyboard, stills and AI video clips with ComfyUI and a local LLM",
-    "language": "Python",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-17"
-  },
-  {
-    "name": "james-joobs/awesome-nvidia-physical-ai",
-    "url": "https://github.com/james-joobs/awesome-nvidia-physical-ai",
-    "stars": 56,
-    "stars_delta": 0,
-    "forks": 5,
-    "description": "An independent bilingual guide to NVIDIA Physical AI. Find tools, models, and workflows for robotics, simulation, and autonomous driving.",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-17"
-  },
-  {
-    "name": "mobius-os/mobius",
-    "url": "https://github.com/mobius-os/mobius",
-    "stars": 44,
-    "stars_delta": 0,
-    "forks": 26,
-    "description": "Self-hosted AI agent that builds apps. Chat with a coding agent (Claude Code or Codex) that builds mini-apps, modifies its own UI, and gets ...",
-    "language": "Python",
+    "description": "A self-hosted workspace where people and AI agents work together",
+    "language": "TypeScript",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-17"
+    "pushed_at": "2026-12-18"
+  },
+  {
+    "name": "styles01/sparkrun-recipes",
+    "url": "https://github.com/styles01/sparkrun-recipes",
+    "stars": 97,
+    "stars_delta": 0,
+    "forks": 7,
+    "description": "Canonical sparkrun recipes & runbooks for NVIDIA DGX Spark — Qwen, DeepSeek, GLM, Nemotron and other local AI models (EXL3 quants, serving r...",
+    "language": "Python",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-18"
+  },
+  {
+    "name": "carbure-org/Carbure",
+    "url": "https://github.com/carbure-org/Carbure",
+    "stars": 42,
+    "stars_delta": 0,
+    "forks": 10,
+    "description": "Self-hosted household budget app: automatic bank sync (woob), auto-categorization, monthly budgets, trends, iPhone push alerts and a read-on...",
+    "language": "PHP",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-18"
   }
 ]
