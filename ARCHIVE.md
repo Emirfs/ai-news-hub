@@ -1,9 +1,11 @@
 # 📚 Neural Pulse — Complete News Archive
 
-> **Total indexed stories:** `458` | **Latest story date:** `2026-12-17` | [Back to README](README.md)
+> **Total indexed stories:** `460` | **Latest story date:** `2026-12-18` | [Back to README](README.md)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-18` | LLMs & Foundation Models | [Introducing GPT-Live-1.2 with full-duplex video](src/content/news/2026-12-18-introducing-gpt-live-12-with-full-duplex-video.md) | GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-introducing-gpt-live-12-with-full-duplex-video/) | [OpenAI News](https://openai.com/index/introducing-gpt-live-1-2) |
+| `2026-12-18` | LLMs & Foundation Models | [How we built Intelligent UI in ChatGPT](src/content/news/2026-12-18-how-we-built-intelligent-ui-in.md) | OpenAI details the creation of Intelligent UI in ChatGPT. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-how-we-built-intelligent-ui-in/) | [OpenAI News](https://openai.com/index/how-we-built-intelligent-ui) |
 | `2026-12-17` | LLMs & Foundation Models | [PerfectTed is making AI everyone’s advantage](src/content/news/2026-12-17-perfectted-is-making-ai-everyones-advantage.md) | PerfectTed utilizes ChatGPT, Codex, and the OpenAI API to unlock creativity and automate workflows. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-17-perfectted-is-making-ai-everyones-advantage/) | [OpenAI News](https://openai.com/business/customer-stories/perfectted) |
 | `2026-12-17` | AI Research | [Mistral 5. Nano and Flash](src/content/news/2026-12-18-mistral-5-nano-and-flash.md) | Mistral 5. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-mistral-5-nano-and-flash/) | [mistral.ai](https://mistral.ai/news/mistral-5) |
 | `2026-12-17` | LLMs & Foundation Models | [Introducing Claude Conjectures](src/content/news/2026-12-18-introducing-claude-conjectures.md) | Anthropic has introduced Claude Conjectures, an open catalog of promising ideas in biology discovered using Claude. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-introducing-claude-conjectures/) | [Anthropic](https://www.anthropic.com/conjectures) |

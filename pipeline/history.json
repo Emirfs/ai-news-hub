@@ -424,8 +424,10 @@
     "https://openai.com/index/honoring-human-rights-defenders",
     "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
     "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast",
+    "https://openai.com/index/how-we-built-intelligent-ui",
     "https://openai.com/index/introducing-chatgpt-for-sales",
     "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "https://openai.com/index/introducing-gpt-live-1-2",
     "https://openai.com/index/introducing-medchembench",
     "https://openai.com/index/introducing-openai-for-chile",
     "https://openai.com/index/introducing-shirudo",
@@ -2934,6 +2936,16 @@
       "slug": "2026-12-18-how-gemini-4-is-helping-scientists",
       "date": "2026-12-15",
       "title": "How Gemini 4 is helping scientists accelerate their research"
+    },
+    {
+      "slug": "2026-12-18-how-we-built-intelligent-ui-in",
+      "date": "2026-12-18",
+      "title": "How we built Intelligent UI in ChatGPT"
+    },
+    {
+      "slug": "2026-12-18-introducing-gpt-live-12-with-full-duplex-video",
+      "date": "2026-12-18",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video"
     }
   ]
 }
