@@ -391,6 +391,7 @@
     "https://news.ycombinator.com/item?id=47895029",
     "https://news.ycombinator.com/item?id=48473166",
     "https://news.ycombinator.com/item?id=49624603",
+    "https://openai.com/business/customer-stories/abundance-wealth-counselors",
     "https://openai.com/business/customer-stories/clay-plugins-openai",
     "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
     "https://openai.com/business/customer-stories/godaddy",
@@ -469,6 +470,7 @@
     "https://www.anthropic.com/claude-sonnet-5-5",
     "https://www.anthropic.com/conjectures",
     "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+    "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "https://www.anthropic.com/news/joint-statement-cryptography",
     "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
     "https://www.anthropic.com/news/model-hardware-standard-arm",
@@ -2958,6 +2960,16 @@
       "slug": "2026-12-18-from-better-models-to-faster-inference",
       "date": "2026-12-18",
       "title": "From better models to faster inference with Etched"
+    },
+    {
+      "slug": "2026-12-19-expanding-our-safeguards-on-ai-research",
+      "date": "2026-12-18",
+      "title": "Expanding our safeguards on AI research"
+    },
+    {
+      "slug": "2026-12-19-how-a-small-wealth-firm-puts",
+      "date": "2026-12-18",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work"
     }
   ]
 }
