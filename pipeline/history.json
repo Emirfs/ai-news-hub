@@ -293,12 +293,14 @@
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
     "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
     "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+    "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026",
     "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026",
     "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
     "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
     "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
     "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+    "https://blog.google/products-and-platforms/products/search/google-finance-ios-app",
     "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
     "https://blogs.nvidia.com/blog/20-years-cuda",
     "https://blogs.nvidia.com/blog/ai-breast-cancer-startups",
@@ -2994,6 +2996,16 @@
       "slug": "2026-12-19-googles-2026-year-in-review-research",
       "date": "2026-12-18",
       "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+    },
+    {
+      "slug": "2026-12-19-how-scientists-really-use-ai-according",
+      "date": "2026-12-15",
+      "title": "How scientists really use AI, according to new data"
+    },
+    {
+      "slug": "2026-12-19-try-the-new-google-finance-app",
+      "date": "2026-12-17",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights."
     }
   ]
 }
