@@ -1,90 +1,90 @@
 [
   {
-    "name": "open-nvr/open-nvr",
-    "url": "https://github.com/open-nvr/open-nvr",
-    "stars": 260,
-    "stars_delta": 24,
-    "forks": 53,
-    "description": "Open vision AI platform for the cameras you already have. Records like an NVR, runs any AI model through one open contract, and ships apps: ...",
-    "language": "Python",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-18"
+    "name": "hivecommons/hive",
+    "url": "https://github.com/hivecommons/hive",
+    "stars": 105,
+    "stars_delta": 3,
+    "forks": 66,
+    "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro...",
+    "language": "Go",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-19"
   },
   {
-    "name": "cortexkit/aft",
-    "url": "https://github.com/cortexkit/aft",
+    "name": "Knuckles92/OpenWhisper",
+    "url": "https://github.com/Knuckles92/OpenWhisper",
     "stars": 355,
     "stars_delta": 0,
-    "forks": 51,
-    "description": "Give your agent a proper IDE and OS. The sensorimotor cortex for coding agents (OpenCode + Pi), part of CortexKit: symbol-aware edits, seman...",
-    "language": "Rust",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-18"
-  },
-  {
-    "name": "llm4s/llm4s",
-    "url": "https://github.com/llm4s/llm4s",
-    "stars": 296,
-    "stars_delta": 0,
-    "forks": 180,
-    "description": "Scala 3 and JVM toolkit for LLM applications: one client for OpenAI, Anthropic, Gemini, Ollama and more, with agents, tool calling, RAG and ...",
-    "language": "Scala",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-18"
-  },
-  {
-    "name": "taskdeskdev/taskdesk",
-    "url": "https://github.com/taskdeskdev/taskdesk",
-    "stars": 193,
-    "stars_delta": 0,
-    "forks": 445,
-    "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model,...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-18"
-  },
-  {
-    "name": "benseverndev-oss/goldenmatch",
-    "url": "https://github.com/benseverndev-oss/goldenmatch",
-    "stars": 142,
-    "stars_delta": 0,
-    "forks": 21,
-    "description": "Zero-config entity resolution feeding a durable identity layer: messy records from any source become stable golden entities, a Customer 360 ...",
-    "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-18"
-  },
-  {
-    "name": "nitrictech/sugabots",
-    "url": "https://github.com/nitrictech/sugabots",
-    "stars": 103,
-    "stars_delta": 0,
-    "forks": 18,
-    "description": "A self-hosted workspace where people and AI agents work together",
-    "language": "TypeScript",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-18"
-  },
-  {
-    "name": "styles01/sparkrun-recipes",
-    "url": "https://github.com/styles01/sparkrun-recipes",
-    "stars": 97,
-    "stars_delta": 0,
-    "forks": 7,
-    "description": "Canonical sparkrun recipes & runbooks for NVIDIA DGX Spark — Qwen, DeepSeek, GLM, Nemotron and other local AI models (EXL3 quants, serving r...",
+    "forks": 61,
+    "description": "Local-first desktop app for dictation, meeting notes, audio files, and narrated walkthroughs on Windows, macOS, and Linux. Runs Parakeet, Wh...",
     "language": "Python",
     "tag": "Local AI",
-    "pushed_at": "2026-12-18"
+    "pushed_at": "2026-12-19"
   },
   {
-    "name": "carbure-org/Carbure",
-    "url": "https://github.com/carbure-org/Carbure",
-    "stars": 42,
+    "name": "jmagly/aiwg",
+    "url": "https://github.com/jmagly/aiwg",
+    "stars": 238,
+    "stars_delta": 0,
+    "forks": 38,
+    "description": "Reusable project context and specialist workflows for the AI tools you already use. Agents, skills, rules and MCP tools for Claude Code, Cod...",
+    "language": "TypeScript",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-19"
+  },
+  {
+    "name": "cramt/m365-copilot-proxy",
+    "url": "https://github.com/cramt/m365-copilot-proxy",
+    "stars": 226,
+    "stars_delta": 0,
+    "forks": 64,
+    "description": "OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you already have as a backend for pi, openclaw and other coding ...",
+    "language": "TypeScript",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-19"
+  },
+  {
+    "name": "alokemajumder/pfsense-mcp-server",
+    "url": "https://github.com/alokemajumder/pfsense-mcp-server",
+    "stars": 130,
+    "stars_delta": 0,
+    "forks": 32,
+    "description": "Model Context Protocol (MCP) server for pfSense firewall management. Control firewall rules, VPNs, DNS, DHCP and diagnostics in natural lang...",
+    "language": "Python",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-19"
+  },
+  {
+    "name": "wansui976/CoursePilot",
+    "url": "https://github.com/wansui976/CoursePilot",
+    "stars": 125,
+    "stars_delta": 0,
+    "forks": 12,
+    "description": "开源、本地优先的 AI 网课学习工作台：字幕、笔记、脑图、课件 OCR、带出处问答与间隔复习 | Local-first AI study workbench for video courses",
+    "language": "Rust",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-19"
+  },
+  {
+    "name": "WenyuChiou/agent-board",
+    "url": "https://github.com/WenyuChiou/agent-board",
+    "stars": 67,
     "stars_delta": 0,
     "forks": 10,
-    "description": "Self-hosted household budget app: automatic bank sync (woob), auto-categorization, monthly budgets, trends, iPhone push alerts and a read-on...",
-    "language": "PHP",
+    "description": "A local dashboard for AI agents that shows what each one is doing and which one is waiting on you. Works with Claude Code, Codex, Antigravit...",
+    "language": "JavaScript",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-18"
+    "pushed_at": "2026-12-19"
+  },
+  {
+    "name": "arjan/awesome-agent-sandboxes",
+    "url": "https://github.com/arjan/awesome-agent-sandboxes",
+    "stars": 63,
+    "stars_delta": 0,
+    "forks": 67,
+    "description": "A curated list of code-execution sandboxing solutions for AI/LLM agents",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-19"
   }
 ]
