@@ -1,9 +1,10 @@
 # 📚 Neural Pulse — Complete News Archive
 
-> **Total indexed stories:** `480` | **Latest story date:** `2026-12-18` | [Back to README](README.md)
+> **Total indexed stories:** `481` | **Latest story date:** `2026-12-20` | [Back to README](README.md)
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-20` | Weekly Digest | 📋 **[Digest]** [Weekly AI Briefing (Week 50): 44 source-linked stories](src/content/news/2026-12-20-weekly-ai-briefing-w50.md) | A categorized digest of 44 AI developments across 3 domains, linked to primary sources. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-weekly-ai-briefing-w50/) | Neural Pulse |
 | `2026-12-18` | AI Research | [Staying in the loop: Measuring human oversight of agent-mediated AI research](src/content/news/2026-12-18-staying-in-the-loop-measuring-human.md) | OpenAI is measuring human oversight in AI research by tracking decisions made by Codex during experiment design. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-staying-in-the-loop-measuring-human/) | [OpenAI News](https://openai.com/index/human-oversight-of-ai-research) |
 | `2026-12-18` | LLMs & Foundation Models | [Qodo reviews code 1.5x as fast with 50% fewer tokens](src/content/news/2026-12-19-qodo-reviews-code-15x-as-fast.md) | GPT-5.6 improves review speed and reduces token usage relative to GPT-5.5, while GPT-6 increases user action on bug... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-19-qodo-reviews-code-15x-as-fast/) | [OpenAI News](https://openai.com/business/customer-stories/qodo) |
 | `2026-12-18` | Open Source AI | [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](src/content/news/2026-12-20-pytorch-and-vllm-partner-with-hugging.md) | PyTorch and vLLM have partnered with Hugging Face to release Xet-optimized container images. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-and-vllm-partner-with-hugging/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images) |

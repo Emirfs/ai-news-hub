@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-480-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-481-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (480)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (481)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-18` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-20` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -115,6 +115,7 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-20` | Weekly Digest | 📋 **[Digest]** [Weekly AI Briefing (Week 50): 44 source-linked stories](src/content/news/2026-12-20-weekly-ai-briefing-w50.md) | A categorized digest of 44 AI developments across 3 domains, linked to primary sources. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-weekly-ai-briefing-w50/) | Neural Pulse |
 | `2026-12-18` | AI Research | [Staying in the loop: Measuring human oversight of agent-mediated AI research](src/content/news/2026-12-18-staying-in-the-loop-measuring-human.md) | OpenAI is measuring human oversight in AI research by tracking decisions made by Codex during experiment design. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-staying-in-the-loop-measuring-human/) | [OpenAI News](https://openai.com/index/human-oversight-of-ai-research) |
 | `2026-12-18` | LLMs & Foundation Models | [Qodo reviews code 1.5x as fast with 50% fewer tokens](src/content/news/2026-12-19-qodo-reviews-code-15x-as-fast.md) | GPT-5.6 improves review speed and reduces token usage relative to GPT-5.5, while GPT-6 increases user action on bug... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-19-qodo-reviews-code-15x-as-fast/) | [OpenAI News](https://openai.com/business/customer-stories/qodo) |
 | `2026-12-18` | Open Source AI | [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](src/content/news/2026-12-20-pytorch-and-vllm-partner-with-hugging.md) | PyTorch and vLLM have partnered with Hugging Face to release Xet-optimized container images. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-and-vllm-partner-with-hugging/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images) |
@@ -134,17 +135,17 @@ flowchart LR
 | `2026-12-17` | LLMs & Foundation Models | [PerfectTed is making AI everyone’s advantage](src/content/news/2026-12-17-perfectted-is-making-ai-everyones-advantage.md) | PerfectTed utilizes ChatGPT, Codex, and the OpenAI API to unlock creativity and automate workflows. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-17-perfectted-is-making-ai-everyones-advantage/) | [OpenAI News](https://openai.com/business/customer-stories/perfectted) |
 | `2026-12-17` | AI Research | [Mistral 5. Nano and Flash](src/content/news/2026-12-18-mistral-5-nano-and-flash.md) | Mistral 5. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-mistral-5-nano-and-flash/) | [mistral.ai](https://mistral.ai/news/mistral-5) |
 | `2026-12-17` | LLMs & Foundation Models | [Introducing Claude Conjectures](src/content/news/2026-12-18-introducing-claude-conjectures.md) | Anthropic has introduced Claude Conjectures, an open catalog of promising ideas in biology discovered using Claude. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-introducing-claude-conjectures/) | [Anthropic](https://www.anthropic.com/conjectures) |
-| `2026-12-17` | LLMs & Foundation Models | [Global post-election report](src/content/news/2026-12-17-global-post-election-report.md) | OpenAI has published a global post-election report reviewing how ChatGPT assisted voters in finding reliable inform... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-17-global-post-election-report/) | [OpenAI News](https://openai.com/index/global-post-election-report) |
 
-> 📚 Looking for older coverage? Browse all **480** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **481** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `480` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `481` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-20` | Weekly Digest | 📋 **[Haftalık Bülten]** [Weekly AI Briefing (Week 50): 44 source-linked stories](src/content/news/2026-12-20-weekly-ai-briefing-w50.md) | A categorized digest of 44 AI developments across 3 domains, linked to primary sources. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-20-weekly-ai-briefing-w50/) | Neural Pulse |
 | `2026-12-18` | AI Research | [Döngüde kalmak: Ajan aracılı Yapay Zeka araştırmalarında insan denetimini ölçmek](src/content/news/2026-12-18-staying-in-the-loop-measuring-human.md) | OpenAI, Codex'in deney tasarlarken aldığı kararları ve araştırmacıların bunları ne sıklıkla belirleyebildiğini taki... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-18-staying-in-the-loop-measuring-human/) | [OpenAI News](https://openai.com/index/human-oversight-of-ai-research) |
 | `2026-12-18` | LLMs & Foundation Models | [Qodo, kodu %50 daha az token ile 1.5 kat daha hızlı inceliyor](src/content/news/2026-12-19-qodo-reviews-code-15x-as-fast.md) | GPT-5.6, GPT-5.5'e kıyasla inceleme hızını artırırken token kullanımını azaltıyor ve GPT-6 kullanıcıların bulgular ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-19-qodo-reviews-code-15x-as-fast/) | [OpenAI News](https://openai.com/business/customer-stories/qodo) |
 | `2026-12-18` | Open Source AI | [PyTorch ve vLLM, Xet optimize edilmiş konteyner görüntüleri için Hugging Face ile ortaklık kurdu](src/content/news/2026-12-20-pytorch-and-vllm-partner-with-hugging.md) | PyTorch ve vLLM, Hugging Face ile ortaklaşa Xet optimize edilmiş konteyner kayıt defteri cr.hf.co'yu kullanıma sund... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-and-vllm-partner-with-hugging/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images) |
@@ -164,7 +165,6 @@ flowchart LR
 | `2026-12-17` | LLMs & Foundation Models | [PerfectTed Yapay Zekayı Herkesin Avantajı Haline Getiriyor](src/content/news/2026-12-17-perfectted-is-making-ai-everyones-advantage.md) | PerfectTed, küresel bir matcha markasını büyütmek için ChatGPT, Codex ve OpenAI API'sini kullanarak yaratıcılığı or... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-17-perfectted-is-making-ai-everyones-advantage/) | [OpenAI News](https://openai.com/business/customer-stories/perfectted) |
 | `2026-12-17` | AI Research | [Mistral 5. Nano ve Flash](src/content/news/2026-12-18-mistral-5-nano-and-flash.md) | Şirketler için tasarlanan bu yapay zeka platformu, açık modellerle yapay zeka asistanları, otonom ajanlar ve çok mo... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-18-mistral-5-nano-and-flash/) | [mistral.ai](https://mistral.ai/news/mistral-5) |
 | `2026-12-17` | LLMs & Foundation Models | [Claude Conjectures Tanıtıldı](src/content/news/2026-12-18-introducing-claude-conjectures.md) | Claude kullanılarak biyoloji alanında keşfedilen umut vadeden fikirlerden oluşan açık bir katalog ve bilim insanlar... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-18-introducing-claude-conjectures/) | [Anthropic](https://www.anthropic.com/conjectures) |
-| `2026-12-17` | LLMs & Foundation Models | [Küresel seçim sonrası raporu](src/content/news/2026-12-17-global-post-election-report.md) | OpenAI, ChatGPT'nin 2026'da seçmenlerin güvenilir bilgi bulmasına nasıl yardımcı olduğunu inceleyen küresel seçim s... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-17-global-post-election-report/) | [OpenAI News](https://openai.com/index/global-post-election-report) |
 
 </details>
 
