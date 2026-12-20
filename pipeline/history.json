@@ -467,6 +467,7 @@
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/policies/au-privacy-information",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
+    "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
     "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
@@ -506,6 +507,7 @@
     "https://www.hacktron.ai/blog/hacking-openai",
     "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude/",
     "https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/",
+    "https://www.together.ai/blog/multi-cluster-fine-tuning",
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-director-called-ai-scraping-the-largest-theft-of-labor-in-human-history-while-openai-head-brands-chatgpt-an-existential-threat-to-publishers-revelations-come-from-legal-briefs-filed-in-nyt-lawsuit",
     "https://zartbot.github.io/blog/model_arch/dsv41flash_arch/en.html"
   ],
@@ -3054,6 +3056,16 @@
       "slug": "2026-12-20-capturing-a-diffusion-trajectory-in-a",
       "date": "2026-12-18",
       "title": "Capturing a Diffusion Trajectory in a CUDA Graph Inside a Running Speech Service"
+    },
+    {
+      "slug": "2026-12-20-pytorch-and-vllm-partner-with-hugging",
+      "date": "2026-12-18",
+      "title": "PyTorch and vLLM partner with Hugging Face on Xet-optimized container images"
+    },
+    {
+      "slug": "2026-12-20-multi-cluster-is-where-you-start-not",
+      "date": "2026-12-18",
+      "title": "Multi-cluster is where you start, not where you end up"
     }
   ]
 }
