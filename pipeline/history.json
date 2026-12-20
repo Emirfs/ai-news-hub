@@ -467,7 +467,9 @@
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/policies/au-privacy-information",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
+    "https://pytorch.org/blog/pytorch-2-16-release-blog",
     "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
+    "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
     "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer",
     "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks",
     "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
@@ -3066,6 +3068,16 @@
       "slug": "2026-12-20-multi-cluster-is-where-you-start-not",
       "date": "2026-12-18",
       "title": "Multi-cluster is where you start, not where you end up"
+    },
+    {
+      "slug": "2026-12-20-pytorch-216-release-blog",
+      "date": "2026-12-17",
+      "title": "PyTorch 2.16 Release Blog"
+    },
+    {
+      "slug": "2026-12-20-pytorch-foundation-ambassador-community-highlights-december",
+      "date": "2026-12-17",
+      "title": "PyTorch Foundation Ambassador Community Highlights December 2026"
     }
   ]
 }
