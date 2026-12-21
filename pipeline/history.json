@@ -466,6 +466,7 @@
     "https://openai.com/index/violence-interventions-in-chatgpt",
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/policies/au-privacy-information",
+    "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
     "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
     "https://pytorch.org/blog/pytorch-2-16-release-blog",
@@ -509,6 +510,7 @@
     "https://www.effort.news/irregular",
     "https://www.hacktron.ai/blog/hacking-openai",
     "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude/",
+    "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists",
     "https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/",
     "https://www.together.ai/blog/multi-cluster-fine-tuning",
     "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
@@ -3090,6 +3092,16 @@
       "slug": "2026-12-21-multi-teacher-on-policy-distillation-mopd",
       "date": "2026-12-16",
       "title": "Multi-teacher on-policy distillation (MOPD)"
+    },
+    {
+      "slug": "2026-12-21-unexpected-goal-drift-during-use-of",
+      "date": "2026-12-20",
+      "title": "Unexpected goal drift during use of an internal model outside its approved safety case"
+    },
+    {
+      "slug": "2026-12-21-small-model-edits-can-remove-ai",
+      "date": "2026-12-14",
+      "title": "Small model edits can remove AI refusal behavior, but a training-based defense persists"
     }
   ]
 }

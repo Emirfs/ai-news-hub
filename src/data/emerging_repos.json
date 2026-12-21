@@ -1,90 +1,90 @@
 [
   {
-    "name": "hivecommons/hive",
-    "url": "https://github.com/hivecommons/hive",
-    "stars": 105,
-    "stars_delta": 3,
-    "forks": 66,
-    "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro...",
+    "name": "ariftahab/path-of-assistant",
+    "url": "https://github.com/ariftahab/path-of-assistant",
+    "stars": 99,
+    "stars_delta": 82,
+    "forks": 22,
+    "description": "Path of Assistant — Open-source, local-first Path of Exile 2 (PoE 2) AI build guide workspace, Path of Building 2 (PoB2) companion & interac...",
+    "language": "Python",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-21"
+  },
+  {
+    "name": "DexForce/EmbodiChain",
+    "url": "https://github.com/DexForce/EmbodiChain",
+    "stars": 253,
+    "stars_delta": 6,
+    "forks": 32,
+    "description": "Generative Simulation and Model Learning for Physical AI",
+    "language": "Python",
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-21"
+  },
+  {
+    "name": "alternbits/awesome-ai-newsletters",
+    "url": "https://github.com/alternbits/awesome-ai-newsletters",
+    "stars": 414,
+    "stars_delta": 0,
+    "forks": 114,
+    "description": "A curated list of top best AI Related Newsletters and ai agents newsletters",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-21"
+  },
+  {
+    "name": "dreamshiftdev/dreamshift",
+    "url": "https://github.com/dreamshiftdev/dreamshift",
+    "stars": 290,
+    "stars_delta": 0,
+    "forks": 526,
+    "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model,...",
+    "language": "TypeScript",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-21"
+  },
+  {
+    "name": "zhangweijp/AgentOrientedTUI",
+    "url": "https://github.com/zhangweijp/AgentOrientedTUI",
+    "stars": 286,
+    "stars_delta": 0,
+    "forks": 4,
+    "description": "Building Software for AI Agent.",
+    "language": "TypeScript",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-21"
+  },
+  {
+    "name": "garagon/aguara",
+    "url": "https://github.com/garagon/aguara",
+    "stars": 95,
+    "stars_delta": 0,
+    "forks": 16,
+    "description": "The open source security engine for AI agent and supply-chain trust. ",
     "language": "Go",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-19"
+    "pushed_at": "2026-12-21"
   },
   {
-    "name": "Knuckles92/OpenWhisper",
-    "url": "https://github.com/Knuckles92/OpenWhisper",
-    "stars": 355,
+    "name": "apoapostolov/hermes-agent-awesome-plugins",
+    "url": "https://github.com/apoapostolov/hermes-agent-awesome-plugins",
+    "stars": 68,
     "stars_delta": 0,
-    "forks": 61,
-    "description": "Local-first desktop app for dictation, meeting notes, audio files, and narrated walkthroughs on Windows, macOS, and Linux. Runs Parakeet, Wh...",
-    "language": "Python",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-19"
-  },
-  {
-    "name": "jmagly/aiwg",
-    "url": "https://github.com/jmagly/aiwg",
-    "stars": 238,
-    "stars_delta": 0,
-    "forks": 38,
-    "description": "Reusable project context and specialist workflows for the AI tools you already use. Agents, skills, rules and MCP tools for Claude Code, Cod...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-19"
-  },
-  {
-    "name": "cramt/m365-copilot-proxy",
-    "url": "https://github.com/cramt/m365-copilot-proxy",
-    "stars": 226,
-    "stars_delta": 0,
-    "forks": 64,
-    "description": "OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you already have as a backend for pi, openclaw and other coding ...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-19"
-  },
-  {
-    "name": "alokemajumder/pfsense-mcp-server",
-    "url": "https://github.com/alokemajumder/pfsense-mcp-server",
-    "stars": 130,
-    "stars_delta": 0,
-    "forks": 32,
-    "description": "Model Context Protocol (MCP) server for pfSense firewall management. Control firewall rules, VPNs, DNS, DHCP and diagnostics in natural lang...",
+    "forks": 7,
+    "description": "An installable Hermes Agent plugin pack for AI power users: unified provider quotas, stalled-tool control, reasoning and iteration budgets, ...",
     "language": "Python",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-19"
+    "pushed_at": "2026-12-21"
   },
   {
-    "name": "wansui976/CoursePilot",
-    "url": "https://github.com/wansui976/CoursePilot",
-    "stars": 125,
+    "name": "monteslu/romdev",
+    "url": "https://github.com/monteslu/romdev",
+    "stars": 57,
     "stars_delta": 0,
-    "forks": 12,
-    "description": "开源、本地优先的 AI 网课学习工作台：字幕、笔记、脑图、课件 OCR、带出处问答与间隔复习 | Local-first AI study workbench for video courses",
-    "language": "Rust",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-19"
-  },
-  {
-    "name": "WenyuChiou/agent-board",
-    "url": "https://github.com/WenyuChiou/agent-board",
-    "stars": 67,
-    "stars_delta": 0,
-    "forks": 10,
-    "description": "A local dashboard for AI agents that shows what each one is doing and which one is waiting on you. Works with Claude Code, Codex, Antigravit...",
+    "forks": 7,
+    "description": "An MCP server and tools for making homebrew retro games with your coding agent: build, play and debug games on 28 platforms.",
     "language": "JavaScript",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-19"
-  },
-  {
-    "name": "arjan/awesome-agent-sandboxes",
-    "url": "https://github.com/arjan/awesome-agent-sandboxes",
-    "stars": 63,
-    "stars_delta": 0,
-    "forks": 67,
-    "description": "A curated list of code-execution sandboxing solutions for AI/LLM agents",
-    "language": "Python",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-19"
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-21"
   }
 ]

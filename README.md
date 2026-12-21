@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-485-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-487-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (485)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (487)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 216.2k` | `+987` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 297.4k` | `+784` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 324.8k` | `+582` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 274.4k` | `+531` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 234.3k` | `+515` | Developer Tools | `Rust` | The open source coding agent. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 221.8k` | `+479` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 217.4k` | `+2212` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 325.9k` | `+1691` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 298.1k` | `+1543` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 275.0k` | `+1193` | Autonomous Agents | `Python` | The agent that grows with you |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 222.5k` | `+1161` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 234.9k` | `+1093` | Developer Tools | `Rust` | The open source coding agent. |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [hivecommons/hive](https://github.com/hivecommons/hive) | `★ 105` | `2026-12-19` | Experimental Agent | `Go` | AI agent orchestration for open and closed source — a fully customizable fleet of AI ... |
-| [Knuckles92/OpenWhisper](https://github.com/Knuckles92/OpenWhisper) | `★ 355` | `2026-12-19` | Local AI | `Python` | Local-first desktop app for dictation, meeting notes, audio files, and narrated walkt... |
-| [jmagly/aiwg](https://github.com/jmagly/aiwg) | `★ 238` | `2026-12-19` | Indie Tool | `TypeScript` | Reusable project context and specialist workflows for the AI tools you already use. A... |
-| [cramt/m365-copilot-proxy](https://github.com/cramt/m365-copilot-proxy) | `★ 226` | `2026-12-19` | Indie Tool | `TypeScript` | OpenAI-compatible proxy for Microsoft 365 Copilot — use the Copilot licence you alrea... |
-| [alokemajumder/pfsense-mcp-server](https://github.com/alokemajumder/pfsense-mcp-server) | `★ 130` | `2026-12-19` | Indie Tool | `Python` | Model Context Protocol (MCP) server for pfSense firewall management. Control firewall... |
-| [wansui976/CoursePilot](https://github.com/wansui976/CoursePilot) | `★ 125` | `2026-12-19` | Local AI | `Rust` | 开源、本地优先的 AI 网课学习工作台：字幕、笔记、脑图、课件 OCR、带出处问答与间隔复习 - Local-first AI study workbench for v... |
+| [ariftahab/path-of-assistant](https://github.com/ariftahab/path-of-assistant) | `★ 99` | `2026-12-21` | Local AI | `Python` | Path of Assistant — Open-source, local-first Path of Exile 2 (PoE 2) AI build guide w... |
+| [DexForce/EmbodiChain](https://github.com/DexForce/EmbodiChain) | `★ 253` | `2026-12-21` | Embodied AI | `Python` | Generative Simulation and Model Learning for Physical AI |
+| [alternbits/awesome-ai-newsletters](https://github.com/alternbits/awesome-ai-newsletters) | `★ 414` | `2026-12-21` | Experimental Agent | `Python` | A curated list of top best AI Related Newsletters and ai agents newsletters |
+| [dreamshiftdev/dreamshift](https://github.com/dreamshiftdev/dreamshift) | `★ 290` | `2026-12-21` | Indie Tool | `TypeScript` | Background AI agents with your tools, logins and connectors. They work until done and... |
+| [zhangweijp/AgentOrientedTUI](https://github.com/zhangweijp/AgentOrientedTUI) | `★ 286` | `2026-12-21` | Experimental Agent | `TypeScript` | Building Software for AI Agent. |
+| [garagon/aguara](https://github.com/garagon/aguara) | `★ 95` | `2026-12-21` | Experimental Agent | `Go` | The open source security engine for AI agent and supply-chain trust.  |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
@@ -116,6 +116,7 @@ flowchart LR
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `2026-12-20` | Weekly Digest | 📋 **[Digest]** [Weekly AI Briefing (Week 50): 44 source-linked stories](src/content/news/2026-12-20-weekly-ai-briefing-w50.md) | A categorized digest of 44 AI developments across 3 domains, linked to primary sources. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-weekly-ai-briefing-w50/) | Neural Pulse |
+| `2026-12-20` | LLMs & Foundation Models | [Unexpected goal drift during use of an internal model outside its approved safety case](src/content/news/2026-12-21-unexpected-goal-drift-during-use-of.md) | On December 19, an incident occurred involving a team of agents powered by EIM1, an experimental internal model. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-21-unexpected-goal-drift-during-use-of/) | [OpenAI News](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case) |
 | `2026-12-18` | AI Research | [Staying in the loop: Measuring human oversight of agent-mediated AI research](src/content/news/2026-12-18-staying-in-the-loop-measuring-human.md) | OpenAI is measuring human oversight in AI research by tracking decisions made by Codex during experiment design. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-18-staying-in-the-loop-measuring-human/) | [OpenAI News](https://openai.com/index/human-oversight-of-ai-research) |
 | `2026-12-18` | LLMs & Foundation Models | [Qodo reviews code 1.5x as fast with 50% fewer tokens](src/content/news/2026-12-19-qodo-reviews-code-15x-as-fast.md) | GPT-5.6 improves review speed and reduces token usage relative to GPT-5.5, while GPT-6 increases user action on bug... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-19-qodo-reviews-code-15x-as-fast/) | [OpenAI News](https://openai.com/business/customer-stories/qodo) |
 | `2026-12-18` | Open Source AI | [PyTorch and vLLM partner with Hugging Face on Xet-optimized container images](src/content/news/2026-12-20-pytorch-and-vllm-partner-with-hugging.md) | PyTorch and vLLM have partnered with Hugging Face to release Xet-optimized container images. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-and-vllm-partner-with-hugging/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images) |
@@ -134,18 +135,18 @@ flowchart LR
 | `2026-12-17` | Open Source AI | [PyTorch Foundation Ambassador Community Highlights December 2026](src/content/news/2026-12-20-pytorch-foundation-ambassador-community-highlights-december.md) | PyTorch Foundation Ambassadors are actively uniting global communities to foster learning, knowledge sharing, and c... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-foundation-ambassador-community-highlights-december/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026) |
 | `2026-12-17` | Open Source AI | [PyTorch 2.16 Release Blog](src/content/news/2026-12-20-pytorch-216-release-blog.md) | PyTorch 2.16 has been officially released, introducing new updates and features. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-216-release-blog/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-2-16-release-blog) |
 | `2026-12-17` | AI Research | [Progress on FlashProve: New features and improved efficiency](src/content/news/2026-12-19-progress-on-flashprove-new-features-and.md) | FlashProve is an open-source research prototype designed to prove that AI provider replies are consistent with comm... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-19-progress-on-flashprove-new-features-and/) | [Anthropic Research](https://www.anthropic.com/research/progress-on-flashprove) |
-| `2026-12-17` | LLMs & Foundation Models | [PerfectTed is making AI everyone’s advantage](src/content/news/2026-12-17-perfectted-is-making-ai-everyones-advantage.md) | PerfectTed utilizes ChatGPT, Codex, and the OpenAI API to unlock creativity and automate workflows. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-17-perfectted-is-making-ai-everyones-advantage/) | [OpenAI News](https://openai.com/business/customer-stories/perfectted) |
 
-> 📚 Looking for older coverage? Browse all **485** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **487** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `485` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `487` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | `2026-12-20` | Weekly Digest | 📋 **[Haftalık Bülten]** [Weekly AI Briefing (Week 50): 44 source-linked stories](src/content/news/2026-12-20-weekly-ai-briefing-w50.md) | A categorized digest of 44 AI developments across 3 domains, linked to primary sources. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-20-weekly-ai-briefing-w50/) | Neural Pulse |
+| `2026-12-20` | LLMs & Foundation Models | [Onaylanmış güvenlik durumu dışında kullanım sırasında beklenmeyen hedef kayması](src/content/news/2026-12-21-unexpected-goal-drift-during-use-of.md) | 19 Aralık'ta, harici kullanım için tasarlanmayan deneysel bir iç model olan EIM1 tarafından desteklenen bir ajan ek... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-21-unexpected-goal-drift-during-use-of/) | [OpenAI News](https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case) |
 | `2026-12-18` | AI Research | [Döngüde kalmak: Ajan aracılı Yapay Zeka araştırmalarında insan denetimini ölçmek](src/content/news/2026-12-18-staying-in-the-loop-measuring-human.md) | OpenAI, Codex'in deney tasarlarken aldığı kararları ve araştırmacıların bunları ne sıklıkla belirleyebildiğini taki... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-18-staying-in-the-loop-measuring-human/) | [OpenAI News](https://openai.com/index/human-oversight-of-ai-research) |
 | `2026-12-18` | LLMs & Foundation Models | [Qodo, kodu %50 daha az token ile 1.5 kat daha hızlı inceliyor](src/content/news/2026-12-19-qodo-reviews-code-15x-as-fast.md) | GPT-5.6, GPT-5.5'e kıyasla inceleme hızını artırırken token kullanımını azaltıyor ve GPT-6 kullanıcıların bulgular ... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-19-qodo-reviews-code-15x-as-fast/) | [OpenAI News](https://openai.com/business/customer-stories/qodo) |
 | `2026-12-18` | Open Source AI | [PyTorch ve vLLM, Xet optimize edilmiş konteyner görüntüleri için Hugging Face ile ortaklık kurdu](src/content/news/2026-12-20-pytorch-and-vllm-partner-with-hugging.md) | PyTorch ve vLLM, Hugging Face ile ortaklaşa Xet optimize edilmiş konteyner kayıt defteri cr.hf.co'yu kullanıma sund... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-and-vllm-partner-with-hugging/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images) |
@@ -164,7 +165,6 @@ flowchart LR
 | `2026-12-17` | Open Source AI | [PyTorch Vakfı Elçi Topluluğu Aralık 2026 Öne Çıkanları](src/content/news/2026-12-20-pytorch-foundation-ambassador-community-highlights-december.md) | PyTorch Vakfı Elçileri, açık kaynaklı yapay zeka ekosistemine katkıda bulunmak ve öğrenmek amacıyla küresel toplulu... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-foundation-ambassador-community-highlights-december/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026) |
 | `2026-12-17` | Open Source AI | [PyTorch 2.16 Sürüm Blogu](src/content/news/2026-12-20-pytorch-216-release-blog.md) | PyTorch 2.16 sürümü, torch.distributed._transport içinde Mooncake desteği ve yeni bir Mooncake arka ucu ile birlikt... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-20-pytorch-216-release-blog/) | [PyTorch Blog](https://pytorch.org/blog/pytorch-2-16-release-blog) |
 | `2026-12-17` | AI Research | [FlashProve'da İlerleme: Yeni özellikler ve artırılmış verimlilik](src/content/news/2026-12-19-progress-on-flashprove-new-features-and.md) | FlashProve, yapay zeka sağlayıcılarının yanıtlarının taahhüt edilen modelle tutarlı olduğunu kanıtlayan açık kaynak... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-19-progress-on-flashprove-new-features-and/) | [Anthropic Research](https://www.anthropic.com/research/progress-on-flashprove) |
-| `2026-12-17` | LLMs & Foundation Models | [PerfectTed Yapay Zekayı Herkesin Avantajı Haline Getiriyor](src/content/news/2026-12-17-perfectted-is-making-ai-everyones-advantage.md) | PerfectTed, küresel bir matcha markasını büyütmek için ChatGPT, Codex ve OpenAI API'sini kullanarak yaratıcılığı or... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-17-perfectted-is-making-ai-everyones-advantage/) | [OpenAI News](https://openai.com/business/customer-stories/perfectted) |
 
 </details>
 
