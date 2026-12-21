@@ -467,6 +467,7 @@
     "https://openai.com/index/vulnerability-response-with-ai",
     "https://openai.com/policies/au-privacy-information",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
+    "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
     "https://pytorch.org/blog/pytorch-2-16-release-blog",
     "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
     "https://pytorch.org/blog/pytorch-foundation-ambassador-community-highlights-december-2026",
@@ -510,6 +511,7 @@
     "https://www.macrumors.com/2026/09/14/siri-can-be-swapped-out-for-chatgpt-claude/",
     "https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/",
     "https://www.together.ai/blog/multi-cluster-fine-tuning",
+    "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-director-called-ai-scraping-the-largest-theft-of-labor-in-human-history-while-openai-head-brands-chatgpt-an-existential-threat-to-publishers-revelations-come-from-legal-briefs-filed-in-nyt-lawsuit",
     "https://zartbot.github.io/blog/model_arch/dsv41flash_arch/en.html"
   ],
@@ -3078,6 +3080,16 @@
       "slug": "2026-12-20-pytorch-foundation-ambassador-community-highlights-december",
       "date": "2026-12-17",
       "title": "PyTorch Foundation Ambassador Community Highlights December 2026"
+    },
+    {
+      "slug": "2026-12-21-performant-profiling-mapping-cuda-graph-kernels",
+      "date": "2026-12-16",
+      "title": "Performant Profiling: Mapping CUDA Graph Kernels to Fully Qualified PyTorch Layer Names"
+    },
+    {
+      "slug": "2026-12-21-multi-teacher-on-policy-distillation-mopd",
+      "date": "2026-12-16",
+      "title": "Multi-teacher on-policy distillation (MOPD)"
     }
   ]
 }
