@@ -79,6 +79,11 @@
     "last_seen": "2026-12-21",
     "stars": 20
   },
+  "JSONbored/awesome-claude": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 311
+  },
   "Joakimpalm-Zen/xyntetik-runner": {
     "baseline_date": "2026-12-21",
     "last_seen": "2026-12-21",
@@ -103,6 +108,11 @@
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
     "stars": 101
+  },
+  "MC5lan/WIN7Harness": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 19
   },
   "MIT-CDFG/Survey-AI-for-3D-modeling-Robotics": {
     "baseline_date": "2026-12-19",
@@ -178,6 +188,11 @@
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-11",
     "stars": 13
+  },
+  "Thrivima-Labs/thrivima": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 12
   },
   "WenyuChiou/agent-board": {
     "baseline_date": "2026-12-19",
@@ -279,6 +294,11 @@
     "last_seen": "2026-12-18",
     "stars": 42
   },
+  "casoukmilert/strata": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 208
+  },
   "cortexkit/aft": {
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
@@ -329,6 +349,11 @@
     "last_seen": "2026-12-21",
     "stars": 290
   },
+  "epilande/ccmux": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 256
+  },
   "fangrui202575/muse-canvas-deploy": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -373,6 +398,11 @@
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
     "stars": 261
+  },
+  "intrafind/ihub-apps": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 26
   },
   "jackshen3102/run-weave": {
     "baseline_date": "2026-12-19",
@@ -434,6 +464,11 @@
     "last_seen": "2026-12-18",
     "stars": 296
   },
+  "localixai/localix-twin": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 15
+  },
   "lucidrains/mimic-video": {
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
@@ -465,9 +500,9 @@
     "stars": 44
   },
   "modelscript/modelscript": {
-    "baseline_date": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "stars": 21
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 22
   },
   "monteslu/romdev": {
     "baseline_date": "2026-12-21",
@@ -483,6 +518,11 @@
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
     "stars": 103
+  },
+  "notque/vexjoy-agent": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 457
   },
   "nuzkyapp/nuzky": {
     "baseline_date": "2026-12-22",
@@ -508,6 +548,16 @@
     "baseline_date": "2026-12-19",
     "last_seen": "2026-12-19",
     "stars": 47
+  },
+  "opsllama/opsllama": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 25
+  },
+  "phi-lab-research/soromox": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 28
   },
   "punkpeye/awesome-mcp-servers": {
     "baseline_date": "2026-12-17",
@@ -549,6 +599,16 @@
     "last_seen": "2026-12-18",
     "stars": 26
   },
+  "samouraiworld/awesome-mistral": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 51
+  },
+  "samzong/Recall": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 114
+  },
   "santoshray02/csv-editor": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -568,6 +628,11 @@
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
     "stars": 21
+  },
+  "srpadmanabhuni/agentest": {
+    "baseline_date": "2026-12-22",
+    "last_seen": "2026-12-22",
+    "stars": 104
   },
   "studerus/pepper-android-realtime-chat": {
     "baseline_date": "2026-12-08",
