@@ -1,90 +1,90 @@
 [
   {
-    "name": "ariftahab/path-of-assistant",
-    "url": "https://github.com/ariftahab/path-of-assistant",
-    "stars": 99,
-    "stars_delta": 82,
-    "forks": 22,
-    "description": "Path of Assistant — Open-source, local-first Path of Exile 2 (PoE 2) AI build guide workspace, Path of Building 2 (PoB2) companion & interac...",
+    "name": "open-nvr/open-nvr",
+    "url": "https://github.com/open-nvr/open-nvr",
+    "stars": 300,
+    "stars_delta": 40,
+    "forks": 58,
+    "description": "Open vision AI platform for the cameras you already have. Records like an NVR, runs any AI model through one open contract, and ships apps: ...",
     "language": "Python",
-    "tag": "Local AI",
-    "pushed_at": "2026-12-21"
+    "tag": "Embodied AI",
+    "pushed_at": "2026-12-22"
+  },
+  {
+    "name": "hivecommons/hive",
+    "url": "https://github.com/hivecommons/hive",
+    "stars": 107,
+    "stars_delta": 2,
+    "forks": 67,
+    "description": "AI agent orchestration for open and closed source — a fully customizable fleet of AI agents covering every level of project maintenance, fro...",
+    "language": "Go",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-22"
   },
   {
     "name": "DexForce/EmbodiChain",
     "url": "https://github.com/DexForce/EmbodiChain",
-    "stars": 253,
-    "stars_delta": 6,
+    "stars": 254,
+    "stars_delta": 1,
     "forks": 32,
     "description": "Generative Simulation and Model Learning for Physical AI",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-21"
+    "pushed_at": "2026-12-22"
   },
   {
-    "name": "alternbits/awesome-ai-newsletters",
-    "url": "https://github.com/alternbits/awesome-ai-newsletters",
-    "stars": 414,
+    "name": "Demonbane18/relmio",
+    "url": "https://github.com/Demonbane18/relmio",
+    "stars": 69,
     "stars_delta": 0,
-    "forks": 114,
-    "description": "A curated list of top best AI Related Newsletters and ai agents newsletters",
-    "language": "Python",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-21"
-  },
-  {
-    "name": "dreamshiftdev/dreamshift",
-    "url": "https://github.com/dreamshiftdev/dreamshift",
-    "stars": 290,
-    "stars_delta": 0,
-    "forks": 526,
-    "description": "Background AI agents with your tools, logins and connectors. They work until done and bring you only what needs you. Self-hosted, any model,...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-21"
-  },
-  {
-    "name": "zhangweijp/AgentOrientedTUI",
-    "url": "https://github.com/zhangweijp/AgentOrientedTUI",
-    "stars": 286,
-    "stars_delta": 0,
-    "forks": 4,
-    "description": "Building Software for AI Agent.",
-    "language": "TypeScript",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-21"
-  },
-  {
-    "name": "garagon/aguara",
-    "url": "https://github.com/garagon/aguara",
-    "stars": 95,
-    "stars_delta": 0,
-    "forks": 16,
-    "description": "The open source security engine for AI agent and supply-chain trust. ",
-    "language": "Go",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-21"
-  },
-  {
-    "name": "apoapostolov/hermes-agent-awesome-plugins",
-    "url": "https://github.com/apoapostolov/hermes-agent-awesome-plugins",
-    "stars": 68,
-    "stars_delta": 0,
-    "forks": 7,
-    "description": "An installable Hermes Agent plugin pack for AI power users: unified provider quotas, stalled-tool control, reasoning and iteration budgets, ...",
-    "language": "Python",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-21"
-  },
-  {
-    "name": "monteslu/romdev",
-    "url": "https://github.com/monteslu/romdev",
-    "stars": 57,
-    "stars_delta": 0,
-    "forks": 7,
-    "description": "An MCP server and tools for making homebrew retro games with your coding agent: build, play and debug games on 28 platforms.",
+    "forks": 8,
+    "description": "Connect provider OAuth sign-in to private local apps and self-hosted n8n.",
     "language": "JavaScript",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-22"
+  },
+  {
+    "name": "nuzkyapp/nuzky",
+    "url": "https://github.com/nuzkyapp/nuzky",
+    "stars": 47,
+    "stars_delta": 0,
+    "forks": 5,
+    "description": "Free, open source video editor for Reels, TikTok and Shorts. A CapCut alternative for Mac, Windows and Linux with local Whisper captions and...",
+    "language": "Rust",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-22"
+  },
+  {
+    "name": "KunlunMeta-dev/Kcoder",
+    "url": "https://github.com/KunlunMeta-dev/Kcoder",
+    "stars": 32,
+    "stars_delta": 0,
+    "forks": 1,
+    "description": "KCoder — agentic AI coding platform by KunlunMeta: model providers, tool system, permissions & sandbox, long-term memory, skills, MCP, sub-a...",
+    "language": "Rust",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-21"
+    "pushed_at": "2026-12-22"
+  },
+  {
+    "name": "rgdevment/Tisty",
+    "url": "https://github.com/rgdevment/Tisty",
+    "stars": 32,
+    "stars_delta": 0,
+    "forks": 7,
+    "description": "🦫 Shared working memory for you and your AI agent: you see the whole, your agent every detail. Markdown notes, documents and tasks on your d...",
+    "language": "Rust",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-22"
+  },
+  {
+    "name": "DegeninBtc/agent-skills",
+    "url": "https://github.com/DegeninBtc/agent-skills",
+    "stars": 31,
+    "stars_delta": 0,
+    "forks": 8,
+    "description": "积累可复用的 AI 技能和工作流",
+    "language": "Python",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-22"
   }
 ]
