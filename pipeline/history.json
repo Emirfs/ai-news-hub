@@ -290,7 +290,9 @@
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cancer-research-uk-fellowship",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
     "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4",
+    "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents",
     "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
     "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026",
     "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app",
@@ -3174,6 +3176,16 @@
       "slug": "2026-12-23-how-ai-is-changing-ai-research",
       "date": "2026-12-21",
       "title": "How AI is changing AI research"
+    },
+    {
+      "slug": "2026-12-23-how-we-got-gemini-back-to",
+      "date": "2026-12-22",
+      "title": "How we got Gemini back to the frontier"
+    },
+    {
+      "slug": "2026-12-23-bringing-real-time-security-oversight-to-ai",
+      "date": "2026-12-22",
+      "title": "Bringing real-time security oversight to AI agents"
     }
   ]
 }
