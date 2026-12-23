@@ -185,6 +185,10 @@ npm ci && npm run dev
 python -m unittest discover -s tests -v
 ```
 
+## License
+
+The code is [MIT](LICENSE). Headlines, excerpts and linked articles belong to their original sources.
+
 ---
 
 <div align="center">
