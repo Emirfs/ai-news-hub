@@ -394,6 +394,7 @@
     "https://huggingface.co/convaiinnovations/laya",
     "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
     "https://huggingface.co/prism-ml/Ternary-Bonsai-2-27B-gguf",
+    "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
     "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
     "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
     "https://mistral.ai/news/mistral-5",
@@ -479,6 +480,7 @@
     "https://openai.com/policies/au-privacy-information",
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
+    "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
     "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
     "https://pytorch.org/blog/pytorch-2-16-release-blog",
     "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
@@ -3198,6 +3200,16 @@
       "slug": "2026-12-23-70-of-our-most-helpful-tips",
       "date": "2026-12-21",
       "title": "70 of our most helpful tips and prompts of 2026"
+    },
+    {
+      "slug": "2026-12-23-it-takes-two-to-match-co-evolving",
+      "date": "2026-12-22",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning"
+    },
+    {
+      "slug": "2026-12-23-customizing-pytorch-linux-wheels-for-managed",
+      "date": "2026-12-21",
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks"
     }
   ]
 }
