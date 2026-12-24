@@ -284,8 +284,10 @@
     "https://arxiv.org/abs/2611.33303",
     "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+    "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
     "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
     "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
+    "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
@@ -3246,6 +3248,16 @@
       "slug": "2026-12-24-centralize-your-dashboards-in-aws-quick",
       "date": "2026-12-23",
       "title": "Centralize your dashboards in AWS Quick with agentic BI migration"
+    },
+    {
+      "slug": "2026-12-24-zuora-closes-the-agent-optimization-loop",
+      "date": "2026-12-22",
+      "title": "Zuora closes the agent optimization loop: Turning production traces for agentic RL with Amazon Bedrock AgentCore and Amazon SageMaker AI"
+    },
+    {
+      "slug": "2026-12-24-from-keywords-to-intent-how-nice",
+      "date": "2026-12-22",
+      "title": "From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock"
     }
   ]
 }
