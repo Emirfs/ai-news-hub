@@ -471,6 +471,7 @@
     "https://openai.com/index/research-acceleration-jagged-frontier",
     "https://openai.com/index/science-at-the-frontier",
     "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "https://openai.com/index/the-demand-for-frontier-intelligence",
     "https://openai.com/index/the-judgement-bubble",
     "https://openai.com/index/the-silent-consensus",
@@ -532,6 +533,7 @@
     "https://www.scientificamerican.com/article/did-openai-solve-the-wrong-navier-stokes-problem/",
     "https://www.together.ai/blog/multi-cluster-fine-tuning",
     "https://www.together.ai/blog/multi-teacher-on-policy-distillation",
+    "https://www.together.ai/blog/skypilot-gpu-clusters",
     "https://www.tomshardware.com/tech-industry/artificial-intelligence/microsoft-director-called-ai-scraping-the-largest-theft-of-labor-in-human-history-while-openai-head-brands-chatgpt-an-existential-threat-to-publishers-revelations-come-from-legal-briefs-filed-in-nyt-lawsuit",
     "https://zartbot.github.io/blog/model_arch/dsv41flash_arch/en.html"
   ],
@@ -3210,6 +3212,16 @@
       "slug": "2026-12-23-customizing-pytorch-linux-wheels-for-managed",
       "date": "2026-12-21",
       "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks"
+    },
+    {
+      "slug": "2026-12-24-a-sonnet-for-another-machine",
+      "date": "2026-12-23",
+      "title": "A Sonnet for Another Machine"
+    },
+    {
+      "slug": "2026-12-24-together-ai-adds-native-skypilot-support",
+      "date": "2026-12-21",
+      "title": "Together AI adds native SkyPilot support for GPU Clusters"
     }
   ]
 }
