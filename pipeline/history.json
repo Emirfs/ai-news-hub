@@ -282,6 +282,8 @@
     "https://arxiv.org/abs/2611.33190",
     "https://arxiv.org/abs/2611.33263",
     "https://arxiv.org/abs/2611.33303",
+    "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+    "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
     "https://blog.google/company-news/outreach-and-initiatives/google-org/research-activation-fund",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
     "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
@@ -3222,6 +3224,16 @@
       "slug": "2026-12-24-together-ai-adds-native-skypilot-support",
       "date": "2026-12-21",
       "title": "Together AI adds native SkyPilot support for GPU Clusters"
+    },
+    {
+      "slug": "2026-12-24-bring-third-party-guardrails-to-your-ai",
+      "date": "2026-12-24",
+      "title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore"
+    },
+    {
+      "slug": "2026-12-24-how-hewlett-packard-enterprise-hpe-built",
+      "date": "2026-12-23",
+      "title": "How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick"
     }
   ]
 }
