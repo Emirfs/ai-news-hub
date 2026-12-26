@@ -288,6 +288,8 @@
     "https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey",
     "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
+    "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+    "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
     "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
     "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
     "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
@@ -3318,6 +3320,16 @@
       "slug": "2026-12-26-legacy-etl-migration-with-snaplogic-and",
       "date": "2026-12-21",
       "title": "Legacy ETL migration with SnapLogic and Amazon Bedrock AgentCore"
+    },
+    {
+      "slug": "2026-12-26-encoding-ai-discovered-document-linkage-rules-with",
+      "date": "2026-12-21",
+      "title": "Encoding AI-discovered document linkage rules with Amazon Bedrock and Amazon Redshift"
+    },
+    {
+      "slug": "2026-12-26-cyber-security-llm-training-and-long-context",
+      "date": "2026-12-21",
+      "title": "Cyber security LLM training and long-context inference at TrendAI"
     }
   ]
 }
