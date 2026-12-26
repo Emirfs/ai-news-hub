@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-519-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-521-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (519)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (521)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 218.2k` | `+2957` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 326.7k` | `+2446` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 298.8k` | `+2174` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 223.0k` | `+1678` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 275.4k` | `+1593` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 235.3k` | `+1494` | Developer Tools | `Rust` | The open source coding agent. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 328.9k` | `+4693` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 219.7k` | `+4509` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 300.3k` | `+3767` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 224.0k` | `+2701` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 236.3k` | `+2527` | Developer Tools | `Rust` | The open source coding agent. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 276.2k` | `+2401` | Autonomous Agents | `Python` | The agent that grows with you |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [DexForce/EmbodiChain](https://github.com/DexForce/EmbodiChain) | `★ 254` | `2026-12-22` | Embodied AI | `Python` | Generative Simulation and Model Learning for Physical AI |
-| [modelscript/modelscript](https://github.com/modelscript/modelscript) | `★ 22` | `2026-12-22` | Embodied AI | `TypeScript` | Web-native, open-source neuro-symbolic engineering intelligence — compilation, simula... |
-| [notque/vexjoy-agent](https://github.com/notque/vexjoy-agent) | `★ 457` | `2026-12-22` | Experimental Agent | `Python` | VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to t... |
-| [JSONbored/awesome-claude](https://github.com/JSONbored/awesome-claude) | `★ 311` | `2026-12-22` | Indie Tool | `TypeScript` | HeyClaude is a curated registry and distribution surface for Claude and AI-workflow a... |
-| [epilande/ccmux](https://github.com/epilande/ccmux) | `★ 256` | `2026-12-22` | Experimental Agent | `TypeScript` | 🔮 Run all your AI coding agents in tmux: jump to the one that needs you, spawn them i... |
-| [casoukmilert/strata](https://github.com/casoukmilert/strata) | `★ 208` | `2026-12-22` | Local AI | `Python` | strata runs big AI models on consumer hardware with a one-click install for Windows, ... |
+| [mstar-project/mstar](https://github.com/mstar-project/mstar) | `★ 135` | `2026-12-26` | Embodied AI | `Python` | A high-performance, universal serving framework for any-to-any models.  |
+| [Changan-Su/Forsion](https://github.com/Changan-Su/Forsion) | `★ 241` | `2026-12-26` | Local AI | `TypeScript` | Forsion is All You Need. A local-first second-brain workbench: your files on one desk... |
+| [daniel3303/Equibles](https://github.com/daniel3303/Equibles) | `★ 260` | `2026-12-26` | Indie Tool | `C#` | Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL ... |
+| [yannelli/pi-rust](https://github.com/yannelli/pi-rust) | `★ 102` | `2026-12-26` | Experimental Agent | `Rust` | A drop-in Rust port of the pi agent harness, with extensions, built for 1:1 parity wi... |
+| [brocrew/brocrew](https://github.com/brocrew/brocrew) | `★ 80` | `2026-12-26` | Experimental Agent | `TypeScript` | A desktop app for working with a team of AI agents, with Claude and Codex. |
+| [siriwiz/wizza-engine](https://github.com/siriwiz/wizza-engine) | `★ 50` | `2026-12-26` | Local AI | `C++` | Local AI. Maximum performance. |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
@@ -136,12 +136,12 @@ flowchart LR
 | `2026-12-22` | Industry & Startups | [Author Dogwood policies in your coding agent for Amazon Bedrock AgentCore](src/content/news/2026-12-25-author-dogwood-policies-in-your-coding.md) | The writing-agentcore-policy skill converts natural language policy rules into validated Dogwood policies for Amazo... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-25-author-dogwood-policies-in-your-coding/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore) |
 | `2026-12-22` | LLMs & Foundation Models | [An update on OpenAI’s approach to safety cases](src/content/news/2026-12-22-an-update-on-openais-approach-to.md) | OpenAI utilizes safety cases to determine the appropriate times for starting or pausing training runs. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-22-an-update-on-openais-approach-to/) | [OpenAI News](https://openai.com/index/openai-safety-cases-update) |
 
-> 📚 Looking for older coverage? Browse all **519** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **521** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `519` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `521` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |

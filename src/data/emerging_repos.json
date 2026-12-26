@@ -1,90 +1,90 @@
 [
   {
-    "name": "DexForce/EmbodiChain",
-    "url": "https://github.com/DexForce/EmbodiChain",
-    "stars": 254,
-    "stars_delta": 1,
-    "forks": 32,
-    "description": "Generative Simulation and Model Learning for Physical AI",
+    "name": "mstar-project/mstar",
+    "url": "https://github.com/mstar-project/mstar",
+    "stars": 135,
+    "stars_delta": 10,
+    "forks": 54,
+    "description": "A high-performance, universal serving framework for any-to-any models. ",
     "language": "Python",
     "tag": "Embodied AI",
-    "pushed_at": "2026-12-22"
+    "pushed_at": "2026-12-26"
   },
   {
-    "name": "modelscript/modelscript",
-    "url": "https://github.com/modelscript/modelscript",
-    "stars": 22,
-    "stars_delta": 1,
-    "forks": 6,
-    "description": "Web-native, open-source neuro-symbolic engineering intelligence — compilation, simulation, formal verification, and a computable digital thr...",
+    "name": "Changan-Su/Forsion",
+    "url": "https://github.com/Changan-Su/Forsion",
+    "stars": 241,
+    "stars_delta": 8,
+    "forks": 3,
+    "description": "Forsion is All You Need. A local-first second-brain workbench: your files on one desk, and AI working on it with you.",
     "language": "TypeScript",
-    "tag": "Embodied AI",
-    "pushed_at": "2026-12-22"
-  },
-  {
-    "name": "notque/vexjoy-agent",
-    "url": "https://github.com/notque/vexjoy-agent",
-    "stars": 457,
-    "stars_delta": 0,
-    "forks": 51,
-    "description": "VexJoy AI Agent with Jev Intelligent Routing - /do routes plain-English requests to the right specialist agent and gates the work with revie...",
-    "language": "Python",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-22"
-  },
-  {
-    "name": "JSONbored/awesome-claude",
-    "url": "https://github.com/JSONbored/awesome-claude",
-    "stars": 311,
-    "stars_delta": 0,
-    "forks": 353,
-    "description": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, ru...",
-    "language": "TypeScript",
-    "tag": "Indie Tool",
-    "pushed_at": "2026-12-22"
-  },
-  {
-    "name": "epilande/ccmux",
-    "url": "https://github.com/epilande/ccmux",
-    "stars": 256,
-    "stars_delta": 0,
-    "forks": 45,
-    "description": "🔮 Run all your AI coding agents in tmux: jump to the one that needs you, spawn them into worktrees, and hand work between them",
-    "language": "TypeScript",
-    "tag": "Experimental Agent",
-    "pushed_at": "2026-12-22"
-  },
-  {
-    "name": "casoukmilert/strata",
-    "url": "https://github.com/casoukmilert/strata",
-    "stars": 208,
-    "stars_delta": 0,
-    "forks": 16,
-    "description": "strata runs big AI models on consumer hardware with a one-click install for Windows, Linux and Mac, an auto-tuned inference runtime and loca...",
-    "language": "Python",
     "tag": "Local AI",
-    "pushed_at": "2026-12-22"
+    "pushed_at": "2026-12-26"
   },
   {
-    "name": "samzong/Recall",
-    "url": "https://github.com/samzong/Recall",
-    "stars": 114,
+    "name": "daniel3303/Equibles",
+    "url": "https://github.com/daniel3303/Equibles",
+    "stars": 260,
+    "stars_delta": 2,
+    "forks": 37,
+    "description": "Self-hosted, open-source financial data MCP server for AI agents — SEC filings, XBRL financials, 13F holdings, insider & congressional trade...",
+    "language": "C#",
+    "tag": "Indie Tool",
+    "pushed_at": "2026-12-26"
+  },
+  {
+    "name": "yannelli/pi-rust",
+    "url": "https://github.com/yannelli/pi-rust",
+    "stars": 102,
     "stars_delta": 0,
-    "forks": 15,
-    "description": "One unified context layer for AI coding agents.",
+    "forks": 20,
+    "description": "A drop-in Rust port of the pi agent harness, with extensions, built for 1:1 parity with pi. ",
     "language": "Rust",
     "tag": "Experimental Agent",
-    "pushed_at": "2026-12-22"
+    "pushed_at": "2026-12-26"
   },
   {
-    "name": "srpadmanabhuni/agentest",
-    "url": "https://github.com/srpadmanabhuni/agentest",
-    "stars": 104,
+    "name": "brocrew/brocrew",
+    "url": "https://github.com/brocrew/brocrew",
+    "stars": 80,
     "stars_delta": 0,
-    "forks": 138,
-    "description": "Open-source pytest plugin that checks what AI agents actually did, from recorded traces: offline, deterministic, no LLM judge. Catches unear...",
-    "language": "Python",
+    "forks": 6,
+    "description": "A desktop app for working with a team of AI agents, with Claude and Codex.",
+    "language": "TypeScript",
+    "tag": "Experimental Agent",
+    "pushed_at": "2026-12-26"
+  },
+  {
+    "name": "siriwiz/wizza-engine",
+    "url": "https://github.com/siriwiz/wizza-engine",
+    "stars": 50,
+    "stars_delta": 0,
+    "forks": 8,
+    "description": "Local AI. Maximum performance.",
+    "language": "C++",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-26"
+  },
+  {
+    "name": "cloveric/tarovoice",
+    "url": "https://github.com/cloveric/tarovoice",
+    "stars": 29,
+    "stars_delta": 0,
+    "forks": 5,
+    "description": "QingYu (清语) · Local-first voice typing for macOS and Windows. Preview Chinese and English as you speak with X-ASR, or dictate in multiple la...",
+    "language": "Rust",
+    "tag": "Local AI",
+    "pushed_at": "2026-12-26"
+  },
+  {
+    "name": "edilsonvilarinho/usage-monitor",
+    "url": "https://github.com/edilsonvilarinho/usage-monitor",
+    "stars": 22,
+    "stars_delta": 0,
+    "forks": 1,
+    "description": "Desktop app that shows usage, quotas and cost of every AI coding tool in one panel — Claude Code, Codex, MiniMax, DeepSeek, OpenCode and Kil...",
+    "language": "Kotlin",
     "tag": "Indie Tool",
-    "pushed_at": "2026-12-22"
+    "pushed_at": "2026-12-26"
   }
 ]
