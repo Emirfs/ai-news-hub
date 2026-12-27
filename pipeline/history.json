@@ -399,6 +399,7 @@
     "https://cactuscompute.com/needle",
     "https://clashreport.com/world/articles/houthis-used-claude-code-to-develop-missile-guidance-software-anthropic-s52mnx4pwpo",
     "https://code.claude.com/docs/en/changelog",
+    "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
     "https://deepmind.google/science/weathernext/",
     "https://discoveredmaterials.com/research/",
     "https://enclave.ai/blog/deepseek-v41-flash-is-now-our-best-hacking-model",
@@ -3360,6 +3361,11 @@
       "slug": "2026-12-27-mit-engineers-use-ai-to-reduce",
       "date": "2026-12-22",
       "title": "MIT engineers use AI to reduce wear and tear in green hydrogen production"
+    },
+    {
+      "slug": "2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini",
+      "date": "2026-12-27",
+      "title": "Dedicated cryptanalysis safeguards for Gemini"
     }
   ]
 }

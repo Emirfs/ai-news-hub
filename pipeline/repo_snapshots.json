@@ -19,6 +19,11 @@
     "last_seen": "2026-12-08",
     "stars": 49
   },
+  "AutomatosAI/automatos-ai": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 86
+  },
   "BenGFly/retina": {
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
@@ -41,7 +46,7 @@
   },
   "DenisovAV/litetune": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "stars": 12
   },
   "DexForce/EmbodiChain": {
@@ -49,10 +54,20 @@
     "last_seen": "2026-12-27",
     "stars": 253
   },
+  "Dicklesworthstone/remote_compilation_helper": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 79
+  },
   "DietrichGebert/ponytail": {
     "baseline_date": "2026-12-26",
     "last_seen": "2026-12-27",
     "stars": 219727
+  },
+  "Dirgha-AI/dirgha": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 17
   },
   "Frank-ZY-Dou/awesome-ai-3d-modeling-robotics": {
     "baseline_date": "2026-12-26",
@@ -75,9 +90,9 @@
     "stars": 42
   },
   "Hebbian-Robotics/hflow": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "stars": 314
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 323
   },
   "HyperbolicCurve/Awesome-World-Action-Model": {
     "baseline_date": "2026-12-07",
@@ -88,6 +103,11 @@
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 33
+  },
+  "IrtezaAsadRizvi/ai-megalist": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 130
   },
   "Island-Team/isos-aether": {
     "baseline_date": "2026-12-19",
@@ -144,6 +164,11 @@
     "last_seen": "2026-12-07",
     "stars": 40
   },
+  "MikkoParkkola/nab": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 20
+  },
   "NousResearch/hermes-agent": {
     "baseline_date": "2026-12-26",
     "last_seen": "2026-12-27",
@@ -176,7 +201,7 @@
   },
   "Rare-Works/game-assets": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-27",
     "stars": 52
   },
   "Raven-Scout/Scout": {
@@ -243,6 +268,11 @@
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
     "stars": 15
+  },
+  "adn-dan/taxonero": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 31
   },
   "affaan-m/ECC": {
     "baseline_date": "2026-12-26",
@@ -348,6 +378,11 @@
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
     "stars": 355
+  },
+  "crabtalk/crabtalk": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 16
   },
   "cramt/m365-copilot-proxy": {
     "baseline_date": "2026-12-19",
@@ -478,6 +513,11 @@
     "baseline_date": "2026-12-17",
     "last_seen": "2026-12-21",
     "stars": 56
+  },
+  "jasoncheng7115/jt-doc-tools": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 257
   },
   "jekajeka2/crosswalk.to": {
     "baseline_date": "2026-12-17",
@@ -621,7 +661,7 @@
   },
   "phi-lab-research/soromox": {
     "baseline_date": "2026-12-22",
-    "last_seen": "2026-12-22",
+    "last_seen": "2026-12-27",
     "stars": 28
   },
   "punkpeye/awesome-mcp-servers": {
@@ -759,10 +799,20 @@
     "last_seen": "2026-12-27",
     "stars": 194083
   },
+  "ursishant/airbridge": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 354
+  },
   "utkualsir/sharkyclips": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 44
+  },
+  "wadeKeith/Awesome-Embodied-AI": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 263
   },
   "wansui976/CoursePilot": {
     "baseline_date": "2026-12-19",

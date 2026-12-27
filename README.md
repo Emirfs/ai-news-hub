@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-530-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-531-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (530)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (531)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-24` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-27` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 330.0k` | `+1028` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 300.9k` | `+561` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 220.2k` | `+489` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 224.4k` | `+398` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 236.7k` | `+368` | Developer Tools | `Rust` | The open source coding agent. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 276.5k` | `+308` | Autonomous Agents | `Python` | The agent that grows with you |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 330.2k` | `+1287` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 301.1k` | `+719` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 220.4k` | `+683` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 224.5k` | `+502` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 236.8k` | `+475` | Developer Tools | `Rust` | The open source coding agent. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 276.6k` | `+387` | Autonomous Agents | `Python` | The agent that grows with you |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | `★ 311` | `2026-12-27` | Embodied AI | `Python` | Open vision AI platform for the cameras you already have. Records like an NVR, runs a... |
-| [srpadmanabhuni/agentest](https://github.com/srpadmanabhuni/agentest) | `★ 129` | `2026-12-27` | Indie Tool | `Python` | pytest for AI Agents: open-source pytest plugin that checks what AI agents actually d... |
-| [DexForce/EmbodiChain](https://github.com/DexForce/EmbodiChain) | `★ 263` | `2026-12-27` | Embodied AI | `Python` | Generative Simulation and Model Learning for Physical AI |
-| [rdlabo-dev/agent-inside](https://github.com/rdlabo-dev/agent-inside) | `★ 345` | `2026-12-27` | Experimental Agent | `Python` | Define tools once for AI chat and MCP servers. Share permissions, preview changes, an... |
-| [Agentic-System-Lab/harness-relay](https://github.com/Agentic-System-Lab/harness-relay) | `★ 77` | `2026-12-27` | Experimental Agent | `TypeScript` | Built for AI-native users. A local workspace where the real Claude Code, Codex, Grok,... |
-| [BenGFly/retina](https://github.com/BenGFly/retina) | `★ 73` | `2026-12-27` | Experimental Agent | `Python` | A GPU path tracer written in Blood, built for AI agents that make films |
+| [Rare-Works/game-assets](https://github.com/Rare-Works/game-assets) | `★ 70` | `2026-12-27` | Experimental Agent | `Python` | MCP server: AI agents find free game art (CC0, and CC-BY with the credits written for... |
+| [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | `★ 323` | `2026-12-27` | Embodied AI | `Python` | SDK for robotics teams to verify the quality of their data used for AI model training... |
+| [ursishant/airbridge](https://github.com/ursishant/airbridge) | `★ 354` | `2026-12-27` | Local AI | `JavaScript` | Open-source AirDrop alternative for Windows, macOS, Android, iOS & Linux. Zero-instal... |
+| [wadeKeith/Awesome-Embodied-AI](https://github.com/wadeKeith/Awesome-Embodied-AI) | `★ 263` | `2026-12-27` | Embodied AI | `Python` | Curated embodied AI list: surveys, VLA models, datasets, simulators, humanoids, robot... |
+| [jasoncheng7115/jt-doc-tools](https://github.com/jasoncheng7115/jt-doc-tools) | `★ 257` | `2026-12-27` | Indie Tool | `Python` | An all-in-one PDF and Office document platform: self-hosted, open source, under your ... |
+| [IrtezaAsadRizvi/ai-megalist](https://github.com/IrtezaAsadRizvi/ai-megalist) | `★ 130` | `2026-12-27` | Experimental Agent | `TypeScript` | Curated index of 300+ AI tools, one writeup per tool with hands-on takes. Covers codi... |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
@@ -115,6 +115,7 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-27` | AI Research | [Dedicated cryptanalysis safeguards for Gemini](src/content/news/2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini.md) | Recent progress in cryptanalysis reveals that certain widespread cryptographic schemes are less secure against AI a... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini/) | [deepmind.google](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) |
 | `2026-12-24` | Industry & Startups | [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](src/content/news/2026-12-24-bring-third-party-guardrails-to-your-ai.md) | Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you a... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-24-bring-third-party-guardrails-to-your-ai/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore) |
 | `2026-12-23` | Industry & Startups | [Seattle’s inaugural AWS Quick User Group: smarter workdays with agentic AI](src/content/news/2026-12-24-seattles-inaugural-aws-quick-user-group.md) | Seattle hosted its inaugural AWS Quick User Group meetup with over 120 attendees. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-24-seattles-inaugural-aws-quick-user-group/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai) |
 | `2026-12-23` | Industry & Startups | [How Hewlett Packard Enterprise (HPE) built multicloud financial management with AWS Quick](src/content/news/2026-12-24-how-hewlett-packard-enterprise-hpe-built.md) | Hewlett Packard Enterprise's FinOps team utilized AWS Quick to build an AI-powered semantic layer for multicloud co... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-24-how-hewlett-packard-enterprise-hpe-built/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick) |
@@ -134,17 +135,17 @@ flowchart LR
 | `2026-12-22` | LLMs & Foundation Models | [How we got Gemini back to the frontier](src/content/news/2026-12-23-how-we-got-gemini-back-to.md) | Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 G... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-23-how-we-got-gemini-back-to/) | [Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) |
 | `2026-12-22` | Industry & Startups | [How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge](src/content/news/2026-12-25-how-sap-post-trained-amazon-nova-for.md) | AWS and SAP collaborated to post-train the Amazon Nova 2 Lite model for ABAP and the SAP Ariba codebase. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-25-how-sap-post-trained-amazon-nova-for/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge) |
 | `2026-12-22` | Industry & Startups | [From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock](src/content/news/2026-12-24-from-keywords-to-intent-how-nice.md) | Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-po... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-24-from-keywords-to-intent-how-nice/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock) |
-| `2026-12-22` | Industry & Startups | [Build agentic workflows for in-house legal teams with AWS Quick and Harvey](src/content/news/2026-12-25-build-agentic-workflows-for-in-house-legal.md) | In-house legal teams can utilize the Harvey Legal AI connector in AWS Quick to obtain cited responses and combine t... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-25-build-agentic-workflows-for-in-house-legal/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey) |
 
-> 📚 Looking for older coverage? Browse all **530** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **531** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `530` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `531` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2026-12-27` | AI Research | [Gemini İçin Adanmış Kriptanaliz Korumaları](src/content/news/2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini.md) | Modern kriptografideki gelişmeler, yaygın şema güvenliğinin yapay zeka ve kuantum bilgisayarlar karşısında azaldığı... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-27-dedicated-cryptanalysis-safeguards-for-gemini/) | [deepmind.google](https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini) |
 | `2026-12-24` | Industry & Startups | [Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore](src/content/news/2026-12-24-bring-third-party-guardrails-to-your-ai.md) | Amazon Bedrock AgentCore now supports third-party guardrails, so you can apply security checks from providers you a... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-24-bring-third-party-guardrails-to-your-ai/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore) |
 | `2026-12-23` | Industry & Startups | [Seattle'ın İlk AWS Quick Kullanıcı Grubu: Ajan Yapay Zeka ile Daha Akıllı İş Günleri](src/content/news/2026-12-24-seattles-inaugural-aws-quick-user-group.md) | 120'den fazla katılımcının yer aldığı ilk Seattle AWS Quick Kullanıcı Grubu buluşmasının özetinde, katılımcıların A... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-24-seattles-inaugural-aws-quick-user-group/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai) |
 | `2026-12-23` | Industry & Startups | [Hewlett Packard Enterprise (HPE), AWS Quick ile Çoklu Bulut Finansal Yönetimi Oluşturdu](src/content/news/2026-12-24-how-hewlett-packard-enterprise-hpe-built.md) | HPE'nin FinOps ekibi, AWS Quick üzerinde yapay zeka destekli bir semantik katman oluşturarak çoklu bulut maliyet yö... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-24-how-hewlett-packard-enterprise-hpe-built/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick) |
@@ -164,7 +165,6 @@ flowchart LR
 | `2026-12-22` | LLMs & Foundation Models | [How we got Gemini back to the frontier](src/content/news/2026-12-23-how-we-got-gemini-back-to.md) | Melvin Johnson shares how his team rebuilt Gemini post-training, builds safe agents, and tests daily with 100,000 G... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-23-how-we-got-gemini-back-to/) | [Google DeepMind](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson) |
 | `2026-12-22` | Industry & Startups | [SAP, ABAP ve Kurumsal Kod için Amazon Nova'yı Nasıl Eğitti](src/content/news/2026-12-25-how-sap-post-trained-amazon-nova-for.md) | AWS ve SAP, Amazon Nova 2 Lite modelini ABAP ve SAP Ariba kod tabanı için post-training sürecinden geçirdi. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-25-how-sap-post-trained-amazon-nova-for/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge) |
 | `2026-12-22` | Industry & Startups | [From keywords to intent: How Nice One built AI-powered Arabic product search on Amazon Bedrock](src/content/news/2026-12-24-from-keywords-to-intent-how-nice.md) | Nice One, a leading beauty and personal care ecommerce platform in Saudi Arabia, replaced keyword search with AI-po... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-24-from-keywords-to-intent-how-nice/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock) |
-| `2026-12-22` | Industry & Startups | [AWS Quick ve Harvey ile Kurum İçi Hukuk Ekipleri İçin Yapay Zeka İş Akışları](src/content/news/2026-12-25-build-agentic-workflows-for-in-house-legal.md) | Kurum içi hukuk ekiplerinin Harvey Legal AI bağlayıcısını AWS Quick içinde nasıl kullanabileceğini ve iş akışlarını... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-25-build-agentic-workflows-for-in-house-legal/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/build-agentic-workflows-for-in-house-legal-teams-with-aws-quick-and-harvey) |
 
 </details>
 
