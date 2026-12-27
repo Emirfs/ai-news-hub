@@ -2,89 +2,89 @@
   {
     "name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
-    "stars": 328924,
-    "stars_delta": 4693,
-    "forks": 47939,
+    "stars": 329952,
+    "stars_delta": 1028,
+    "forks": 48079,
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code...",
     "language": "JavaScript",
     "tag": "Autonomous Agents",
     "pushed_at": "2026-12-23"
   },
   {
+    "name": "deepseek-ai/deepseek-harness",
+    "url": "https://github.com/deepseek-ai/deepseek-harness",
+    "stars": 300906,
+    "stars_delta": 561,
+    "forks": 37931,
+    "description": "DeepSeek Harness: Everything is a Plugin.",
+    "language": "TypeScript",
+    "tag": "Autonomous Agents",
+    "pushed_at": "2026-12-26"
+  },
+  {
     "name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 219727,
-    "stars_delta": 4509,
-    "forks": 13015,
+    "stars": 220216,
+    "stars_delta": 489,
+    "forks": 13076,
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "language": "JavaScript",
     "tag": "Foundation Models",
     "pushed_at": "2026-12-14"
   },
   {
-    "name": "deepseek-ai/deepseek-harness",
-    "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 300345,
-    "stars_delta": 3767,
-    "forks": 37868,
-    "description": "DeepSeek Harness: Everything is a Plugin.",
-    "language": "TypeScript",
-    "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-23"
-  },
-  {
     "name": "firecrawl/firecrawl",
     "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 224013,
-    "stars_delta": 2701,
-    "forks": 11679,
+    "stars": 224411,
+    "stars_delta": 398,
+    "forks": 11709,
     "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
     "language": "TypeScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-25"
+    "pushed_at": "2026-12-27"
   },
   {
     "name": "anomalyco/opencode",
     "url": "https://github.com/anomalyco/opencode",
-    "stars": 236337,
-    "stars_delta": 2527,
-    "forks": 32692,
+    "stars": 236705,
+    "stars_delta": 368,
+    "forks": 32773,
     "description": "The open source coding agent.",
     "language": "Rust",
     "tag": "Developer Tools",
-    "pushed_at": "2026-12-25"
+    "pushed_at": "2026-12-27"
   },
   {
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 276228,
-    "stars_delta": 2401,
-    "forks": 63399,
+    "stars": 276536,
+    "stars_delta": 308,
+    "forks": 63524,
     "description": "The agent that grows with you",
     "language": "Python",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-26"
+    "pushed_at": "2026-12-27"
   },
   {
     "name": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
-    "stars": 96197,
-    "stars_delta": 832,
-    "forks": 14736,
+    "stars": 96259,
+    "stars_delta": 62,
+    "forks": 14742,
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ...",
     "language": "TypeScript",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-25"
+    "pushed_at": "2026-12-27"
   },
   {
     "name": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "stars": 82595,
-    "stars_delta": 372,
-    "forks": 6566,
+    "stars": 82648,
+    "stars_delta": 53,
+    "forks": 6577,
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS...",
     "language": "Python",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-25"
+    "pushed_at": "2026-12-26"
   }
 ]
