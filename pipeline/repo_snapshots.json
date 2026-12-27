@@ -179,6 +179,11 @@
     "last_seen": "2026-12-19",
     "stars": 11
   },
+  "OgnjenAdzic28/hush": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 40
+  },
   "Puzzaks/PAIOS": {
     "baseline_date": "2026-12-17",
     "last_seen": "2026-12-17",
@@ -335,9 +340,9 @@
     "stars": 142
   },
   "bigduu/Bamboo-agent": {
-    "baseline_date": "2026-12-07",
-    "last_seen": "2026-12-07",
-    "stars": 27
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 28
   },
   "bobmatnyc/trusty-tools": {
     "baseline_date": "2026-12-27",
@@ -368,6 +373,11 @@
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
     "stars": 208
+  },
+  "chetto1983/Aura": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 37
   },
   "cloveric/tarovoice": {
     "baseline_date": "2026-12-26",
@@ -484,6 +494,11 @@
     "last_seen": "2026-12-22",
     "stars": 105
   },
+  "hongfaqiu/rokbot": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 380
+  },
   "initMAX/zabbix-mcp-server": {
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
@@ -534,6 +549,11 @@
     "last_seen": "2026-12-19",
     "stars": 238
   },
+  "juju35/ha-vacuum-card": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 17
+  },
   "kaanozhan/Frame": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -544,15 +564,20 @@
     "last_seen": "2026-12-27",
     "stars": 33
   },
+  "knewstimek/agent-tool": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 33
+  },
   "koala73/worldmonitor": {
     "baseline_date": "2026-12-26",
     "last_seen": "2026-12-27",
     "stars": 96197
   },
   "ldbumble/taskuary": {
-    "baseline_date": "2026-12-08",
-    "last_seen": "2026-12-08",
-    "stars": 157
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 160
   },
   "leeovery/agentic-skills": {
     "baseline_date": "2026-12-17",
@@ -588,6 +613,11 @@
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 482
+  },
+  "melih-unsal/nightskill": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 87
   },
   "mingzi206-gh/GemBridge": {
     "baseline_date": "2026-12-08",
@@ -705,9 +735,14 @@
     "stars": 18
   },
   "rxmna8502/vybe-intelligence-vault": {
-    "baseline_date": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "stars": 26
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 27
+  },
+  "sambitcreate/aiden-agent": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 44
   },
   "samouraiworld/awesome-mistral": {
     "baseline_date": "2026-12-22",
@@ -719,10 +754,20 @@
     "last_seen": "2026-12-22",
     "stars": 114
   },
+  "sandbaseai/cli": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 184
+  },
   "santoshray02/csv-editor": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
     "stars": 25
+  },
+  "saorsa-labs/x0x": {
+    "baseline_date": "2026-12-27",
+    "last_seen": "2026-12-27",
+    "stars": 28
   },
   "shkzhang/dsh-together": {
     "baseline_date": "2026-12-22",

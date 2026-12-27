@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 330.2k` | `+1287` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 301.1k` | `+719` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 220.4k` | `+683` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 224.5k` | `+502` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 236.8k` | `+475` | Developer Tools | `Rust` | The open source coding agent. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 276.6k` | `+387` | Autonomous Agents | `Python` | The agent that grows with you |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 330.3k` | `+1424` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 301.1k` | `+792` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 220.5k` | `+791` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 224.6k` | `+567` | Autonomous Agents | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 236.9k` | `+536` | Developer Tools | `Rust` | The open source coding agent. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 276.7k` | `+432` | Autonomous Agents | `Python` | The agent that grows with you |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [Rare-Works/game-assets](https://github.com/Rare-Works/game-assets) | `★ 70` | `2026-12-27` | Experimental Agent | `Python` | MCP server: AI agents find free game art (CC0, and CC-BY with the credits written for... |
+| [DexForce/EmbodiChain](https://github.com/DexForce/EmbodiChain) | `★ 266` | `2026-12-27` | Embodied AI | `Python` | Generative Simulation and Model Learning for Physical AI |
+| [ldbumble/taskuary](https://github.com/ldbumble/taskuary) | `★ 160` | `2026-12-27` | Experimental Agent | `Python` | Your AI work partner. Mail, chats and tickets become one list in the right order; you... |
+| [bigduu/Bamboo-agent](https://github.com/bigduu/Bamboo-agent) | `★ 28` | `2026-12-27` | Indie Tool | `Rust` | Bamboo — a local-first Rust agent harness and runtime with sessions, tools, skills, M... |
+| [rxmna8502/vybe-intelligence-vault](https://github.com/rxmna8502/vybe-intelligence-vault) | `★ 27` | `2026-12-27` | Indie Tool | `Python` | An auto-updating open-source vault for AI agents, RAG systems, MCP servers, prompts, ... |
+| [hongfaqiu/rokbot](https://github.com/hongfaqiu/rokbot) | `★ 380` | `2026-12-27` | Local AI | `TypeScript` | The complete self-hosted local clone of GrokBot — multi-bot AI workspace on macOS, Wi... |
 | [Hebbian-Robotics/hflow](https://github.com/Hebbian-Robotics/hflow) | `★ 323` | `2026-12-27` | Embodied AI | `Python` | SDK for robotics teams to verify the quality of their data used for AI model training... |
-| [ursishant/airbridge](https://github.com/ursishant/airbridge) | `★ 354` | `2026-12-27` | Local AI | `JavaScript` | Open-source AirDrop alternative for Windows, macOS, Android, iOS & Linux. Zero-instal... |
-| [wadeKeith/Awesome-Embodied-AI](https://github.com/wadeKeith/Awesome-Embodied-AI) | `★ 263` | `2026-12-27` | Embodied AI | `Python` | Curated embodied AI list: surveys, VLA models, datasets, simulators, humanoids, robot... |
-| [jasoncheng7115/jt-doc-tools](https://github.com/jasoncheng7115/jt-doc-tools) | `★ 257` | `2026-12-27` | Indie Tool | `Python` | An all-in-one PDF and Office document platform: self-hosted, open source, under your ... |
-| [IrtezaAsadRizvi/ai-megalist](https://github.com/IrtezaAsadRizvi/ai-megalist) | `★ 130` | `2026-12-27` | Experimental Agent | `TypeScript` | Curated index of 300+ AI tools, one writeup per tool with hands-on takes. Covers codi... |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
