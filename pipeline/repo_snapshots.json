@@ -29,6 +29,11 @@
     "last_seen": "2026-12-27",
     "stars": 73
   },
+  "Bike4Mind/bike4mind": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 97
+  },
   "Changan-Su/Forsion": {
     "baseline_date": "2026-12-26",
     "last_seen": "2026-12-26",
@@ -50,9 +55,9 @@
     "stars": 12
   },
   "DexForce/EmbodiChain": {
-    "baseline_date": "2026-12-21",
-    "last_seen": "2026-12-27",
-    "stars": 253
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 268
   },
   "Dicklesworthstone/remote_compilation_helper": {
     "baseline_date": "2026-12-27",
@@ -61,7 +66,7 @@
   },
   "DietrichGebert/ponytail": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 219727
   },
   "Dirgha-AI/dirgha": {
@@ -91,7 +96,7 @@
   },
   "Hebbian-Robotics/hflow": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 323
   },
   "HyperbolicCurve/Awesome-World-Action-Model": {
@@ -103,6 +108,11 @@
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 33
+  },
+  "Incept5-AI/inferd": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 129
   },
   "IrtezaAsadRizvi/ai-megalist": {
     "baseline_date": "2026-12-27",
@@ -154,6 +164,11 @@
     "last_seen": "2026-12-26",
     "stars": 14
   },
+  "MarcusJellinghaus/mcp-tools-py": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 21
+  },
   "Metrix187/voxshift": {
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
@@ -171,7 +186,7 @@
   },
   "NousResearch/hermes-agent": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 276228
   },
   "NoviceBulwark/ai-text-to-cad-generator": {
@@ -264,6 +279,11 @@
     "last_seen": "2026-12-21",
     "stars": 31
   },
+  "William-muskus/sphere-wm": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 10
+  },
   "Zjj587/NIDAR": {
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
@@ -281,7 +301,7 @@
   },
   "affaan-m/ECC": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 328924
   },
   "agentclientprotocol/registry": {
@@ -304,6 +324,11 @@
     "last_seen": "2026-12-19",
     "stars": 130
   },
+  "aloth/awesome-ai-agents": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 131
+  },
   "alternbits/awesome-ai-newsletters": {
     "baseline_date": "2026-12-21",
     "last_seen": "2026-12-21",
@@ -311,7 +336,7 @@
   },
   "anomalyco/opencode": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 236337
   },
   "aomi-labs/aomi": {
@@ -406,7 +431,7 @@
   },
   "daniel3303/Equibles": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-28",
     "stars": 260
   },
   "dctanner/jelly": {
@@ -416,7 +441,7 @@
   },
   "deepseek-ai/deepseek-harness": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 300345
   },
   "dennys246/Maxim": {
@@ -456,7 +481,7 @@
   },
   "firecrawl/firecrawl": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 224013
   },
   "fluyeporlaweb/ai-agent-tools": {
@@ -481,7 +506,7 @@
   },
   "headroomlabs-ai/headroom": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 82595
   },
   "henrykbrzoska/bebok": {
@@ -498,6 +523,11 @@
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
     "stars": 380
+  },
+  "ilhamnadhif/ternarycode": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 17
   },
   "initMAX/zabbix-mcp-server": {
     "baseline_date": "2026-12-11",
@@ -525,9 +555,9 @@
     "stars": 55
   },
   "james-joobs/awesome-nvidia-physical-ai": {
-    "baseline_date": "2026-12-17",
-    "last_seen": "2026-12-21",
-    "stars": 56
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 57
   },
   "jasoncheng7115/jt-doc-tools": {
     "baseline_date": "2026-12-27",
@@ -554,6 +584,11 @@
     "last_seen": "2026-12-27",
     "stars": 17
   },
+  "jzhoucdt/folven-day": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 20
+  },
   "kaanozhan/Frame": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -571,7 +606,7 @@
   },
   "koala73/worldmonitor": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 96197
   },
   "ldbumble/taskuary": {
@@ -639,6 +674,11 @@
     "last_seen": "2026-12-21",
     "stars": 57
   },
+  "mrveiss/AutoBot-AI": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 50
+  },
   "mstar-project/mstar": {
     "baseline_date": "2026-12-26",
     "last_seen": "2026-12-26",
@@ -653,6 +693,11 @@
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
     "stars": 457
+  },
+  "nsasoft/nsauditor-ai": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 25
   },
   "nuzkyapp/nuzky": {
     "baseline_date": "2026-12-22",
@@ -684,6 +729,11 @@
     "last_seen": "2026-12-19",
     "stars": 47
   },
+  "openminion/openminion": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 164
+  },
   "opsllama/opsllama": {
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
@@ -696,7 +746,7 @@
   },
   "punkpeye/awesome-mcp-servers": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 99587
   },
   "pymc-labs/daimon": {
@@ -708,6 +758,11 @@
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
     "stars": 35
+  },
+  "qybaihe/botark": {
+    "baseline_date": "2026-12-28",
+    "last_seen": "2026-12-28",
+    "stars": 464
   },
   "ratneshjha/local-director": {
     "baseline_date": "2026-12-17",
@@ -756,7 +811,7 @@
   },
   "sandbaseai/cli": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 184
   },
   "santoshray02/csv-editor": {
@@ -841,7 +896,7 @@
   },
   "ultraworkers/claw-code": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 194083
   },
   "ursishant/airbridge": {
@@ -896,7 +951,7 @@
   },
   "zylon-ai/private-gpt": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-28",
     "stars": 57699
   }
 }
