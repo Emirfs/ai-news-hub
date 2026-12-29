@@ -282,6 +282,8 @@
     "https://arxiv.org/abs/2611.33190",
     "https://arxiv.org/abs/2611.33263",
     "https://arxiv.org/abs/2611.33303",
+    "https://arxiv.org/abs/2612.41493",
+    "https://arxiv.org/abs/2612.41495",
     "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
@@ -3390,6 +3392,16 @@
       "slug": "2026-12-29-design-for-fast-changing-models-managing-foundation",
       "date": "2026-12-28",
       "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
+    },
+    {
+      "slug": "2026-12-29-compositional-gender-associations-in-language-models",
+      "date": "2026-12-29",
+      "title": "Compositional Gender Associations in Language Models"
+    },
+    {
+      "slug": "2026-12-29-autoresearch-sql-evaluating-llm-agents-for-text-to-sql",
+      "date": "2026-12-29",
+      "title": "AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement"
     }
   ]
 }
