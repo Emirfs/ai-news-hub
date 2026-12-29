@@ -289,11 +289,13 @@
     "https://aws.amazon.com/blogs/machine-learning/calibrate-llm-judges-with-human-experts-using-dataset-generation-in-amazon-bedrock-agentcore-evaluation",
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
     "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
+    "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
     "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
     "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
     "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
     "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
     "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+    "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
     "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
     "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
@@ -3378,6 +3380,16 @@
       "slug": "2026-12-28-how-wex-built-a-shared-identity-aware",
       "date": "2026-12-28",
       "title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore"
+    },
+    {
+      "slug": "2026-12-29-introducing-amazon-bedrock-managed-agents-for",
+      "date": "2026-12-28",
+      "title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)"
+    },
+    {
+      "slug": "2026-12-29-design-for-fast-changing-models-managing-foundation",
+      "date": "2026-12-28",
+      "title": "Design for fast-changing models: Managing foundation model end-of-life on Amazon Bedrock"
     }
   ]
 }
