@@ -302,6 +302,7 @@
     "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
+    "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
     "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
     "https://aws.amazon.com/blogs/machine-learning/zuora-closes-the-agent-optimization-loop-turning-production-traces-for-agentic-rl-with-amazon-bedrock-agentcore-and-amazon-sagemaker-ai",
     "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
@@ -514,6 +515,7 @@
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
     "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
+    "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
     "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
     "https://pytorch.org/blog/pytorch-2-16-release-blog",
     "https://pytorch.org/blog/pytorch-and-vllm-partner-with-hugging-face-on-xet-optimized-container-images",
@@ -3414,6 +3416,16 @@
       "slug": "2026-12-29-the-latest-ai-news-we-announced",
       "date": "2026-12-29",
       "title": "The latest AI news we announced in December 2026"
+    },
+    {
+      "slug": "2026-12-30-from-atomic-contention-to-100x-speedups",
+      "date": "2026-12-29",
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs"
+    },
+    {
+      "slug": "2026-12-30-reuse-layer-what-compounds-when-ai",
+      "date": "2026-12-29",
+      "title": "Reuse Layer: What compounds when AI engineers leave the room"
     }
   ]
 }

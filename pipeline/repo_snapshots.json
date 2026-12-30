@@ -36,7 +36,7 @@
   },
   "Changan-Su/Forsion": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-30",
     "stars": 241
   },
   "DegeninBtc/agent-skills": {
@@ -66,7 +66,7 @@
   },
   "DietrichGebert/ponytail": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 219727
   },
   "Dirgha-AI/dirgha": {
@@ -186,7 +186,7 @@
   },
   "NousResearch/hermes-agent": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 276228
   },
   "NoviceBulwark/ai-text-to-cad-generator": {
@@ -284,6 +284,11 @@
     "last_seen": "2026-12-28",
     "stars": 10
   },
+  "WingedGuardian/GENesis-AGI": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 107
+  },
   "Zjj587/NIDAR": {
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
@@ -301,7 +306,7 @@
   },
   "affaan-m/ECC": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 328924
   },
   "agentclientprotocol/registry": {
@@ -336,7 +341,7 @@
   },
   "anomalyco/opencode": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 236337
   },
   "aomi-labs/aomi": {
@@ -359,6 +364,11 @@
     "last_seen": "2026-12-19",
     "stars": 63
   },
+  "armpro24-blip/cad-cae-copilot": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 118
+  },
   "benseverndev-oss/goldenmatch": {
     "baseline_date": "2026-12-17",
     "last_seen": "2026-12-18",
@@ -368,6 +378,11 @@
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
     "stars": 28
+  },
+  "blixtrade/memecoin-mcp-server": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 17
   },
   "bobmatnyc/trusty-tools": {
     "baseline_date": "2026-12-27",
@@ -441,12 +456,12 @@
   },
   "deepseek-ai/deepseek-harness": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 300345
   },
   "dennys246/Maxim": {
-    "baseline_date": "2026-12-18",
-    "last_seen": "2026-12-19",
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
     "stars": 11
   },
   "doodersrage/castcut": {
@@ -481,7 +496,7 @@
   },
   "firecrawl/firecrawl": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 224013
   },
   "fluyeporlaweb/ai-agent-tools": {
@@ -506,7 +521,7 @@
   },
   "headroomlabs-ai/headroom": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 82595
   },
   "henrykbrzoska/bebok": {
@@ -515,9 +530,9 @@
     "stars": 16
   },
   "hivecommons/hive": {
-    "baseline_date": "2026-12-19",
-    "last_seen": "2026-12-22",
-    "stars": 105
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 110
   },
   "hongfaqiu/rokbot": {
     "baseline_date": "2026-12-27",
@@ -569,6 +584,11 @@
     "last_seen": "2026-12-17",
     "stars": 26
   },
+  "jentic/jentic-public-apis": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 280
+  },
   "jiangjin1999/awesome-multimodal-agentic-coding": {
     "baseline_date": "2026-12-17",
     "last_seen": "2026-12-17",
@@ -606,7 +626,7 @@
   },
   "koala73/worldmonitor": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 96197
   },
   "ldbumble/taskuary": {
@@ -620,9 +640,9 @@
     "stars": 15
   },
   "llm4s/llm4s": {
-    "baseline_date": "2026-12-18",
-    "last_seen": "2026-12-18",
-    "stars": 296
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 302
   },
   "localixai/localix-twin": {
     "baseline_date": "2026-12-22",
@@ -681,7 +701,7 @@
   },
   "mstar-project/mstar": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-26",
+    "last_seen": "2026-12-30",
     "stars": 135
   },
   "nitrictech/sugabots": {
@@ -744,14 +764,19 @@
     "last_seen": "2026-12-27",
     "stars": 28
   },
+  "preloop/preloop": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 106
+  },
   "punkpeye/awesome-mcp-servers": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 99587
   },
   "pymc-labs/daimon": {
-    "baseline_date": "2026-12-22",
-    "last_seen": "2026-12-26",
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
     "stars": 26
   },
   "qaml-ai/run": {
@@ -779,10 +804,25 @@
     "last_seen": "2026-12-22",
     "stars": 32
   },
+  "rgment-dev/Tisty": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 35
+  },
   "rookiestar28/ComfyUI_Text_Processor": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 20
+  },
+  "rsasaki0109/vla_ros2": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 14
+  },
+  "rsasaki0109/worldmodels_ros2": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 12
   },
   "rsperko/keyscribe": {
     "baseline_date": "2026-12-18",
@@ -896,7 +936,7 @@
   },
   "ultraworkers/claw-code": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 194083
   },
   "ursishant/airbridge": {
@@ -908,6 +948,11 @@
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 44
+  },
+  "uxieee/uxie-ghl-factory": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 16
   },
   "wadeKeith/Awesome-Embodied-AI": {
     "baseline_date": "2026-12-27",
@@ -923,6 +968,11 @@
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
     "stars": 58
+  },
+  "wynsyl1014/open-watch-cinema": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 91
   },
   "xopcai/xopc": {
     "baseline_date": "2026-12-27",
@@ -951,7 +1001,7 @@
   },
   "zylon-ai/private-gpt": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-28",
+    "last_seen": "2026-12-30",
     "stars": 57699
   }
 }
