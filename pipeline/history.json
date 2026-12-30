@@ -299,6 +299,7 @@
     "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
     "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
     "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+    "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview",
     "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
@@ -519,6 +520,7 @@
     "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case",
     "https://pytorch.org/blog/capturing-a-diffusion-trajectory-in-a-cuda-graph-inside-a-running-speech-service",
     "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
+    "https://pytorch.org/blog/faster-muse-spark-open-decoding-on-amd-mi350x-with-tlx-kernels",
     "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
     "https://pytorch.org/blog/performant-profiling-mapping-cuda-graph-kernels-to-fully-qualified-pytorch-layer-names",
     "https://pytorch.org/blog/pytorch-2-16-release-blog",
@@ -3450,6 +3452,16 @@
       "slug": "2026-12-30-how-many-agents-can-an-llm",
       "date": "2026-12-30",
       "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System"
+    },
+    {
+      "slug": "2026-12-30-faster-muse-spark-open-decoding-on",
+      "date": "2026-12-30",
+      "title": "Faster Muse Spark Open decoding on AMD MI350X with TLX kernels"
+    },
+    {
+      "slug": "2026-12-30-how-senpex-built-a-logistics-mcp",
+      "date": "2026-12-30",
+      "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
     }
   ]
 }
