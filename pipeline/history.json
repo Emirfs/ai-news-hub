@@ -284,6 +284,7 @@
     "https://arxiv.org/abs/2611.33303",
     "https://arxiv.org/abs/2612.41493",
     "https://arxiv.org/abs/2612.41495",
+    "https://arxiv.org/abs/2612.45486",
     "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
@@ -301,6 +302,7 @@
     "https://aws.amazon.com/blogs/machine-learning/introducing-claude-opus-5-6-and-claude-sonnet-5-6-on-aws",
     "https://aws.amazon.com/blogs/machine-learning/introducing-migrating-evaluators-to-agentcore-skill-automated-migration-of-custom-evaluators-to-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/legacy-etl-migration-with-snaplogic-and-amazon-bedrock-agentcore",
+    "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/open-source-local-ai-for-text-speech-and-llms-with-memory-on-macos",
     "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room",
     "https://aws.amazon.com/blogs/machine-learning/seattles-inaugural-aws-quick-user-group-smarter-workdays-with-agentic-ai",
@@ -3426,6 +3428,16 @@
       "slug": "2026-12-30-reuse-layer-what-compounds-when-ai",
       "date": "2026-12-29",
       "title": "Reuse Layer: What compounds when AI engineers leave the room"
+    },
+    {
+      "slug": "2026-12-30-no-human-no-browser-no-problem",
+      "date": "2026-12-29",
+      "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore"
+    },
+    {
+      "slug": "2026-12-30-an-interactive-self-driving-laboratory-for-robot",
+      "date": "2026-12-30",
+      "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study"
     }
   ]
 }
