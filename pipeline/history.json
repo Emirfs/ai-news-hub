@@ -284,6 +284,8 @@
     "https://arxiv.org/abs/2611.33303",
     "https://arxiv.org/abs/2612.41493",
     "https://arxiv.org/abs/2612.41495",
+    "https://arxiv.org/abs/2612.45468",
+    "https://arxiv.org/abs/2612.45484",
     "https://arxiv.org/abs/2612.45486",
     "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
@@ -3438,6 +3440,16 @@
       "slug": "2026-12-30-an-interactive-self-driving-laboratory-for-robot",
       "date": "2026-12-30",
       "title": "An Interactive Self-driving Laboratory for Robot Component Discovery: Fingertip Design as a Case Study"
+    },
+    {
+      "slug": "2026-12-30-preference-elicitation-without-a-fixed-method",
+      "date": "2026-12-30",
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network"
+    },
+    {
+      "slug": "2026-12-30-how-many-agents-can-an-llm",
+      "date": "2026-12-30",
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System"
     }
   ]
 }

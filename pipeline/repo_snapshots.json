@@ -11,7 +11,7 @@
   },
   "Agentic-System-Lab/harness-relay": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-30",
     "stars": 77
   },
   "AndrianLeah/ai-remove-lightcraft": {
@@ -149,6 +149,11 @@
     "last_seen": "2026-12-22",
     "stars": 32
   },
+  "Kylrix/kylrix": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 20
+  },
   "MANMAY01-bug/windows-local-llm-kit": {
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
@@ -198,6 +203,11 @@
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
     "stars": 40
+  },
+  "PrestaShopCorp/PrestaShop-Upgrade-Toolbox": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 15
   },
   "Puzzaks/PAIOS": {
     "baseline_date": "2026-12-17",
@@ -376,7 +386,7 @@
   },
   "bigduu/Bamboo-agent": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-30",
     "stars": 28
   },
   "blixtrade/memecoin-mcp-server": {
@@ -438,6 +448,11 @@
     "baseline_date": "2026-12-19",
     "last_seen": "2026-12-19",
     "stars": 226
+  },
+  "cssmagic/Awesome-AI": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 333
   },
   "damione1/souffle": {
     "baseline_date": "2026-12-21",
@@ -513,6 +528,11 @@
     "baseline_date": "2026-12-21",
     "last_seen": "2026-12-21",
     "stars": 95
+  },
+  "genfeedai/genfeed.ai": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 15
   },
   "gitlabhq/orbit-knowledge-graph": {
     "baseline_date": "2026-12-11",
@@ -601,7 +621,7 @@
   },
   "juju35/ha-vacuum-card": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2026-12-30",
     "stars": 17
   },
   "jzhoucdt/folven-day": {
@@ -734,6 +754,11 @@
     "last_seen": "2026-12-27",
     "stars": 20
   },
+  "ohdearquant/lattice": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 47
+  },
   "omaribrahim6/hayzen": {
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
@@ -743,6 +768,11 @@
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
     "stars": 311
+  },
+  "opena2a-org/secretless-ai": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 28
   },
   "openmake/openmake_llm": {
     "baseline_date": "2026-12-19",
@@ -924,6 +954,11 @@
     "last_seen": "2026-12-08",
     "stars": 38
   },
+  "tedix-hq/tedix": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 61
+  },
   "thatsme/giulia": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
@@ -932,6 +967,11 @@
   "thiswind/cursor-agent-team": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
+    "stars": 33
+  },
+  "thoughtpunch/claudetube": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
     "stars": 33
   },
   "ultraworkers/claw-code": {
@@ -953,6 +993,11 @@
     "baseline_date": "2026-12-30",
     "last_seen": "2026-12-30",
     "stars": 16
+  },
+  "vivekchand/clawmetry": {
+    "baseline_date": "2026-12-30",
+    "last_seen": "2026-12-30",
+    "stars": 447
   },
   "wadeKeith/Awesome-Embodied-AI": {
     "baseline_date": "2026-12-27",
