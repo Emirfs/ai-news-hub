@@ -287,6 +287,7 @@
     "https://arxiv.org/abs/2612.45468",
     "https://arxiv.org/abs/2612.45484",
     "https://arxiv.org/abs/2612.45486",
+    "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
     "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/build-a-self-correcting-text-to-sql-agent-with-semantic-caching-on-amazon-bedrock",
@@ -295,6 +296,7 @@
     "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration",
     "https://aws.amazon.com/blogs/machine-learning/cyber-security-llm-training-and-long-context-inference-at-trendai",
     "https://aws.amazon.com/blogs/machine-learning/design-for-fast-changing-models-managing-foundation-model-end-of-life-on-amazon-bedrock",
+    "https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick",
     "https://aws.amazon.com/blogs/machine-learning/encoding-ai-discovered-document-linkage-rules-with-amazon-bedrock-and-amazon-redshift",
     "https://aws.amazon.com/blogs/machine-learning/from-keywords-to-intent-how-nice-one-built-ai-powered-arabic-product-search-on-amazon-bedrock",
     "https://aws.amazon.com/blogs/machine-learning/how-hewlett-packard-enterprise-hpe-built-multicloud-financial-management-with-aws-quick",
@@ -3462,6 +3464,16 @@
       "slug": "2026-12-30-how-senpex-built-a-logistics-mcp",
       "date": "2026-12-30",
       "title": "How Senpex built a logistics MCP server on Amazon Bedrock AgentCore"
+    },
+    {
+      "slug": "2026-12-31-amazon-sagemaker-optimized-generative-ai-inference",
+      "date": "2026-12-30",
+      "title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters"
+    },
+    {
+      "slug": "2026-12-31-dropbox-transforms-product-launch-process-with",
+      "date": "2026-12-30",
+      "title": "Dropbox transforms product launch process with AWS Quick"
     }
   ]
 }
