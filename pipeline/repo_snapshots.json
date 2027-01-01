@@ -351,13 +351,18 @@
   },
   "aloth/awesome-ai-agents": {
     "baseline_date": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "stars": 131
   },
   "alternbits/awesome-ai-newsletters": {
     "baseline_date": "2026-12-21",
     "last_seen": "2026-12-21",
     "stars": 414
+  },
+  "andymai/brepjs": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 168
   },
   "anomalyco/opencode": {
     "baseline_date": "2026-12-26",
@@ -388,6 +393,11 @@
     "baseline_date": "2026-12-30",
     "last_seen": "2026-12-30",
     "stars": 118
+  },
+  "atliliw/langchainrust": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 29
   },
   "badhope/badseed": {
     "baseline_date": "2027-01-01",
@@ -544,6 +554,11 @@
     "last_seen": "2026-12-26",
     "stars": 38
   },
+  "galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 196
+  },
   "garagon/aguara": {
     "baseline_date": "2026-12-21",
     "last_seen": "2026-12-21",
@@ -573,6 +588,11 @@
     "baseline_date": "2026-12-30",
     "last_seen": "2026-12-30",
     "stars": 110
+  },
+  "hoangkien1703/dual-sub-replay": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 138
   },
   "hongfaqiu/rokbot": {
     "baseline_date": "2026-12-27",
@@ -654,6 +674,11 @@
     "last_seen": "2026-12-08",
     "stars": 463
   },
+  "kdeps/kdeps": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 40
+  },
   "kindlingai/recipes": {
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
@@ -676,7 +701,7 @@
   },
   "ldbumble/taskuary": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2027-01-01",
     "stars": 160
   },
   "leeovery/agentic-skills": {
@@ -791,7 +816,7 @@
   },
   "open-nvr/open-nvr": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-27",
+    "last_seen": "2027-01-01",
     "stars": 311
   },
   "opena2a-org/secretless-ai": {
@@ -931,7 +956,7 @@
   },
   "sandbaseai/cli": {
     "baseline_date": "2026-12-27",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "stars": 184
   },
   "santoshray02/csv-editor": {
@@ -943,6 +968,11 @@
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
     "stars": 28
+  },
+  "sherman-yang/nvidia-nim-model-finder": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 19
   },
   "shkzhang/dsh-together": {
     "baseline_date": "2026-12-22",
@@ -1059,6 +1089,16 @@
     "last_seen": "2026-12-30",
     "stars": 447
   },
+  "vok-sh/vok": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 46
+  },
+  "vstaln/gray": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 32
+  },
   "wadeKeith/Awesome-Embodied-AI": {
     "baseline_date": "2026-12-27",
     "last_seen": "2026-12-27",
@@ -1068,6 +1108,11 @@
     "baseline_date": "2026-12-19",
     "last_seen": "2026-12-19",
     "stars": 125
+  },
+  "wnzai/magpie-rust": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 48
   },
   "wrongbad/badcad": {
     "baseline_date": "2027-01-01",

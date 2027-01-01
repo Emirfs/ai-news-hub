@@ -9,12 +9,12 @@
 [![Live Site](https://img.shields.io/badge/Live_Site-Neural_Pulse-b91c1c?style=for-the-badge&logo=astro&logoColor=white)](https://emirfs.github.io/ai-news-hub/)
 [![CI](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/ci.yml?branch=main&label=CI&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/ci.yml)
 [![Deploy Pages](https://img.shields.io/github/actions/workflow/status/Emirfs/ai-news-hub/deploy-pages.yml?branch=main&label=Pages&style=for-the-badge)](https://github.com/Emirfs/ai-news-hub/actions/workflows/deploy-pages.yml)
-[![Stories](https://img.shields.io/badge/Indexed_Stories-556-111827?style=for-the-badge)](ARCHIVE.md)
+[![Stories](https://img.shields.io/badge/Indexed_Stories-558-111827?style=for-the-badge)](ARCHIVE.md)
 [![Official Feeds](https://img.shields.io/badge/Official_Feeds-26-0f766e?style=for-the-badge)](#architecture)
 [![MCP Ready](https://img.shields.io/badge/MCP-Server_Ready-ea580c?style=for-the-badge)](#connect-via-mcp-claude-cursor-windsurf)
 [![GitHub Stars](https://img.shields.io/github/stars/Emirfs/ai-news-hub?style=for-the-badge&color=f59e0b)](https://github.com/Emirfs/ai-news-hub/stargazers)
 
-[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (556)](ARCHIVE.md)
+[🌐 Live Web App](https://emirfs.github.io/ai-news-hub/) · [📡 RSS Feed](https://emirfs.github.io/ai-news-hub/rss.xml) · [🔌 JSON API](https://emirfs.github.io/ai-news-hub/api/news.json) · [🤖 MCP Server](#connect-via-mcp-claude-cursor-windsurf) · [🚀 Submit Repo](https://github.com/Emirfs/ai-news-hub/issues/new?title=%5BProject+Submission%5D+Your+AI+Repo&body=%2A%2ARepository+URL%3A%2A%2A+https%3A%2F%2Fgithub.com%2F...%0A%2A%2AProject+Description%3A%2A%2A+What+does+your+AI+project+do%3F) · [📚 Full Archive (558)](ARCHIVE.md)
 
 **Language Guides:** [English](README.en.md) · [Türkçe](README.tr.md) · [Español](README.es.md) · [中文](README.zh.md) · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -30,7 +30,7 @@
 - **Open-Source Radar with 7-Day Star Velocity** — Tracks both major AI repos and indie `<500★` hidden gems with rolling 7-day star gains.
 - **Fast Newspaper UX** — Light/Dark mode (system-aware), instant `Ctrl+K` search across articles & repos, category/source/date filters, bookmarks, clickable tag & source archives, and 6-language UI.
 
-> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2026-12-31` · Source availability does not constitute independent fact-checking.
+> **Transparency note:** Every story links directly to its dated original source. Latest indexed date: `2027-01-01` · Source availability does not constitute independent fact-checking.
 
 ---
 
@@ -80,12 +80,12 @@ flowchart LR
 
 | Repository | Stars | 7d Gain | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 332.7k` | `+3793` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 223.2k` | `+3512` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 227.4k` | `+3357` | Foundation Models | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
-| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 303.4k` | `+3051` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
-| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 278.6k` | `+2351` | Autonomous Agents | `Python` | The agent that grows with you |
-| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 238.4k` | `+2014` | Developer Tools | `Rust` | The open source coding agent. |
+| [affaan-m/ECC](https://github.com/affaan-m/ECC) | `★ 332.8k` | `+3899` | Autonomous Agents | `JavaScript` | The agent harness performance optimization system. Skills, instincts, memory, security, an... |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | `★ 223.4k` | `+3671` | Foundation Models | `JavaScript` | Makes your AI agent think like the laziest senior dev in the room. The best code is the co... |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | `★ 227.6k` | `+3615` | Foundation Models | `TypeScript` | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your ag... |
+| [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness) | `★ 303.5k` | `+3166` | Autonomous Agents | `TypeScript` | DeepSeek Harness: Everything is a Plugin. |
+| [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) | `★ 278.6k` | `+2408` | Autonomous Agents | `Python` | The agent that grows with you |
+| [anomalyco/opencode](https://github.com/anomalyco/opencode) | `★ 238.4k` | `+2088` | Developer Tools | `Rust` | The open source coding agent. |
 
 ## 🚀 Emerging AI & Community Launchpad (<500 Stars)
 
@@ -93,12 +93,12 @@ flowchart LR
 
 | Repository | Stars | Last Commit | Category | Language | Description |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| [NHTanvir/awesome-ai-dev-tools](https://github.com/NHTanvir/awesome-ai-dev-tools) | `★ 315` | `2027-01-01` | Indie Tool | `Python` | awesome-ai-dev-tools is a curated, CI-checked list of AI developer tools with direct ... |
-| [sunmodza/picgrep](https://github.com/sunmodza/picgrep) | `★ 311` | `2027-01-01` | Experimental Agent | `Rust` | Grep for local images in Rust — search by objects, layout, OCR & CLIP for terminals a... |
-| [prime-radiant-inc/evener](https://github.com/prime-radiant-inc/evener) | `★ 257` | `2027-01-01` | Indie Tool | `Go` | A coding agent: give it a prompt and it reads, writes, runs commands, and searches co... |
-| [promacanthus/awesome-golang-ai](https://github.com/promacanthus/awesome-golang-ai) | `★ 124` | `2027-01-01` | Indie Tool | `Python` | A curated list of AI and machine learning libraries, frameworks, tools, and books for... |
-| [wrongbad/badcad](https://github.com/wrongbad/badcad) | `★ 95` | `2027-01-01` | Experimental Agent | `Python` | Pythonic CAD for AI agents and humans |
-| [regnull/openbot](https://github.com/regnull/openbot) | `★ 57` | `2027-01-01` | Indie Tool | `Python` | Open-source, self-hosted platform for running a team of AI bots that use tools, keep ... |
+| [open-nvr/open-nvr](https://github.com/open-nvr/open-nvr) | `★ 319` | `2027-01-01` | Embodied AI | `Python` | Open vision AI platform for the cameras you already have. Records like an NVR, runs a... |
+| [ldbumble/taskuary](https://github.com/ldbumble/taskuary) | `★ 162` | `2027-01-01` | Experimental Agent | `Python` | Your AI work partner. Mail, chats and tickets become one list in the right order; you... |
+| [sandbaseai/cli](https://github.com/sandbaseai/cli) | `★ 185` | `2027-01-01` | Indie Tool | `TypeScript` | Connect your coding assistant to SandBase models and tools through the CLI or MCP. |
+| [aloth/awesome-ai-agents](https://github.com/aloth/awesome-ai-agents) | `★ 132` | `2027-01-01` | Indie Tool | `Python` | A curated list of AI agent frameworks, tools, platforms, research papers, and resourc... |
+| [galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups](https://github.com/galaxyxora-cloud/Awesome-Embodied-AI-Research-Groups) | `★ 196` | `2027-01-01` | Embodied AI | `Python` | Embodied AI research index for VLA, WAM, UAVs, robot arms and dexterous hands. Papers... |
+| [andymai/brepjs](https://github.com/andymai/brepjs) | `★ 168` | `2027-01-01` | Experimental Agent | `TypeScript` | CAD in TypeScript with exact solids (B-Rep). AI agents can write parts with it and ch... |
 
 <details>
 <summary>🏅 <strong>Featured on Neural Pulse? Add the badge to your README</strong></summary>
@@ -115,6 +115,8 @@ flowchart LR
 
 | Date | Category | Headline (.md Source) | Source excerpt | Live Web View | Original source |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2027-01-01` | LLMs & Foundation Models | [Do Structured Rationale Prompts Improve Probability Estimates? A Retrospective Metaculus Study](src/content/news/2027-01-01-do-structured-rationale-prompts-improve-probability.md) | A retrospective study of 1,580 resolved Metaculus questions examines whether structured rationale prompts improve l... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2027-01-01-do-structured-rationale-prompts-improve-probability/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.49225) |
+| `2027-01-01` | LLMs & Foundation Models | [CIMA: Toolkit for Circuit Investigation and Model Analysis](src/content/news/2027-01-01-cima-toolkit-for-circuit-investigation-and.md) | CIMA is a new open-source toolkit that integrates mechanistic investigation stages for language models into a singl... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2027-01-01-cima-toolkit-for-circuit-investigation-and/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.49266) |
 | `2026-12-31` | Industry & Startups | [Samsung Account AIOps: Practical use cases and expanding autonomy with Amazon Bedrock AgentCore](src/content/news/2026-12-31-samsung-account-aiops-practical-use-cases.md) | Samsung Account's SRE team utilizes a multiagent AIOps system on Amazon Bedrock AgentCore to manage a service servi... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-31-samsung-account-aiops-practical-use-cases/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore) |
 | `2026-12-31` | Industry & Startups | [Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore](src/content/news/2026-12-31-samsung-account-aiops-multiagent-operations-automation.md) | The Samsung Account SRE team has developed an agentic AIOps system utilizing Amazon Bedrock AgentCore to manage a s... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-31-samsung-account-aiops-multiagent-operations-automation/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore) |
 | `2026-12-31` | AI Research | [Executable guideline graphs improve large language model decision making in acute myeloid leukaemia](src/content/news/2027-01-01-executable-guideline-graphs-improve-large-language.md) | Researchers evaluated large language models using AMLbench, a 165-question benchmark, and tested an executable guid... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2027-01-01-executable-guideline-graphs-improve-large-language/) | [arXiv (cs.AI)](https://arxiv.org/abs/2612.47207) |
@@ -133,18 +135,18 @@ flowchart LR
 | `2026-12-29` | Industry & Startups | [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](src/content/news/2026-12-30-no-human-no-browser-no-problem.md) | Coding agents increasingly run unattended, with no human present to complete a browser sign-in. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-30-no-human-no-browser-no-problem/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore) |
 | `2026-12-29` | Open Source AI | [From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs](src/content/news/2026-12-30-from-atomic-contention-to-100x-speedups.md) | Meta and AMD contributors redesigned PyTorch's index_select backward path on AMD GPUs to eliminate severe atomic-ad... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-30-from-atomic-contention-to-100x-speedups/) | [PyTorch Blog](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus) |
 | `2026-12-29` | LLMs & Foundation Models | [Compositional Gender Associations in Language Models](src/content/news/2026-12-29-compositional-gender-associations-in-language-models.md) | Gender association audits usually score cues in isolation, although the association expressed by a language model m... | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-29-compositional-gender-associations-in-language-models/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.41493) |
-| `2026-12-29` | LLMs & Foundation Models | [AutoResearch-SQL: Evaluating LLM Agents for Text-to-SQL Model Improvement](src/content/news/2026-12-29-autoresearch-sql-evaluating-llm-agents-for-text-to-sql.md) | AutoResearch-SQL is introduced to study how LLM agents make decisions when improving text-to-SQL models. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-29-autoresearch-sql-evaluating-llm-agents-for-text-to-sql/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.41495) |
-| `2026-12-29` | LLMs & Foundation Models | [60 of our biggest announcements in 2026](src/content/news/2026-12-29-60-of-our-biggest-announcements-in.md) | Google has published a month-by-month timeline detailing 60 of its top AI launches for the year 2026. | [Read Online](https://emirfs.github.io/ai-news-hub/news/2026-12-29-60-of-our-biggest-announcements-in/) | [Google AI Blog](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026) |
 
-> 📚 Looking for older coverage? Browse all **556** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
+> 📚 Looking for older coverage? Browse all **558** indexed stories in [ARCHIVE.md](ARCHIVE.md) or search interactively on the [live website](https://emirfs.github.io/ai-news-hub/).
 
 <details>
 <summary>🇹🇷 <strong>Türkçe — En Son 20 Haber ve Özetler</strong></summary>
 
-> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `556` ([Tam Arşiv](ARCHIVE.md)).
+> **Ne İşe Yarar:** Neural Pulse 26 resmî kaynaktan yapay zekâ haberlerini otomatik tarar, kaynak bağlantısıyla yayımlar ve MCP + JSON API sunar. Toplam haber: `558` ([Tam Arşiv](ARCHIVE.md)).
 
 | Tarih | Kategori | Haber Başlığı (.md Dosyası) | Özet | Canlı Okuma | Orijinal Kaynak |
 | :--- | :--- | :--- | :--- | :--- | :--- |
+| `2027-01-01` | LLMs & Foundation Models | [Yapılandırılmış Gerekçe İstemleri Olasılık Tahminlerini İyileştiriyor mu?](src/content/news/2027-01-01-do-structured-rationale-prompts-improve-probability.md) | Bir çalışma, dil modellerine yapılandırılmış açıklamalar sormanın ikili olaylar için rapor ettikleri olasılıkları i... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2027-01-01-do-structured-rationale-prompts-improve-probability/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.49225) |
+| `2027-01-01` | LLMs & Foundation Models | [CIMA: Devre Araştırması ve Model Analizi için Araç Takımı](src/content/news/2027-01-01-cima-toolkit-for-circuit-investigation-and.md) | CIMA, dil modellerinin mekanistik inceleme aşamalarını tek bir deneysel iş akışında birleştiren açık kaynaklı bir a... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2027-01-01-cima-toolkit-for-circuit-investigation-and/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.49266) |
 | `2026-12-31` | Industry & Startups | [Samsung Account AIOps: Pratik kullanım durumları ve Amazon Bedrock AgentCore ile artan otonomi](src/content/news/2026-12-31-samsung-account-aiops-practical-use-cases.md) | Samsung Account SRE ekibi, yaklaşık 2,1 milyar insan tarafından kullanılan bir servisi yönetmek için Amazon Bedrock... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-31-samsung-account-aiops-practical-use-cases/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-practical-use-cases-and-expanding-autonomy-with-amazon-bedrock-agentcore) |
 | `2026-12-31` | Industry & Startups | [Samsung Account AIOps: Amazon Bedrock AgentCore ile Çoklu Ajan Operasyon Otomasyonu Yolculuğu](src/content/news/2026-12-31-samsung-account-aiops-multiagent-operations-automation.md) | Samsung Account SRE ekibi, 2,1 milyar kişi tarafından kullanılan bir servisi yönetmek amacıyla Amazon Bedrock Agent... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-31-samsung-account-aiops-multiagent-operations-automation/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/samsung-account-aiops-multiagent-operations-automation-journey-with-amazon-bedrock-agentcore) |
 | `2026-12-31` | AI Research | [Çalıştırılabilir Kılavuz Grafikleri Akut Myeloid Lösemide Büyük Dil Modeli Karar Vermeyi İyileştiriyor](src/content/news/2027-01-01-executable-guideline-graphs-improve-large-language.md) | Araştırmacılar, büyük dil modellerinin klinik bilgiyi değerlendirmelere dönüştürmesini incelemek için AMLbench adlı... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2027-01-01-executable-guideline-graphs-improve-large-language/) | [arXiv (cs.AI)](https://arxiv.org/abs/2612.47207) |
@@ -163,8 +165,6 @@ flowchart LR
 | `2026-12-29` | Industry & Startups | [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](src/content/news/2026-12-30-no-human-no-browser-no-problem.md) | Coding agents increasingly run unattended, with no human present to complete a browser sign-in. | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-30-no-human-no-browser-no-problem/) | [AWS Machine Learning](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore) |
 | `2026-12-29` | Open Source AI | [Atomik Çekişmeden 100 Kat Hızlanmaya: AMD GPU'larda PyTorch'un index_select Geri Yolu Yeniden Tasarlanıyor](src/content/news/2026-12-30-from-atomic-contention-to-100x-speedups.md) | Meta ve AMD katkıda bulunanları, yinelenen ağırlıklı öneri modeli gruplarındaki şiddetli atomik toplama çekişmesini... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-30-from-atomic-contention-to-100x-speedups/) | [PyTorch Blog](https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus) |
 | `2026-12-29` | LLMs & Foundation Models | [Compositional Gender Associations in Language Models](src/content/news/2026-12-29-compositional-gender-associations-in-language-models.md) | Gender association audits usually score cues in isolation, although the association expressed by a language model m... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-29-compositional-gender-associations-in-language-models/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.41493) |
-| `2026-12-29` | LLMs & Foundation Models | [AutoResearch-SQL: Metin-SQL Model İyileştirme için LLM Ajanlarının Değerlendirilmesi](src/content/news/2026-12-29-autoresearch-sql-evaluating-llm-agents-for-text-to-sql.md) | AutoResearch-SQL, metin-SQL modellerini geliştirmede LLM ajanlarının kararlarını incelemek üzere tanıtıldı. Çalışma... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-29-autoresearch-sql-evaluating-llm-agents-for-text-to-sql/) | [arXiv (cs.CL)](https://arxiv.org/abs/2612.41495) |
-| `2026-12-29` | LLMs & Foundation Models | [2026 Yılındaki En Büyük 60 Duyurumuz](src/content/news/2026-12-29-60-of-our-biggest-announcements-in.md) | Gemini 4, Gemini Omni ve Pixel 11 dahil olmak üzere, 2026 yılındaki en önemli 60 Google yapay zeka lansmanını içere... | [Web'de Oku](https://emirfs.github.io/ai-news-hub/news/2026-12-29-60-of-our-biggest-announcements-in/) | [Google AI Blog](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026) |
 
 </details>
 
