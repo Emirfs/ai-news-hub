@@ -2,89 +2,89 @@
   {
     "name": "affaan-m/ECC",
     "url": "https://github.com/affaan-m/ECC",
-    "stars": 332060,
-    "stars_delta": 3136,
-    "forks": 48305,
+    "stars": 332717,
+    "stars_delta": 3793,
+    "forks": 48394,
     "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Code...",
     "language": "JavaScript",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-30"
+    "pushed_at": "2026-12-31"
   },
   {
     "name": "DietrichGebert/ponytail",
     "url": "https://github.com/DietrichGebert/ponytail",
-    "stars": 222437,
-    "stars_delta": 2710,
-    "forks": 13255,
+    "stars": 223239,
+    "stars_delta": 3512,
+    "forks": 13328,
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
     "language": "JavaScript",
     "tag": "Foundation Models",
     "pushed_at": "2026-12-14"
   },
   {
+    "name": "firecrawl/firecrawl",
+    "url": "https://github.com/firecrawl/firecrawl",
+    "stars": 227370,
+    "stars_delta": 3357,
+    "forks": 11855,
+    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
+    "language": "TypeScript",
+    "tag": "Foundation Models",
+    "pushed_at": "2026-12-31"
+  },
+  {
     "name": "deepseek-ai/deepseek-harness",
     "url": "https://github.com/deepseek-ai/deepseek-harness",
-    "stars": 302882,
-    "stars_delta": 2537,
-    "forks": 38185,
+    "stars": 303396,
+    "stars_delta": 3051,
+    "forks": 38250,
     "description": "DeepSeek Harness: Everything is a Plugin.",
     "language": "TypeScript",
     "tag": "Autonomous Agents",
     "pushed_at": "2026-12-29"
   },
   {
-    "name": "firecrawl/firecrawl",
-    "url": "https://github.com/firecrawl/firecrawl",
-    "stars": 226033,
-    "stars_delta": 2020,
-    "forks": 11785,
-    "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of...",
-    "language": "TypeScript",
-    "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-30"
-  },
-  {
     "name": "NousResearch/hermes-agent",
     "url": "https://github.com/NousResearch/hermes-agent",
-    "stars": 277998,
-    "stars_delta": 1770,
-    "forks": 63905,
+    "stars": 278579,
+    "stars_delta": 2351,
+    "forks": 64042,
     "description": "The agent that grows with you",
     "language": "Python",
     "tag": "Autonomous Agents",
-    "pushed_at": "2026-12-30"
+    "pushed_at": "2027-01-01"
   },
   {
     "name": "anomalyco/opencode",
     "url": "https://github.com/anomalyco/opencode",
-    "stars": 237909,
-    "stars_delta": 1572,
-    "forks": 33011,
+    "stars": 238351,
+    "stars_delta": 2014,
+    "forks": 33093,
     "description": "The open source coding agent.",
     "language": "Rust",
     "tag": "Developer Tools",
-    "pushed_at": "2026-12-30"
+    "pushed_at": "2027-01-01"
   },
   {
     "name": "koala73/worldmonitor",
     "url": "https://github.com/koala73/worldmonitor",
-    "stars": 96538,
-    "stars_delta": 341,
-    "forks": 14788,
+    "stars": 96661,
+    "stars_delta": 464,
+    "forks": 14813,
     "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, ...",
     "language": "TypeScript",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-30"
+    "pushed_at": "2026-12-31"
   },
   {
     "name": "headroomlabs-ai/headroom",
     "url": "https://github.com/headroomlabs-ai/headroom",
-    "stars": 82804,
-    "stars_delta": 209,
-    "forks": 6598,
+    "stars": 82868,
+    "stars_delta": 273,
+    "forks": 6604,
     "description": "Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JS...",
     "language": "Python",
     "tag": "MCP Ecosystem",
-    "pushed_at": "2026-12-30"
+    "pushed_at": "2027-01-01"
   }
 ]

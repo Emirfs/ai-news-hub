@@ -51,12 +51,12 @@
   },
   "DenisovAV/litetune": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-27",
+    "last_seen": "2027-01-01",
     "stars": 12
   },
   "DexForce/EmbodiChain": {
     "baseline_date": "2026-12-28",
-    "last_seen": "2026-12-28",
+    "last_seen": "2027-01-01",
     "stars": 268
   },
   "Dicklesworthstone/remote_compilation_helper": {
@@ -66,7 +66,7 @@
   },
   "DietrichGebert/ponytail": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 219727
   },
   "Dirgha-AI/dirgha": {
@@ -154,6 +154,11 @@
     "last_seen": "2026-12-30",
     "stars": 20
   },
+  "LucaDeLeo/gdoc": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 23
+  },
   "MANMAY01-bug/windows-local-llm-kit": {
     "baseline_date": "2026-12-11",
     "last_seen": "2026-12-11",
@@ -189,9 +194,14 @@
     "last_seen": "2026-12-27",
     "stars": 20
   },
+  "NHTanvir/awesome-ai-dev-tools": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 315
+  },
   "NousResearch/hermes-agent": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 276228
   },
   "NoviceBulwark/ai-text-to-cad-generator": {
@@ -316,7 +326,7 @@
   },
   "affaan-m/ECC": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 328924
   },
   "agentclientprotocol/registry": {
@@ -351,7 +361,7 @@
   },
   "anomalyco/opencode": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 236337
   },
   "aomi-labs/aomi": {
@@ -378,6 +388,11 @@
     "baseline_date": "2026-12-30",
     "last_seen": "2026-12-30",
     "stars": 118
+  },
+  "badhope/badseed": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 37
   },
   "benseverndev-oss/goldenmatch": {
     "baseline_date": "2026-12-17",
@@ -454,6 +469,11 @@
     "last_seen": "2026-12-30",
     "stars": 333
   },
+  "damianvtran/local-operator-ui": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 26
+  },
   "damione1/souffle": {
     "baseline_date": "2026-12-21",
     "last_seen": "2026-12-21",
@@ -471,7 +491,7 @@
   },
   "deepseek-ai/deepseek-harness": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 300345
   },
   "dennys246/Maxim": {
@@ -511,7 +531,7 @@
   },
   "firecrawl/firecrawl": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 224013
   },
   "fluyeporlaweb/ai-agent-tools": {
@@ -541,7 +561,7 @@
   },
   "headroomlabs-ai/headroom": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 82595
   },
   "henrykbrzoska/bebok": {
@@ -646,8 +666,13 @@
   },
   "koala73/worldmonitor": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 96197
+  },
+  "krynsky/LifeScribe-Atlas": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 15
   },
   "ldbumble/taskuary": {
     "baseline_date": "2026-12-27",
@@ -799,9 +824,19 @@
     "last_seen": "2026-12-30",
     "stars": 106
   },
+  "prime-radiant-inc/evener": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 257
+  },
+  "promacanthus/awesome-golang-ai": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 124
+  },
   "punkpeye/awesome-mcp-servers": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 99587
   },
   "pymc-labs/daimon": {
@@ -829,6 +864,11 @@
     "last_seen": "2026-12-27",
     "stars": 345
   },
+  "regnull/openbot": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 57
+  },
   "rgdevment/Tisty": {
     "baseline_date": "2026-12-22",
     "last_seen": "2026-12-22",
@@ -839,6 +879,11 @@
     "last_seen": "2026-12-30",
     "stars": 35
   },
+  "rodrigo-wa/homedeck": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 22
+  },
   "rookiestar28/ComfyUI_Text_Processor": {
     "baseline_date": "2026-12-07",
     "last_seen": "2026-12-07",
@@ -846,7 +891,7 @@
   },
   "rsasaki0109/vla_ros2": {
     "baseline_date": "2026-12-30",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 14
   },
   "rsasaki0109/worldmodels_ros2": {
@@ -858,6 +903,11 @@
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
     "stars": 18
+  },
+  "runboubou/boubou": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 104
   },
   "rxmna8502/vybe-intelligence-vault": {
     "baseline_date": "2026-12-27",
@@ -919,6 +969,11 @@
     "last_seen": "2026-12-27",
     "stars": 104
   },
+  "stablyai/orca": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 228284
+  },
   "studerus/pepper-android-realtime-chat": {
     "baseline_date": "2026-12-08",
     "last_seen": "2026-12-08",
@@ -933,6 +988,11 @@
     "baseline_date": "2026-12-18",
     "last_seen": "2026-12-18",
     "stars": 97
+  },
+  "sunmodza/picgrep": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 311
   },
   "svetlovtech/capsa": {
     "baseline_date": "2026-12-11",
@@ -976,7 +1036,7 @@
   },
   "ultraworkers/claw-code": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 194083
   },
   "ursishant/airbridge": {
@@ -1008,6 +1068,11 @@
     "baseline_date": "2026-12-19",
     "last_seen": "2026-12-19",
     "stars": 125
+  },
+  "wrongbad/badcad": {
+    "baseline_date": "2027-01-01",
+    "last_seen": "2027-01-01",
+    "stars": 95
   },
   "wuji-technology/wuji-description": {
     "baseline_date": "2026-12-07",
@@ -1046,7 +1111,7 @@
   },
   "zylon-ai/private-gpt": {
     "baseline_date": "2026-12-26",
-    "last_seen": "2026-12-30",
+    "last_seen": "2027-01-01",
     "stars": 57699
   }
 }

@@ -288,6 +288,7 @@
     "https://arxiv.org/abs/2612.45484",
     "https://arxiv.org/abs/2612.45486",
     "https://arxiv.org/abs/2612.47202",
+    "https://arxiv.org/abs/2612.47207",
     "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
     "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
     "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
@@ -441,6 +442,7 @@
     "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
     "https://machinelearning.apple.com/research/photopeel-layer-decomposition",
     "https://mistral.ai/news/mistral-5",
+    "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231",
     "https://news.mit.edu/2026/mit-engineers-use-ai-reduce-wear-and-tear-green-hydrogen-production-1222",
     "https://news.ycombinator.com/item?id=41590682",
     "https://news.ycombinator.com/item?id=47895029",
@@ -3498,6 +3500,16 @@
       "slug": "2026-12-31-samsung-account-aiops-multiagent-operations-automation",
       "date": "2026-12-31",
       "title": "Samsung Account AIOps: Multiagent operations automation journey with Amazon Bedrock AgentCore"
+    },
+    {
+      "slug": "2027-01-01-ai-powered-approach-could-unlock-more-powerful",
+      "date": "2026-12-31",
+      "title": "AI-powered approach could unlock more powerful magnets for fusion energy"
+    },
+    {
+      "slug": "2027-01-01-executable-guideline-graphs-improve-large-language",
+      "date": "2026-12-31",
+      "title": "Executable guideline graphs improve large language model decision making in acute myeloid leukaemia"
     }
   ]
 }
