@@ -289,7 +289,9 @@
     "https://arxiv.org/abs/2612.45486",
     "https://arxiv.org/abs/2612.47202",
     "https://arxiv.org/abs/2612.47207",
+    "https://arxiv.org/abs/2612.49216",
     "https://arxiv.org/abs/2612.49225",
+    "https://arxiv.org/abs/2612.49247",
     "https://arxiv.org/abs/2612.49266",
     "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
     "https://aws.amazon.com/blogs/machine-learning/author-dogwood-policies-in-your-coding-agent-for-amazon-bedrock-agentcore",
@@ -3522,6 +3524,16 @@
       "slug": "2027-01-01-cima-toolkit-for-circuit-investigation-and",
       "date": "2027-01-01",
       "title": "CIMA: Toolkit for Circuit Investigation and Model Analysis"
+    },
+    {
+      "slug": "2027-01-01-slmcoach-context-adaptive-lm-head-caching-with-cross-turn",
+      "date": "2027-01-01",
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference"
+    },
+    {
+      "slug": "2027-01-01-an-agent-native-compliance-database-verifiable-records",
+      "date": "2027-01-01",
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR"
     }
   ]
 }
