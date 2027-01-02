@@ -293,6 +293,8 @@
     "https://arxiv.org/abs/2612.49225",
     "https://arxiv.org/abs/2612.49247",
     "https://arxiv.org/abs/2612.49266",
+    "https://arxiv.org/abs/2612.49295",
+    "https://arxiv.org/abs/2612.49305",
     "https://arxiv.org/abs/2612.49345",
     "https://arxiv.org/abs/2612.49349",
     "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
@@ -3546,6 +3548,16 @@
       "slug": "2027-01-01-how-questions-shape-the-formation-and",
       "date": "2027-01-01",
       "title": "How Questions Shape the Formation and Use of Inferences in Large Language Models"
+    },
+    {
+      "slug": "2027-01-02-model-dependent-effects-of-scientific-investigation-protocols",
+      "date": "2027-01-02",
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns"
+    },
+    {
+      "slug": "2027-01-02-on-the-reliability-of-introspective-self-reports",
+      "date": "2027-01-02",
+      "title": "On the reliability of introspective self-reports in language models"
     }
   ]
 }
