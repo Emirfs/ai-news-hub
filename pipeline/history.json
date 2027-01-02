@@ -295,6 +295,8 @@
     "https://arxiv.org/abs/2612.49266",
     "https://arxiv.org/abs/2612.49295",
     "https://arxiv.org/abs/2612.49305",
+    "https://arxiv.org/abs/2612.49306",
+    "https://arxiv.org/abs/2612.49312",
     "https://arxiv.org/abs/2612.49345",
     "https://arxiv.org/abs/2612.49349",
     "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
@@ -3558,6 +3560,16 @@
       "slug": "2027-01-02-on-the-reliability-of-introspective-self-reports",
       "date": "2027-01-02",
       "title": "On the reliability of introspective self-reports in language models"
+    },
+    {
+      "slug": "2027-01-02-artifact-driven-metadata-schema-development-a-human-in-the-loop",
+      "date": "2027-01-02",
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs"
+    },
+    {
+      "slug": "2027-01-02-rigorous-knowledge-and-efficient-queries-for",
+      "date": "2027-01-02",
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)"
     }
   ]
 }
